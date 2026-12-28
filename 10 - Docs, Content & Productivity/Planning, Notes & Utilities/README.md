@@ -4,7 +4,7 @@
 
 **10 - Docs, Content & Productivity**
 
-![Skills](https://img.shields.io/badge/Skills-477-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-393-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -27,116 +27,45 @@
 | [`agent-cost-report`](./agent-cost-report) | >- |
 | [`agent-evaluation-reporting`](./agent-evaluation-reporting) | Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable. |
 | [`agent-handoff-report`](./agent-handoff-report) | Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them |
-| [`agentic-awesome-skills-agent-evaluation-reporting`](./agentic-awesome-skills-agent-evaluation-reporting) | Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable. |
-| [`agentic-awesome-skills-agent-handoff-report`](./agentic-awesome-skills-agent-handoff-report) | Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them |
-| [`agentic-awesome-skills-ai-audiobook-narration`](./agentic-awesome-skills-ai-audiobook-narration) | Install and use the official AI Audiobook Generator package, pinned by digest, for paid hosted work on the Beatra service. |
-| [`agentic-awesome-skills-ai-image-generation-studio`](./agentic-awesome-skills-ai-image-generation-studio) | Install and use the official AI Image Generator package, pinned by digest, for paid hosted work on the Beatra service. |
-| [`agentic-awesome-skills-ai-image-realism`](./agentic-awesome-skills-ai-image-realism) | Install and use the official AI Image Realism package, pinned by digest, for paid hosted work on the Beatra service. |
-| [`agentic-awesome-skills-ai-podcast-voiceover`](./agentic-awesome-skills-ai-podcast-voiceover) | Install and use the official AI Podcast Voiceover package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`agentic-awesome-skills-ai-studio-image`](./agentic-awesome-skills-ai-studio-image) | Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com iluminacao natural e imperfeicoes sutis. |
-| [`agentic-awesome-skills-alex`](./agentic-awesome-skills-alex) | Turns requirements into a precise, dependency-aware implementation plan. |
-| [`agentic-awesome-skills-antislop-prose-supreme`](./agentic-awesome-skills-antislop-prose-supreme) | Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify cha |
 | [`agentic-awesome-skills-apple-notes-search`](./agentic-awesome-skills-apple-notes-search) | Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-notes MCP server. Use when the user wants to find, recall, or |
-| [`agentic-awesome-skills-astra-video-rough-cut-budget-guard`](./agentic-awesome-skills-astra-video-rough-cut-budget-guard) | Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing  |
 | [`agentic-awesome-skills-atlas-contract`](./agentic-awesome-skills-atlas-contract) | Goal-integrity skill. Use for backend/API/persistence, preserve/do-not-change, tests/validation, mocks, rework, multi-part requests. Emits Goal Contracts, Devia |
-| [`agentic-awesome-skills-audiogram`](./agentic-awesome-skills-audiogram) | Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”. |
 | [`agentic-awesome-skills-avoid-ai-writing`](./agentic-awesome-skills-avoid-ai-writing) | Audit and rewrite prose for repetitive, vague, or formulaic wording while preserving meaning, evidence, and the writer's voice. |
-| [`agentic-awesome-skills-awesome-video`](./agentic-awesome-skills-awesome-video) | Make a finished video (MP4) from code on the user's machine: launch films, explainers, demos, shorts, animated charts, or cuts of real footage. |
-| [`agentic-awesome-skills-beatra-ai-video-studio`](./agentic-awesome-skills-beatra-ai-video-studio) | Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-video, image-to-video, and video edit or extend jobs on the host |
 | [`agentic-awesome-skills-beautiful-prose`](./agentic-awesome-skills-beautiful-prose) | A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use when users ask for prose or rewrites that must be clean, ex |
-| [`agentic-awesome-skills-better-writing`](./agentic-awesome-skills-better-writing) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. |
 | [`agentic-awesome-skills-blog-writing-guide`](./agentic-awesome-skills-blog-writing-guide) | This skill enforces Sentry's blog writing standards across every post — whether you're helping an engineer write their first blog post or a marketer draft a pro |
-| [`agentic-awesome-skills-bluebook-writing`](./agentic-awesome-skills-bluebook-writing) | Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday story first, then the professional layer with f |
-| [`agentic-awesome-skills-capacity-workload-planner`](./agentic-awesome-skills-capacity-workload-planner) | Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-allocation check and leave days. Use for resource planning. |
-| [`agentic-awesome-skills-chatcut-video-editor`](./agentic-awesome-skills-chatcut-video-editor) | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add styled captions and motion graphics, and ex |
 | [`agentic-awesome-skills-claude-speed-reader`](./agentic-awesome-skills-claude-speed-reader) | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
-| [`agentic-awesome-skills-clearprose-editorial`](./agentic-awesome-skills-clearprose-editorial) | Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original. |
 | [`agentic-awesome-skills-complexity-cuts`](./agentic-awesome-skills-complexity-cuts) | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to math |
 | [`agentic-awesome-skills-concise-planning`](./agentic-awesome-skills-concise-planning) | Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist. |
-| [`agentic-awesome-skills-countdown-video`](./agentic-awesome-skills-countdown-video) | Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat. |
 | [`agentic-awesome-skills-daily-gift`](./agentic-awesome-skills-daily-gift) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5 |
 | [`agentic-awesome-skills-diary`](./agentic-awesome-skills-diary) | Append a private daily project log. Use optional cross-project summaries, Notion sync or Obsidian backup only when requested. A local entry needs no cloud accou |
-| [`agentic-awesome-skills-domain-comparison-report-tool`](./agentic-awesome-skills-domain-comparison-report-tool) | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. |
-| [`agentic-awesome-skills-ecommerce-listing-image-set`](./agentic-awesome-skills-ecommerce-listing-image-set) | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`agentic-awesome-skills-executing-plans`](./agentic-awesome-skills-executing-plans) | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
-| [`agentic-awesome-skills-explainer-video`](./agentic-awesome-skills-explainer-video) | Use for explainer video requests such as “make an explainer video”, “a 30-second explainer”. |
 | [`agentic-awesome-skills-fal-audio`](./agentic-awesome-skills-fal-audio) | Text-to-speech and speech-to-text using fal.ai audio models |
 | [`agentic-awesome-skills-fal-image-edit`](./agentic-awesome-skills-fal-image-edit) | AI-powered image editing with style transfer and object removal |
 | [`agentic-awesome-skills-fal-upscale`](./agentic-awesome-skills-fal-upscale) | Upscale and enhance image and video resolution using AI |
-| [`agentic-awesome-skills-ffmpeg-bgm-auto-duck-loop`](./agentic-awesome-skills-ffmpeg-bgm-auto-duck-loop) | Loop any short background music track to match voiceover duration locally with FFmpeg: fade-in/fade-out, speech-triggered sidechaincompress auto-ducking, -14 LU |
-| [`agentic-awesome-skills-ffmpeg-lufs-voiceover-mastering`](./agentic-awesome-skills-ffmpeg-lufs-voiceover-mastering) | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sidechain ducking, and final loudness verification. |
 | [`agentic-awesome-skills-file-organizer`](./agentic-awesome-skills-file-organizer) | Organize files and folders by inspecting their contents, proposing a structure, and reviewing duplicates before authorized changes. |
-| [`agentic-awesome-skills-gifenc`](./agentic-awesome-skills-gifenc) | Plan RGBA to GIF encoding with gifenc and diagnose palette flicker, timing drift or transparency artifacts. |
-| [`agentic-awesome-skills-humanless-wait-contract`](./agentic-awesome-skills-humanless-wait-contract) | Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamps and message reuse against an offline fixture. |
 | [`agentic-awesome-skills-i18n-localization`](./agentic-awesome-skills-i18n-localization) | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. |
-| [`agentic-awesome-skills-image-alt-tag-generator`](./agentic-awesome-skills-image-alt-tag-generator) | Image Alt Tag Generator. Use when working with image or accurate image description and page context. |
 | [`agentic-awesome-skills-image-generator`](./agentic-awesome-skills-image-generator) | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create vis |
 | [`agentic-awesome-skills-image-studio`](./agentic-awesome-skills-image-studio) | Escolha um gerador de imagens disponível conforme o estilo solicitado, as permissões e o orçamento. Confirme o destino antes de enviar arquivos privados. |
-| [`agentic-awesome-skills-imagera-media`](./agentic-awesome-skills-imagera-media) | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid  |
 | [`agentic-awesome-skills-internal-comms`](./agentic-awesome-skills-internal-comms) | Write internal communications such as status reports, leadership updates, 3P updates, newsletters, FAQs, incident reports, and project updates using repeatable  |
 | [`agentic-awesome-skills-internal-comms-anthropic`](./agentic-awesome-skills-internal-comms-anthropic) | Compatibility alias for internal-comms: draft status updates, newsletters and FAQs from approved sources. |
-| [`agentic-awesome-skills-internal-linking-planner`](./agentic-awesome-skills-internal-linking-planner) | Internal Linking Planner. Use when working with site page inventory and priority user journeys. |
 | [`agentic-awesome-skills-inventory-demand-planning`](./agentic-awesome-skills-inventory-demand-planning) | Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift estimation at multi-location retailers. |
-| [`agentic-awesome-skills-kling-ai-generate-audio`](./agentic-awesome-skills-kling-ai-generate-audio) | Use when writing Kling AI / 可灵 audio prompts, preparing Audio 1.0 fast/pro voice bindings, or downloading MP3/WAV stem mixes. |
-| [`agentic-awesome-skills-kling-ai-generate-image`](./agentic-awesome-skills-kling-ai-generate-image) | Use when writing Kling AI / 可灵 image prompts, generating posters/product stills, or editing images via text_to_image and image_to_image. |
-| [`agentic-awesome-skills-kling-ai-generate-video`](./agentic-awesome-skills-kling-ai-generate-video) | Use when writing Kling AI / 可灵 video prompts and storyboards or generating 3-45s videos (4.5 Preview/4.0, draft_to_final_video, omni_ref_video, motion_control). |
-| [`agentic-awesome-skills-lanshu-create-ai-presenter-video`](./agentic-awesome-skills-lanshu-create-ai-presenter-video) | Turn a topic or script into a publish-ready explainer video, led by an AI presenter or performed in one of twelve styled explainer looks. |
-| [`agentic-awesome-skills-ldraw-flexible-parts`](./agentic-awesome-skills-ldraw-flexible-parts) | Builds and repairs mounted flexible parts with LSynth: hoses, pneumatic tubes, cables, bands, chains and treads, routed between named rigid fittings or wrapped  |
-| [`agentic-awesome-skills-ldraw-ports-and-contracts`](./agentic-awesome-skills-ldraw-ports-and-contracts) | Define mechanical interfaces for Technic modules and verify their joint contracts during assembly. |
-| [`agentic-awesome-skills-ldraw-write-plans`](./agentic-awesome-skills-ldraw-write-plans) | Writes model.plan.json (or a generate.py that emits it): sections, steps and placements with id, ref, colour and one position mode (at, on, on {to, face, stud,  |
 | [`agentic-awesome-skills-legal-advisor`](./agentic-awesome-skills-legal-advisor) | Draft privacy policies, terms of service, disclaimers, and legal notices. Prepares jurisdiction-aware drafts for qualified review, cookie policies, and data pro |
-| [`agentic-awesome-skills-legal-pages`](./agentic-awesome-skills-legal-pages) | Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the own |
 | [`agentic-awesome-skills-lex`](./agentic-awesome-skills-lex) | Structured research aid for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding. |
-| [`agentic-awesome-skills-local-video-multilang-dub-sync`](./agentic-awesome-skills-local-video-multilang-dub-sync) | Align dubbed voiceover segments to the original video timeline locally with FFmpeg atempo time-fitting (0.85x-1.25x), adelay cue placement, ducked-bed mixing, a |
-| [`agentic-awesome-skills-magic-hour-image-to-video`](./agentic-awesome-skills-magic-hour-image-to-video) | Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the rendered clip. |
-| [`agentic-awesome-skills-meeting-notes`](./agentic-awesome-skills-meeting-notes) | Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without inventing commitments. |
 | [`agentic-awesome-skills-obsidian-bases`](./agentic-awesome-skills-obsidian-bases) | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of no |
 | [`agentic-awesome-skills-obsidian-cli`](./agentic-awesome-skills-obsidian-cli) | Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsidian plugins and themes from the command line. |
 | [`agentic-awesome-skills-obsidian-clipper-template-creator`](./agentic-awesome-skills-obsidian-clipper-template-creator) | Guide for creating templates for the Obsidian Web Clipper. Use when you want to create a new clipping template, understand available variables, or format clippe |
-| [`agentic-awesome-skills-openclips-video-ads`](./agentic-awesome-skills-openclips-video-ads) | Produce brand-consistent AI video ads, short-form reels, thumbnails, and carousels with OpenClips via hosted OAuth MCP or local MIT 9-tool engine with exact upf |
 | [`agentic-awesome-skills-pagespeed-enhancer`](./agentic-awesome-skills-pagespeed-enhancer) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in str |
-| [`agentic-awesome-skills-party-planning`](./agentic-awesome-skills-party-planning) | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. |
-| [`agentic-awesome-skills-plan-ledger-tasks-yylo`](./agentic-awesome-skills-plan-ledger-tasks-yylo) | Create a concise Product Development Requirement and one or more implementation-sized |
-| [`agentic-awesome-skills-plan-session`](./agentic-awesome-skills-plan-session) | Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner. |
 | [`agentic-awesome-skills-plan-writing`](./agentic-awesome-skills-plan-writing) | Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work. |
-| [`agentic-awesome-skills-planetscale`](./agentic-awesome-skills-planetscale) | Operate MySQL-compatible databases on PlanetScale with branching workflows, |
 | [`agentic-awesome-skills-planning-and-task-breakdown`](./agentic-awesome-skills-planning-and-task-breakdown) | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large  |
 | [`agentic-awesome-skills-podcast-generation`](./agentic-awesome-skills-podcast-generation) | Generate real audio narratives from text content using Azure OpenAI's Realtime API. |
-| [`agentic-awesome-skills-podcast-local-notes`](./agentic-awesome-skills-podcast-local-notes) | Transcribe podcasts locally with zero-HF_TOKEN diarization, synthesize bilingual structured notes in 8 languages, and export to Obsidian, Notion, Readwise, Anki |
-| [`agentic-awesome-skills-podcast-splitscreen-916-reframe`](./agentic-awesome-skills-podcast-splitscreen-916-reframe) | Convert 16:9 two-speaker podcasts into 1080x1920 (9:16) stacked split-screen Shorts locally via FFmpeg with distortion-free 1080x960 halves, 1-frame alignment p |
-| [`agentic-awesome-skills-portable-writing-profile`](./agentic-awesome-skills-portable-writing-profile) | Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date or someone else’s experience stays in its original context. |
-| [`agentic-awesome-skills-postel-writing`](./agentic-awesome-skills-postel-writing) | Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and schedule or publish it th |
 | [`agentic-awesome-skills-postmortem-writing`](./agentic-awesome-skills-postmortem-writing) | Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence. |
-| [`agentic-awesome-skills-product-demo-video`](./agentic-awesome-skills-product-demo-video) | Use for product demo video requests such as “make a product demo video”, “create an app demo video”. |
 | [`agentic-awesome-skills-professional-proofreader`](./agentic-awesome-skills-professional-proofreader) | > |
-| [`agentic-awesome-skills-promo-video`](./agentic-awesome-skills-promo-video) | Use for promo video requests such as “make a sale video”, “create a promo video”. |
 | [`agentic-awesome-skills-puzzle-activity-planner`](./agentic-awesome-skills-puzzle-activity-planner) | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links |
-| [`agentic-awesome-skills-rea-video`](./agentic-awesome-skills-rea-video) | Analyze an authorized reference video shot by shot, separating likely footage, effects, overlays, audio cues and uncertain production methods. |
-| [`agentic-awesome-skills-redteam-report-template`](./agentic-awesome-skills-redteam-report-template) | Client-facing red-team deliverable format |
-| [`agentic-awesome-skills-report-writing`](./agentic-awesome-skills-report-writing) | Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi |
-| [`agentic-awesome-skills-requirements-writing`](./agentic-awesome-skills-requirements-writing) | Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability. |
-| [`agentic-awesome-skills-resumable-implementation-contracts`](./agentic-awesome-skills-resumable-implementation-contracts) | Create repository-based execution contracts for multi-session implementation work, with stable task IDs, evidence, checkpoints, and exact resume state. |
-| [`agentic-awesome-skills-reverse-any-video`](./agentic-awesome-skills-reverse-any-video) | Reconstruct authorized video as an editable HyperFrames project, with measured timing, rights and likeness boundaries. |
-| [`agentic-awesome-skills-reverse-image-search`](./agentic-awesome-skills-reverse-image-search) | Reverse Image Search. Use when working with image or public image URL. |
 | [`agentic-awesome-skills-seek-and-analyze-video`](./agentic-awesome-skills-seek-and-analyze-video) | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence |
-| [`agentic-awesome-skills-site-comparison-report-generator`](./agentic-awesome-skills-site-comparison-report-generator) | Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal. |
-| [`agentic-awesome-skills-smart-contract-upgrade-governance`](./agentic-awesome-skills-smart-contract-upgrade-governance) | Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum. |
 | [`agentic-awesome-skills-speed`](./agentic-awesome-skills-speed) | Launch RSVP speed reader for text |
-| [`agentic-awesome-skills-stakeholder-investor-reports`](./agentic-awesome-skills-stakeholder-investor-reports) | Stakeholder report register: stakeholder, period, key metrics, preparer, approver, send date and report link. Use for investor and board reporting. |
-| [`agentic-awesome-skills-suprsonic-watch-video`](./agentic-awesome-skills-suprsonic-watch-video) | Look at a video from its link: time-stamped picture sheets the agent views itself, plus a time-stamped transcript. YouTube, TikTok, Instagram, X. No yt-dlp or f |
-| [`agentic-awesome-skills-talking-avatar-video`](./agentic-awesome-skills-talking-avatar-video) | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`agentic-awesome-skills-team-collaboration-standup-notes`](./agentic-awesome-skills-team-collaboration-standup-notes) | You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote  |
-| [`agentic-awesome-skills-travel-planner`](./agentic-awesome-skills-travel-planner) | 旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;事实数据带来源和查询日期。 |
-| [`agentic-awesome-skills-veida-image-studio`](./agentic-awesome-skills-veida-image-studio) | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing. |
-| [`agentic-awesome-skills-vendor-contractor-management`](./agentic-awesome-skills-vendor-contractor-management) | Vendor register: name, type, services, contact, linked contract dates, payment terms and rating. Use for vendor and contractor management. |
-| [`agentic-awesome-skills-video-annotator`](./agentic-awesome-skills-video-annotator) | Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or ranges, verify v1 vs v2 pixel diffs, run FFm |
-| [`agentic-awesome-skills-video-delivery-specs`](./agentic-awesome-skills-video-delivery-specs) | Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / YouTube / broadcast”, “export settings for social”. |
-| [`agentic-awesome-skills-video-router`](./agentic-awesome-skills-video-router) | Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins. |
 | [`agentic-awesome-skills-videodb`](./agentic-awesome-skills-videodb) | Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spoken indexes, search with timestamps, edit timelines, add over |
-| [`agentic-awesome-skills-viral-video-teardown-remake`](./agentic-awesome-skills-viral-video-teardown-remake) | Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on the Beatra service. |
-| [`agentic-awesome-skills-wrapped-video`](./agentic-awesome-skills-wrapped-video) | Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review video”. |
 | [`agentic-awesome-skills-writing-great-skills`](./agentic-awesome-skills-writing-great-skills) | Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable. |
-| [`agentic-awesome-skills-writing-guidelines`](./agentic-awesome-skills-writing-guidelines) | Check prose against Vercel writing guidelines and report actionable edits with file and line references. |
 | [`agentic-awesome-skills-writing-plans`](./agentic-awesome-skills-writing-plans) | Use when you have a spec or requirements for a multi-step task, before touching code |
 | [`agentic-awesome-skills-writing-skills`](./agentic-awesome-skills-writing-skills) | Use when creating, updating, or improving agent skills. |
 | [`agile-product-owner`](./agile-product-owner) | Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint. Generates stories with user_story_ |
@@ -189,7 +118,6 @@
 | [`claude-code-templates-executing-plans`](./claude-code-templates-executing-plans) | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
 | [`claude-code-templates-file-organizer`](./claude-code-templates-file-organizer) | Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures. Use when user wants to  |
 | [`claude-code-templates-i18n-localization`](./claude-code-templates-i18n-localization) | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. |
-| [`claude-code-templates-internal-comms`](./claude-code-templates-internal-comms) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever  |
 | [`claude-code-templates-internal-comms-anthropic`](./claude-code-templates-internal-comms-anthropic) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever  |
 | [`claude-code-templates-obsidian-bases`](./claude-code-templates-obsidian-bases) | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of no |
 | [`claude-code-templates-obsidian-clipper-template-creator`](./claude-code-templates-obsidian-clipper-template-creator) | Guide for creating templates for the Obsidian Web Clipper. Use when you want to create a new clipping template, understand available variables, or format clippe |
@@ -197,7 +125,6 @@
 | [`claude-code-templates-planning-with-files`](./claude-code-templates-planning-with-files) | Implements Manus-style file-based planning for complex tasks. Creates task_plan.md, findings.md, and progress.md. Use when starting complex multi-step tasks, re |
 | [`claude-code-templates-writing-plans`](./claude-code-templates-writing-plans) | Use when you have a spec or requirements for a multi-step task, before touching code |
 | [`claude-code-templates-writing-skills`](./claude-code-templates-writing-skills) | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
-| [`claude-mem-agent-cost-report`](./claude-mem-agent-cost-report) | >- |
 | [`claude-skills-i18n-localization`](./claude-skills-i18n-localization) | Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Checks missing keys, placeholders and CLDR pl |
 | [`claude-skills-internal-comms`](./claude-skills-internal-comms) | Use when announcing a reorg, tool rollout, policy change, leadership change, layoff or acquisition internally. Builds the announcement with change_announcement_ |
 | [`claude-speed-reader`](./claude-speed-reader) | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
@@ -364,17 +291,7 @@
 | [`og-tag-generator`](./og-tag-generator) | OG Tag Generator. Use when working with page URL, title, description and optional public image URL. |
 | [`open-dynamic-workflows`](./open-dynamic-workflows) | Plan, orchestrate, and adversarially verify parallel AI coding agents with a dynamic multi-agent workflow engine. |
 | [`openclips-video-ads`](./openclips-video-ads) | Produce brand-consistent AI video ads, short-form reels, thumbnails, and carousels with OpenClips via hosted OAuth MCP or local MIT 9-tool engine with exact upf |
-| [`openmontage-acestep`](./openmontage-acestep) | AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction for video production. Use when generating music, soundtracks, ji |
 | [`openmontage-ai-video-gen`](./openmontage-ai-video-gen) | / |
-| [`openmontage-avatar-video`](./openmontage-avatar-video) | / |
-| [`openmontage-create-video`](./openmontage-create-video) | / |
-| [`openmontage-ffmpeg`](./openmontage-ffmpeg) | Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include  |
-| [`openmontage-sound-effects`](./openmontage-sound-effects) | Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textures, producing ambient sounds, cinematic  |
-| [`openmontage-speech-to-text`](./openmontage-speech-to-text) | Transcribe audio to text using ElevenLabs Scribe v2. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken  |
-| [`openmontage-video-download`](./openmontage-video-download) | / |
-| [`openmontage-video-edit`](./openmontage-video-edit) | / |
-| [`openmontage-video-translate`](./openmontage-video-translate) | / |
-| [`openmontage-video-understand`](./openmontage-video-understand) | / |
 | [`operator-approval-loop`](./operator-approval-loop) | Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed decisions, durable delivery claims and r |
 | [`pagespeed-enhancer`](./pagespeed-enhancer) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in str |
 | [`paperclip-converting-plans-to-tasks`](./paperclip-converting-plans-to-tasks) | > |
@@ -477,7 +394,6 @@
 | [`video-translate`](./video-translate) | / |
 | [`video-understand`](./video-understand) | / |
 | [`video-use`](./video-use) | Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tutorials, travel, inte |
-| [`video_toolkit`](./video_toolkit) | Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, talking heads, and Remotion rendering. |
 | [`videodb`](./videodb) | Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spoken indexes, search with timestamps, edit timelines, add over |
 | [`viral-video-teardown-remake`](./viral-video-teardown-remake) | Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`vpe-review`](./vpe-review) | Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use when asked or /c-level-agents:vpe-review. |

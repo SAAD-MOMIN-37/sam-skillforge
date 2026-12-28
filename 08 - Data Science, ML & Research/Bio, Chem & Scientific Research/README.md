@@ -4,7 +4,7 @@
 
 **08 - Data Science, ML & Research**
 
-![Skills](https://img.shields.io/badge/Skills-252-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-227-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [08 - Data Science, ML & Research](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -24,33 +24,18 @@
 | [`accounting-software-selection`](./accounting-software-selection) | Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting sof |
 | [`adaptyv`](./adaptyv) | Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays |
 | [`advanced-analytics-dashboard`](./advanced-analytics-dashboard) | Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request.  |
-| [`agentic-awesome-skills-advanced-analytics-dashboard`](./agentic-awesome-skills-advanced-analytics-dashboard) | Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request.  |
-| [`agentic-awesome-skills-ai-schema-generator`](./agentic-awesome-skills-ai-schema-generator) | AI Schema Generator. Use when working with visible page content and page URL. |
-| [`agentic-awesome-skills-ai-schema-markup-generator`](./agentic-awesome-skills-ai-schema-markup-generator) | Schema Markup Generator. Use when working with entity type or page facts and canonical page URL. |
 | [`agentic-awesome-skills-apify-actor-development`](./agentic-awesome-skills-apify-actor-development) | Create, modify and validate Apify Actors with scoped inputs, storage schemas, runtime logic and deployment review. |
-| [`agentic-awesome-skills-apify-generate-output-schema`](./agentic-awesome-skills-apify-generate-output-schema) | Generate output schemas (dataset_schema.json, output_schema.json, key_value_store_schema.json) |
 | [`agentic-awesome-skills-apify-ultimate-scraper`](./agentic-awesome-skills-apify-ultimate-scraper) | Use when asked to scrape public posts, reviews or listings via Apify. Select an Actor, check its schema and costs, then run an approved extraction and export CS |
 | [`agentic-awesome-skills-astropy`](./agentic-awesome-skills-astropy) | Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis. |
 | [`agentic-awesome-skills-azure-ai-textanalytics-py`](./agentic-awesome-skills-azure-ai-textanalytics-py) | Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language proce |
-| [`agentic-awesome-skills-biome-toolchain`](./agentic-awesome-skills-biome-toolchain) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc |
 | [`agentic-awesome-skills-biopython`](./agentic-awesome-skills-biopython) | Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionality for sequence manipulation, file I/O, dat |
 | [`agentic-awesome-skills-citation-management`](./agentic-awesome-skills-citation-management) | Manage citations systematically throughout the research and writing process. |
 | [`agentic-awesome-skills-claude-ally-health`](./agentic-awesome-skills-claude-ally-health) | A health assistant skill for medical information analysis, symptom tracking, and wellness guidance. |
 | [`agentic-awesome-skills-claude-scientific-skills`](./agentic-awesome-skills-claude-scientific-skills) | Scientific research and analysis skills |
-| [`agentic-awesome-skills-dialectic-citation-guard`](./agentic-awesome-skills-dialectic-citation-guard) | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy. |
 | [`agentic-awesome-skills-family-health-analyzer`](./agentic-awesome-skills-family-health-analyzer) | 整理家族病史和已知健康记录，识别需要医生或遗传咨询师评估的线索，不计算未经验证的个体发病概率 |
-| [`agentic-awesome-skills-fda-483-readiness`](./agentic-awesome-skills-fda-483-readiness) | Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response. |
-| [`agentic-awesome-skills-fda-crl-pai-cmc-readiness`](./agentic-awesome-skills-fda-crl-pai-cmc-readiness) | Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and M |
-| [`agentic-awesome-skills-featured-tool-schema-generator`](./agentic-awesome-skills-featured-tool-schema-generator) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. |
-| [`agentic-awesome-skills-geo-schema`](./agentic-awesome-skills-geo-schema) | Schema.org structured data audit and generation optimized for AI discoverability |
 | [`agentic-awesome-skills-google-analytics-automation`](./agentic-awesome-skills-google-analytics-automation) | Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key events. Always search tools first for curre |
 | [`agentic-awesome-skills-graphql-schema`](./agentic-awesome-skills-graphql-schema) | GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, working with Apollo Client, or generating types. |
 | [`agentic-awesome-skills-health-trend-analyzer`](./agentic-awesome-skills-health-trend-analyzer) | 分析一段时间内健康数据的趋势和模式。关联药物、症状、生命体征、化验结果和其他健康指标的变化。识别令人担忧的趋势、改善情况，并提供数据驱动的洞察。当用户询问健康趋势、模式、随时间的变化或"我的健康状况有什么变化？"时使用。支持多维度分析（体重/BMI、症状、药物依从性、化验结果、情绪睡眠），相关性分析，变化检测，以及交互 |
-| [`agentic-awesome-skills-health-wellness`](./agentic-awesome-skills-health-wellness) | Wellbeing check-in register: anonymous flag, department, check-in date, wellbeing score, stress and energy levels, support and resource flags, confidentiality a |
-| [`agentic-awesome-skills-healthcare-job-search`](./agentic-awesome-skills-healthcare-job-search) | Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians) and the hourly pay employers post, via CareJobs.Now's free MC |
-| [`agentic-awesome-skills-json-schema-manual`](./agentic-awesome-skills-json-schema-manual) | JSON Schema Manual: draft 2020-12 validation schema from a confirmed field list, with required and enum values only where confirmed. Use for an API or import co |
-| [`agentic-awesome-skills-local-citation-finder`](./agentic-awesome-skills-local-citation-finder) | Local Citation Finder. Use when working with business category and service location. |
-| [`agentic-awesome-skills-local-schema-builder`](./agentic-awesome-skills-local-schema-builder) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. |
 | [`agentic-awesome-skills-matplotlib`](./agentic-awesome-skills-matplotlib) | Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots. |
 | [`agentic-awesome-skills-mental-health-analyzer`](./agentic-awesome-skills-mental-health-analyzer) | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 |
 | [`agentic-awesome-skills-monte-carlo-asset-health`](./agentic-awesome-skills-monte-carlo-asset-health) | Assess a Monte Carlo data asset’s freshness, alerts, monitoring coverage and upstream health. |
@@ -58,24 +43,16 @@
 | [`agentic-awesome-skills-oral-health-analyzer`](./agentic-awesome-skills-oral-health-analyzer) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 |
 | [`agentic-awesome-skills-plotly`](./agentic-awesome-skills-plotly) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentatio |
 | [`agentic-awesome-skills-pubmed-database`](./agentic-awesome-skills-pubmed-database) | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython  |
-| [`agentic-awesome-skills-pyarrow-parquet-datasets`](./agentic-awesome-skills-pyarrow-parquet-datasets) | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow. |
-| [`agentic-awesome-skills-pyiceberg-schema-field-identity`](./agentic-awesome-skills-pyiceberg-schema-field-identity) | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions. |
 | [`agentic-awesome-skills-qiskit`](./agentic-awesome-skills-qiskit) | Build and transpile Qiskit circuits, test local simulators and prepare authorized hardware workloads with Sampler/Estimator primitives. |
-| [`agentic-awesome-skills-research-dataset-discovery`](./agentic-awesome-skills-research-dataset-discovery) | Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, an |
 | [`agentic-awesome-skills-rich-elicitation`](./agentic-awesome-skills-rich-elicitation) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. |
 | [`agentic-awesome-skills-schema-markup`](./agentic-awesome-skills-schema-markup) | Design, validate, and optimize schema.org structured data for eligibility, correctness, and measurable SEO impact. |
 | [`agentic-awesome-skills-schema-markup-generator`](./agentic-awesome-skills-schema-markup-generator) | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, an |
 | [`agentic-awesome-skills-scientific-writing`](./agentic-awesome-skills-scientific-writing) | Draft and revise scientific manuscripts with evidence-based structure, citation verification, reporting guidelines and venue-specific formatting. |
-| [`agentic-awesome-skills-sea-legal-citation-research`](./agentic-awesome-skills-sea-legal-citation-research) | Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia, Brunei, and Sri Lanka using primary-sourc |
 | [`agentic-awesome-skills-seo-aeo-schema-generator`](./agentic-awesome-skills-seo-aeo-schema-generator) | Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility. |
-| [`agentic-awesome-skills-seo-health-score-calculator`](./agentic-awesome-skills-seo-health-score-calculator) | SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric. |
 | [`agentic-awesome-skills-seo-schema`](./agentic-awesome-skills-seo-schema) | > |
 | [`agentic-awesome-skills-sexual-health-analyzer`](./agentic-awesome-skills-sexual-health-analyzer) | Sexual Health Analyzer |
 | [`agentic-awesome-skills-skin-health-analyzer`](./agentic-awesome-skills-skin-health-analyzer) | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medicat |
-| [`agentic-awesome-skills-sqlalchemy-alembic`](./agentic-awesome-skills-sqlalchemy-alembic) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, |
 | [`agentic-awesome-skills-travel-health-analyzer`](./agentic-awesome-skills-travel-health-analyzer) | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 |
-| [`agentic-awesome-skills-verify-citations`](./agentic-awesome-skills-verify-citations) | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations |
-| [`agentic-awesome-skills-ypipe-open-medical-reasoning`](./agentic-awesome-skills-ypipe-open-medical-reasoning) | Inspect YPipe research module schemas, units and primary-source citations through MCP. Compare a local synthetic test against a published contract. |
 | [`ai-schema-generator`](./ai-schema-generator) | AI Schema Generator. Use when working with visible page content and page URL. |
 | [`ai-schema-markup-generator`](./ai-schema-markup-generator) | Schema Markup Generator. Use when working with entity type or page facts and canonical page URL. |
 | [`alphafold-database`](./alphafold-database) | Access AlphaFold's 200M+ AI-predicted protein structures. Retrieve structures by UniProt ID, download PDB/mmCIF files, analyze confidence metrics (pLDDT, PAE),  |
@@ -85,7 +62,6 @@
 | [`anndata`](./anndata) | This skill should be used when working with annotated data matrices in Python, particularly for single-cell genomics analysis, managing experimental measurement |
 | [`announcement-board`](./announcement-board) | Announcement board: author, category, department, priority, audience, publish and expiry dates, status and acknowledgements, as CSV, SQL, JSON Schema or Notion  |
 | [`apify-generate-output-schema`](./apify-generate-output-schema) | Generate output schemas (dataset_schema.json, output_schema.json, key_value_store_schema.json) |
-| [`archify-archify-pr`](./archify-archify-pr) | Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer option |
 | [`archify-pr`](./archify-pr) | Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer option |
 | [`asset-inventory`](./asset-inventory) | Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownership tags, configuration records and inventory coverage checks |
 | [`astropy`](./astropy) | Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis. |
@@ -118,7 +94,6 @@
 | [`claude-code-templates-scientific-writing`](./claude-code-templates-scientific-writing) | Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process: (1) create sect |
 | [`claude-scientific-skills`](./claude-scientific-skills) | Scientific research and analysis skills |
 | [`claude-seo-seo-schema`](./claude-seo-seo-schema) | > |
-| [`claude-skills-medical-device-software`](./claude-skills-medical-device-software) | Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much process  |
 | [`claude-skills-schema-markup`](./claude-skills-schema-markup) | Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup. Validates the markup with schema_validator.py against Google's r |
 | [`clickhouse-io`](./clickhouse-io) | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. Use when writing Cli |
 | [`clinical-decision-support`](./clinical-decision-support) | Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, including patient cohort analyses (biomarker- |

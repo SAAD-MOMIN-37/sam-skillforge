@@ -4,7 +4,7 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-282-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-243-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -21,21 +21,12 @@
 |---|---|
 | [`agent-framework-azure-ai-py`](./agent-framework-azure-ai-py) | Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK. |
 | [`agentic-awesome-skills-agent-framework-azure-ai-py`](./agentic-awesome-skills-agent-framework-azure-ai-py) | Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK. |
-| [`agentic-awesome-skills-ai-inference-service-mesh`](./agentic-awesome-skills-ai-inference-service-mesh) | Use verified service mesh patterns for AI inference traffic management, mTLS, |
 | [`agentic-awesome-skills-appdeploy`](./agentic-awesome-skills-appdeploy) | Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or publish a website or web app and wants a public URL. Uses HTT |
-| [`agentic-awesome-skills-artifact-renderer`](./agentic-awesome-skills-artifact-renderer) | Build a shareable dashboard or static HTML report artifact from a declarative JSON spec, validated at build time into one self-contained file. |
-| [`agentic-awesome-skills-astra-rendered-draft-av-review`](./agentic-awesome-skills-astra-rendered-draft-av-review) | Audit rendered v1 MP4 video drafts locally with FFprobe/FFmpeg for A/V duration drift, black splice frames, and trailing dead air, then render a capped pass-2 v |
-| [`agentic-awesome-skills-atlas-cloud-media`](./agentic-awesome-skills-atlas-cloud-media) | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling. |
 | [`agentic-awesome-skills-aws-cost-cleanup`](./agentic-awesome-skills-aws-cost-cleanup) | Automated cleanup of unused AWS resources to reduce costs |
-| [`agentic-awesome-skills-aws-ec2`](./agentic-awesome-skills-aws-ec2) | Manage EC2 instances, AMIs, and auto-scaling groups. Configure security |
-| [`agentic-awesome-skills-aws-iam-best-practices`](./agentic-awesome-skills-aws-iam-best-practices) | IAM policy review, hardening, and least privilege implementation |
-| [`agentic-awesome-skills-aws-lambda`](./agentic-awesome-skills-aws-lambda) | Build and deploy serverless functions on AWS Lambda. Configure triggers, |
 | [`agentic-awesome-skills-aws-mcp-setup`](./agentic-awesome-skills-aws-mcp-setup) | Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review configuration or diagnose a connection. |
-| [`agentic-awesome-skills-aws-rds`](./agentic-awesome-skills-aws-rds) | Provision and manage RDS databases. Configure backups, replication, and |
 | [`agentic-awesome-skills-aws-serverless-eda`](./agentic-awesome-skills-aws-serverless-eda) | AWS serverless and event-driven architecture expert based on Well-Architected Framework. Use when building serverless APIs, Lambda functions, REST APIs, microse |
 | [`agentic-awesome-skills-aws-skills`](./agentic-awesome-skills-aws-skills) | Plan and review AWS architecture and infrastructure changes using the upstream AWS skill collection. |
 | [`agentic-awesome-skills-aws-sst-development`](./agentic-awesome-skills-aws-sst-development) | SST v4 (Ion) expert for managing AWS resources as code with the Pulumi-backed framework. |
-| [`agentic-awesome-skills-aws-vpc`](./agentic-awesome-skills-aws-vpc) | Design and implement VPCs and networking. Configure subnets, route tables, |
 | [`agentic-awesome-skills-azure-ai-contentsafety-py`](./agentic-awesome-skills-azure-ai-contentsafety-py) | Azure AI Content Safety SDK for Python. Use for detecting harmful content in text and images with multi-severity classification. |
 | [`agentic-awesome-skills-azure-ai-contentsafety-ts`](./agentic-awesome-skills-azure-ai-contentsafety-ts) | Analyze text and images for harmful content with customizable blocklists. |
 | [`agentic-awesome-skills-azure-ai-contentunderstanding-py`](./agentic-awesome-skills-azure-ai-contentunderstanding-py) | Azure AI Content Understanding SDK for Python. Use for multimodal content extraction from documents, images, audio, and video. |
@@ -56,11 +47,9 @@
 | [`agentic-awesome-skills-azure-eventhub-py`](./agentic-awesome-skills-azure-eventhub-py) | Azure Event Hubs SDK for Python streaming. Use for high-throughput event ingestion, producers, consumers, and checkpointing. |
 | [`agentic-awesome-skills-azure-eventhub-ts`](./agentic-awesome-skills-azure-eventhub-ts) | High-throughput event streaming and real-time data ingestion. |
 | [`agentic-awesome-skills-azure-functions`](./agentic-awesome-skills-azure-functions) | Expert patterns for Azure Functions development including isolated worker model, Durable Functions orchestration, cold start optimization, and production patter |
-| [`agentic-awesome-skills-azure-functions-devsec`](./agentic-awesome-skills-azure-functions-devsec) | Build serverless applications on Azure Functions. Configure triggers, |
 | [`agentic-awesome-skills-azure-identity-ts`](./agentic-awesome-skills-azure-identity-ts) | Authenticate to Azure services with various credential types. |
 | [`agentic-awesome-skills-azure-messaging-webpubsubservice-py`](./agentic-awesome-skills-azure-messaging-webpubsubservice-py) | Azure Web PubSub Service SDK for Python. Use for real-time messaging, WebSocket connections, and pub/sub patterns. |
 | [`agentic-awesome-skills-azure-mgmt-botservice-py`](./agentic-awesome-skills-azure-mgmt-botservice-py) | Azure Bot Service Management SDK for Python. Use for creating, managing, and configuring Azure Bot Service resources. |
-| [`agentic-awesome-skills-azure-networking`](./agentic-awesome-skills-azure-networking) | Configure Azure VNets, NSGs, and Azure Firewall. Implement hub-spoke |
 | [`agentic-awesome-skills-azure-search-documents-py`](./agentic-awesome-skills-azure-search-documents-py) | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. |
 | [`agentic-awesome-skills-azure-search-documents-ts`](./agentic-awesome-skills-azure-search-documents-ts) | Build search applications with vector, hybrid, and semantic search capabilities. |
 | [`agentic-awesome-skills-azure-servicebus-py`](./agentic-awesome-skills-azure-servicebus-py) | Azure Service Bus SDK for Python messaging. Use for queues, topics, subscriptions, and enterprise messaging patterns. |
@@ -70,49 +59,25 @@
 | [`agentic-awesome-skills-azure-storage-file-share-ts`](./agentic-awesome-skills-azure-storage-file-share-ts) | Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations. |
 | [`agentic-awesome-skills-azure-storage-queue-py`](./agentic-awesome-skills-azure-storage-queue-py) | Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchronous processing. |
 | [`agentic-awesome-skills-azure-storage-queue-ts`](./agentic-awesome-skills-azure-storage-queue-ts) | Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. Use for sending, receiving, peeking, and deleting messages in |
-| [`agentic-awesome-skills-azure-vms`](./agentic-awesome-skills-azure-vms) | Manage Azure Virtual Machines and scale sets. Configure availability |
 | [`agentic-awesome-skills-azure-web-pubsub-ts`](./agentic-awesome-skills-azure-web-pubsub-ts) | Real-time messaging with WebSocket connections and pub/sub patterns. |
 | [`agentic-awesome-skills-bash-linux`](./agentic-awesome-skills-bash-linux) | Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems. |
 | [`agentic-awesome-skills-bash-scripting`](./agentic-awesome-skills-bash-scripting) | Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error handling, and testing. |
-| [`agentic-awesome-skills-blue-green-deploy`](./agentic-awesome-skills-blue-green-deploy) | Configure zero-downtime deployment strategies including blue-green, canary, |
-| [`agentic-awesome-skills-cloud-iam-deep`](./agentic-awesome-skills-cloud-iam-deep) | Cloud IAM red-team attack chain across AWS, Azure, GCP |
-| [`agentic-awesome-skills-cloudflare-pages`](./agentic-awesome-skills-cloudflare-pages) | Deploy static sites and full-stack apps on Cloudflare Pages with previews, |
-| [`agentic-awesome-skills-cloudflare-r2`](./agentic-awesome-skills-cloudflare-r2) | Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress |
-| [`agentic-awesome-skills-cloudflare-workers`](./agentic-awesome-skills-cloudflare-workers) | Build and deploy edge functions with Cloudflare Workers and Wrangler. |
 | [`agentic-awesome-skills-cloudflare-workers-expert`](./agentic-awesome-skills-cloudflare-workers-expert) | Expert in Cloudflare Workers and the Edge Computing ecosystem. Covers Wrangler, KV, D1, Durable Objects, and R2 storage. |
 | [`agentic-awesome-skills-cmux`](./agentic-awesome-skills-cmux) | Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows. |
 | [`agentic-awesome-skills-deploy-to-vercel`](./agentic-awesome-skills-deploy-to-vercel) | Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this l |
 | [`agentic-awesome-skills-deployment-validation-config-validate`](./agentic-awesome-skills-deployment-validation-config-validate) | Validate application configurations with schemas, configuration tests, and checks for security and environment consistency. |
-| [`agentic-awesome-skills-gcp-cloud-functions`](./agentic-awesome-skills-gcp-cloud-functions) | Deploy serverless functions on Google Cloud Functions. Configure triggers |
-| [`agentic-awesome-skills-gcp-compute`](./agentic-awesome-skills-gcp-compute) | Manage Compute Engine instances and instance templates. Configure managed |
-| [`agentic-awesome-skills-gcp-networking`](./agentic-awesome-skills-gcp-networking) | Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and |
-| [`agentic-awesome-skills-gpu-server-management`](./agentic-awesome-skills-gpu-server-management) | Set up and manage NVIDIA GPU servers for AI workloads |
-| [`agentic-awesome-skills-hf-cloud-aws-context-discovery`](./agentic-awesome-skills-hf-cloud-aws-context-discovery) | Discover the effective local AWS profile, region, account, and caller identity before any AWS task without exposing credentials. |
-| [`agentic-awesome-skills-hunt-cloud-misconfig`](./agentic-awesome-skills-hunt-cloud-misconfig) | Hunt cloud / infrastructure misconfigurations. |
 | [`agentic-awesome-skills-hybrid-cloud-networking`](./agentic-awesome-skills-hybrid-cloud-networking) | Configure secure, high-performance connectivity between on-premises and cloud environments using VPN, Direct Connect, and ExpressRoute. |
-| [`agentic-awesome-skills-ldraw-render-views`](./agentic-awesome-skills-ldraw-render-views) | Renders a model or section with ldraw-xray render: --section, --view (home front back left right top bottom), --parent to see where a section is mounted, --high |
 | [`agentic-awesome-skills-markdown-rendering`](./agentic-awesome-skills-markdown-rendering) | Open Markdown reliably in cmux panes and recover from blank rendered surfaces. |
-| [`agentic-awesome-skills-mcp-server`](./agentic-awesome-skills-mcp-server) | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time, tests included. |
-| [`agentic-awesome-skills-message-link-rendering`](./agentic-awesome-skills-message-link-rendering) | Diagnose why a hostname stays plain text or becomes an HTTP link in a message. Compare saved Markdown or HTML samples and renderer settings offline. |
-| [`agentic-awesome-skills-opentelemetry`](./agentic-awesome-skills-opentelemetry) | Instrument applications and infrastructure with OpenTelemetry for unified |
-| [`agentic-awesome-skills-powershell-process-argument-list`](./agentic-awesome-skills-powershell-process-argument-list) | Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process arguments and verify spaces, empty values, and embedded quotes. |
-| [`agentic-awesome-skills-powershell-whatif-child-process`](./agentic-awesome-skills-powershell-whatif-child-process) | Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify preview and apply effects. |
 | [`agentic-awesome-skills-powershell-windows`](./agentic-awesome-skills-powershell-windows) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
 | [`agentic-awesome-skills-render-automation`](./agentic-awesome-skills-render-automation) | Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current schemas. |
-| [`agentic-awesome-skills-render-reel`](./agentic-awesome-skills-render-reel) | Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts. |
 | [`agentic-awesome-skills-shellcheck-configuration`](./agentic-awesome-skills-shellcheck-configuration) | Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring  |
-| [`agentic-awesome-skills-ssh-configuration`](./agentic-awesome-skills-ssh-configuration) | Configure SSH servers and clients securely. Manage keys, tunnels, and |
 | [`agentic-awesome-skills-tmux`](./agentic-awesome-skills-tmux) | Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation. |
 | [`agentic-awesome-skills-uv-package-manager`](./agentic-awesome-skills-uv-package-manager) | Comprehensive guide to using uv, an extremely fast Python package installer and resolver written in Rust, for modern Python project management and dependency wo |
 | [`agentic-awesome-skills-vercel-ai-sdk-expert`](./agentic-awesome-skills-vercel-ai-sdk-expert) | Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompletion), tool calling, and streaming UI components with React |
 | [`agentic-awesome-skills-vercel-automation`](./agentic-awesome-skills-vercel-automation) | Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-vercel-deployment`](./agentic-awesome-skills-vercel-deployment) | Expert knowledge for deploying to Vercel with Next.js |
-| [`agentic-awesome-skills-vercel-deployments`](./agentic-awesome-skills-vercel-deployments) | Deploy frontend and full-stack apps on Vercel with previews, edge functions, |
 | [`agentic-awesome-skills-vercel-vgpu`](./agentic-awesome-skills-vercel-vgpu) | Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matched documentation. |
-| [`agentic-awesome-skills-vllm-server`](./agentic-awesome-skills-vllm-server) | Deploy and manage vLLM for high-throughput LLM inference. Configure continuous |
 | [`agentic-awesome-skills-vps-server-management`](./agentic-awesome-skills-vps-server-management) | Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows. |
-| [`agentic-awesome-skills-windows-ad`](./agentic-awesome-skills-windows-ad) | Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis, NTLM relay, and domain privilege-escalatio |
-| [`agentic-awesome-skills-windows-server`](./agentic-awesome-skills-windows-server) | Administer Windows Server systems. Manage IIS, Active Directory, and |
 | [`agentic-awesome-skills-windows-shell-reliability`](./agentic-awesome-skills-windows-shell-reliability) | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. |
 | [`aglit`](./aglit) | Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Console or phone app. |
 | [`ai-inference-service-mesh`](./ai-inference-service-mesh) | Use verified service mesh patterns for AI inference traffic management, mTLS, |
@@ -239,11 +204,7 @@
 | [`netmiko-ssh-automation`](./netmiko-ssh-automation) | Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handli |
 | [`noaa-radar-satellite-fetching`](./noaa-radar-satellite-fetching) | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection. |
 | [`offensive-basic-exploitation`](./offensive-basic-exploitation) | Week 5 exploit development curriculum. Foundational exploitation techniques: controlling EIP/RIP, ROP chain construction, ret2libc, shellcode injection, heap sp |
-| [`offensive-shellcode`](./offensive-shellcode) |  |
 | [`offensive-windows-mitigations`](./offensive-windows-mitigations) | Deep-dive on Windows exploit mitigations: ASLR, DEP/NX, CFG, CET/Shadow Stack, SEHOP, Heap Guard, ACG, Arbitrary Code Guard. Covers both the protection mechanis |
-| [`openmontage-azure-speech-to-text`](./openmontage-azure-speech-to-text) | Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text, generating subtitles, or processing spoke |
-| [`openmontage-azure-text-to-speech`](./openmontage-azure-text-to-speech) | Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narration in OpenMontage. Optional cloud TTS pr |
-| [`openmontage-vercel-composition-patterns`](./openmontage-vercel-composition-patterns) | React composition patterns that scale. Use when refactoring components with |
 | [`openshift`](./openshift) | Manage Red Hat OpenShift clusters and deployments. |
 | [`opentelemetry`](./opentelemetry) | Instrument applications and infrastructure with OpenTelemetry for unified |
 | [`pc-parts-sold-prices`](./pc-parts-sold-prices) | Look up what used PC parts (GPU, CPU, RAM, motherboard, PSU) actually sell for from real eBay sold prices in 7 markets via the read-only pcprice.watch MCP serve |

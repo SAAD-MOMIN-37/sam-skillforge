@@ -4,7 +4,7 @@
 
 **04 - Backend, APIs & Databases**
 
-![Skills](https://img.shields.io/badge/Skills-85-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-77-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -21,10 +21,7 @@
 |---|---|
 | [`agent-payment-x402`](./agent-payment-x402) | Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports Base through agentwallet-sdk, X Layer thro |
 | [`agentic-awesome-skills-api-integration`](./agentic-awesome-skills-api-integration) | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. |
-| [`agentic-awesome-skills-carbium-solana-api`](./agentic-awesome-skills-carbium-solana-api) | Use Carbium's Solana mainnet API: JSON-RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and swap quotes that return unsigned transactions. Use when an app reads  |
 | [`agentic-awesome-skills-codebase-to-wordpress-converter`](./agentic-awesome-skills-codebase-to-wordpress-converter) | Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme. |
-| [`agentic-awesome-skills-ethalys-payment-guard`](./agentic-awesome-skills-ethalys-payment-guard) | Enforce spend limits, idempotency keys, and prompt-injection checks before financial transfers, paid API calls, or wallet actions. |
-| [`agentic-awesome-skills-hotapi`](./agentic-awesome-skills-hotapi) | Plan and test HotAPI media integrations with cost quotes, task IDs, bounded polling, idempotent retries and webhook validation. |
 | [`agentic-awesome-skills-n8n-expression-syntax`](./agentic-awesome-skills-n8n-expression-syntax) | Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expr |
 | [`agentic-awesome-skills-odoo-accounting-setup`](./agentic-awesome-skills-odoo-accounting-setup) | Expert guide for configuring Odoo Accounting: chart of accounts, journals, fiscal positions, taxes, payment terms, and bank reconciliation. |
 | [`agentic-awesome-skills-odoo-ecommerce-configurator`](./agentic-awesome-skills-odoo-ecommerce-configurator) | Expert guide for Odoo eCommerce and Website: product catalog, payment providers, shipping methods, SEO, and order-to-fulfillment workflow. |
@@ -38,16 +35,12 @@
 | [`agentic-awesome-skills-odoo-upgrade-advisor`](./agentic-awesome-skills-odoo-upgrade-advisor) | Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation. |
 | [`agentic-awesome-skills-odoo-woocommerce-bridge`](./agentic-awesome-skills-odoo-woocommerce-bridge) | Sync Odoo with WooCommerce: products, inventory, orders, and customers via WooCommerce REST API and Odoo external API. |
 | [`agentic-awesome-skills-pakistan-payments-stack`](./agentic-awesome-skills-pakistan-payments-stack) | Design and implement production-grade Pakistani payment integrations (JazzCash, Easypaisa, bank/PSP rails, optional Raast) for SaaS with PKR billing, webhook re |
-| [`agentic-awesome-skills-payment-accounting`](./agentic-awesome-skills-payment-accounting) | Payment voucher register: payment number and date, paid to and purpose, mode, gross amount, TDS rate and deducted, net paid, invoice allocation, ledger and reco |
 | [`agentic-awesome-skills-payment-integration`](./agentic-awesome-skills-payment-integration) | Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payment |
-| [`agentic-awesome-skills-payments-received`](./agentic-awesome-skills-payments-received) | Payments received log: reference, client and invoice, amount and currency, payment date and method, withholding tax, bank account, received-by and receipt-sent  |
 | [`agentic-awesome-skills-paypal-integration`](./agentic-awesome-skills-paypal-integration) | Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund workflows. |
 | [`agentic-awesome-skills-shopify-apps`](./agentic-awesome-skills-shopify-apps) | Expert patterns for Shopify app development including Remix/React |
 | [`agentic-awesome-skills-shopify-automation`](./agentic-awesome-skills-shopify-automation) | Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-shopify-development`](./agentic-awesome-skills-shopify-development) | Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. |
-| [`agentic-awesome-skills-shopify-review-triage`](./agentic-awesome-skills-shopify-review-triage) | Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, pricing confusion, feature requests, and an expl |
 | [`agentic-awesome-skills-stripe-automation`](./agentic-awesome-skills-stripe-automation) | Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products, refunds. Always search tools first for current schemas. |
-| [`agentic-awesome-skills-tds-booking-payment`](./agentic-awesome-skills-tds-booking-payment) | TDS register: payee PAN, payment nature, rate and amount deducted, deposit date and challan reference, return filing and ledger variance. Use for TDS compliance |
 | [`agentic-awesome-skills-wordpress-plugin-development`](./agentic-awesome-skills-wordpress-plugin-development) | WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST API, security best practices, and WordPress 7.0 features: Real |
 | [`agentic-awesome-skills-wordpress-woocommerce-development`](./agentic-awesome-skills-wordpress-woocommerce-development) | WooCommerce store development workflow covering store setup, payment integration, shipping configuration, customization, and WordPress 7.0 features: AI connecto |
 | [`agirails-agent-payments`](./agirails-agent-payments) | AI agent payment infrastructure — ACTP escrow, x402 instant payments, USDC settlement on Base L2. Interactive onboarding: asks your preferences, generates custo |
@@ -79,7 +72,6 @@
 | [`odoo-shopify-integration`](./odoo-shopify-integration) | Connect Odoo with Shopify: sync products, inventory, orders, and customers using the Shopify API and Odoo's external API or connector modules. |
 | [`odoo-upgrade-advisor`](./odoo-upgrade-advisor) | Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation. |
 | [`odoo-woocommerce-bridge`](./odoo-woocommerce-bridge) | Sync Odoo with WooCommerce: products, inventory, orders, and customers via WooCommerce REST API and Odoo external API. |
-| [`openmontage-bfl-api`](./openmontage-bfl-api) | BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints with Python and TypeS |
 | [`pakistan-payments-stack`](./pakistan-payments-stack) | Design and implement production-grade Pakistani payment integrations (JazzCash, Easypaisa, bank/PSP rails, optional Raast) for SaaS with PKR billing, webhook re |
 | [`payment-accounting`](./payment-accounting) | Payment voucher register: payment number and date, paid to and purpose, mode, gross amount, TDS rate and deducted, net paid, invoice allocation, ledger and reco |
 | [`payment-integration`](./payment-integration) | Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payment |

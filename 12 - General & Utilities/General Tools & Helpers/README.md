@@ -4,7 +4,7 @@
 
 **12 - General & Utilities**
 
-![Skills](https://img.shields.io/badge/Skills-404-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-397-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [12 - General & Utilities](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -29,7 +29,6 @@
 | [`anchor-text-analyzer`](./anchor-text-analyzer) | Anchor Text Analyzer. Use when working with links with anchor text and destinations. |
 | [`ar-status`](./ar-status) | Show autoresearch results and progress. Use when asked how an experiment runs, or /ar-status. |
 | [`archify`](./archify) | >- |
-| [`archify-archify`](./archify-archify) | >- |
 | [`article-illustrations`](./article-illustrations) | Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors. |
 | [`artifact-yylo`](./artifact-yylo) | Capture and retrieve durable YYLO Ledger artifact Records with intentional |
 | [`ask-questions-if-underspecified`](./ask-questions-if-underspecified) | Clarify requirements before implementing. Use when serious doubts arise. |
@@ -273,12 +272,7 @@
 | [`oneroster-csv-validator`](./oneroster-csv-validator) | Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key references, and encoding sanit |
 | [`openclaw-local-mac-mini`](./openclaw-local-mac-mini) | Set up OpenClaw locally and run it reliably on a Mac mini for private, |
 | [`opencode-delegate`](./opencode-delegate) | Delegate coding tasks to the OpenCode CLI only when the user explicitly |
-| [`openmontage-faceswap`](./openmontage-faceswap) | / |
-| [`openmontage-heygen`](./openmontage-heygen) | / |
 | [`openmontage-hyperframes`](./openmontage-hyperframes) | > |
-| [`openmontage-manimce-best-practices`](./openmontage-manimce-best-practices) | / |
-| [`openmontage-manimgl-best-practices`](./openmontage-manimgl-best-practices) | / |
-| [`openmontage-visual-style`](./openmontage-visual-style) | / |
 | [`openspec-apply-change`](./openspec-apply-change) | Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user s |
 | [`openspec-archive-change`](./openspec-archive-change) | Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Als |
 | [`openspec-explore`](./openspec-explore) | Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use w |
@@ -288,7 +282,6 @@
 | [`paperclip-board`](./paperclip-board) | > |
 | [`paperclip-create-plugin`](./paperclip-create-plugin) | > |
 | [`paperclip-dev-workspace-run-verify-fix`](./paperclip-dev-workspace-run-verify-fix) | > |
-| [`paperclip-follow-up-results`](./paperclip-follow-up-results) | Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution. |
 | [`paperclip-lite`](./paperclip-lite) | > |
 | [`paperclip-page`](./paperclip-page) | > |
 | [`paperclip-release`](./paperclip-release) | > |

@@ -4,7 +4,7 @@
 
 **02 - Frontend, UI & Design**
 
-![Skills](https://img.shields.io/badge/Skills-189-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-172-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -26,7 +26,6 @@
 | [`agentic-awesome-skills-angular-migration`](./agentic-awesome-skills-angular-migration) | Master AngularJS to Angular migration, including hybrid apps, component conversion, dependency injection changes, and routing migration. |
 | [`agentic-awesome-skills-angular-state-management`](./agentic-awesome-skills-angular-state-management) | Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing component stores, choosing between state solutio |
 | [`agentic-awesome-skills-angular-ui-patterns`](./agentic-awesome-skills-angular-ui-patterns) | Modern Angular UI patterns for loading states, error handling, and data display. Use when building UI components, handling async data, or managing component sta |
-| [`agentic-awesome-skills-anti-slop-design`](./agentic-awesome-skills-anti-slop-design) | Autonomous Principal Design Technologist. Cures vibe-coded software from AI frontend slop using curated token archetypes and 7-axis quality gating. |
 | [`agentic-awesome-skills-api-and-interface-design`](./agentic-awesome-skills-api-and-interface-design) | Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defini |
 | [`agentic-awesome-skills-astro`](./agentic-awesome-skills-astro) | Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support. |
 | [`agentic-awesome-skills-avalonia-viewmodels-zafiro`](./agentic-awesome-skills-avalonia-viewmodels-zafiro) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. |
@@ -44,24 +43,12 @@
 | [`agentic-awesome-skills-frontend-observability`](./agentic-awesome-skills-frontend-observability) | A portable, framework-agnostic field-side observability pattern for React or React Native integrations. |
 | [`agentic-awesome-skills-frontend-optimistic-mutations`](./agentic-awesome-skills-frontend-optimistic-mutations) | A portable, framework-agnostic discipline for the write path of any React or React Native app using a query/cache layer. |
 | [`agentic-awesome-skills-frontend-ui-engineering`](./agentic-awesome-skills-frontend-ui-engineering) | Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or whe |
-| [`agentic-awesome-skills-hunt-nextjs`](./agentic-awesome-skills-hunt-nextjs) | Hunt Next.js specific vulnerabilities |
 | [`agentic-awesome-skills-landing-page-generator`](./agentic-awesome-skills-landing-page-generator) | Generates high-converting Next.js/React landing pages with Tailwind CSS. Uses PAS, AIDA, and BAB frameworks for optimized copy/components (Heroes, Features, Pri |
-| [`agentic-awesome-skills-markstream-angular`](./agentic-awesome-skills-markstream-angular) | Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, and optional peer feature |
-| [`agentic-awesome-skills-markstream-nuxt`](./agentic-awesome-skills-markstream-nuxt) | Integrate markstream-vue into Nuxt 3 or 4 with SSR-safe client boundaries, renderer modes, explicit CSS, and browser-only optional peers. |
-| [`agentic-awesome-skills-markstream-react`](./agentic-awesome-skills-markstream-react) | Integrate the beta markstream-react renderer into React 18+ or Next.js with correct client/server entrypoints, CSS, streaming state, and component overrides. |
-| [`agentic-awesome-skills-markstream-svelte`](./agentic-awesome-skills-markstream-svelte) | Integrate the beta markstream-svelte renderer into Svelte 5 or SvelteKit with runes, explicit CSS, smooth streaming, workers, and SSR-safe boundaries. |
-| [`agentic-awesome-skills-markstream-vue`](./agentic-awesome-skills-markstream-vue) | Integrate markstream-vue into plain Vue 3 with renderer modes, code and DOM choices, streaming state, virtualization, optional peers, and scoped components. |
-| [`agentic-awesome-skills-markstream-vue2`](./agentic-awesome-skills-markstream-vue2) | Integrate markstream-vue2 into Vue 2.6 or 2.7 with correct Composition API decisions, CSS, streaming state, optional peers, and scoped overrides. |
-| [`agentic-awesome-skills-markstream-vue2-cli`](./agentic-awesome-skills-markstream-vue2-cli) | Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, and conservative code-block defaults. |
-| [`agentic-awesome-skills-markstream-vue2-vite`](./agentic-awesome-skills-markstream-vue2-vite) | Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Composition API compatibility, and safe streaming defaults. |
 | [`agentic-awesome-skills-nextjs-app-router-patterns`](./agentic-awesome-skills-nextjs-app-router-patterns) | Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React development. |
 | [`agentic-awesome-skills-nextjs-best-practices`](./agentic-awesome-skills-nextjs-best-practices) | Next.js App Router principles. Server Components, data fetching, routing patterns. |
 | [`agentic-awesome-skills-nextjs-supabase-auth`](./agentic-awesome-skills-nextjs-supabase-auth) | Expert integration of Supabase Auth with Next.js App Router |
-| [`agentic-awesome-skills-pick-ui-library`](./agentic-awesome-skills-pick-ui-library) | Choose a frontend library from Emil Kowalski’s curated list after checking the project’s existing stack and requirements. |
-| [`agentic-awesome-skills-product-design-harness`](./agentic-awesome-skills-product-design-harness) | Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision needs judgment before execution or the next  |
 | [`agentic-awesome-skills-rayden-code`](./agentic-awesome-skills-rayden-code) | Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns |
 | [`agentic-awesome-skills-react-best-practices`](./agentic-awesome-skills-react-best-practices) | Comprehensive performance optimization guide for React and Next.js applications, adapted from Vercel’s published guidance. Use when writing new React components |
-| [`agentic-awesome-skills-react-doctor-verified-cleanup`](./agentic-awesome-skills-react-doctor-verified-cleanup) | Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm entry points before removing dead modules. |
 | [`agentic-awesome-skills-react-flow-architect`](./agentic-awesome-skills-react-flow-architect) | Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management. |
 | [`agentic-awesome-skills-react-flow-node-ts`](./agentic-awesome-skills-react-flow-node-ts) | Create React Flow node components following established patterns with proper TypeScript types and store integration. |
 | [`agentic-awesome-skills-react-modernization`](./agentic-awesome-skills-react-modernization) | Master React version upgrades, class to hooks migration, concurrent features adoption, and codemods for automated transformation. |
@@ -69,7 +56,6 @@
 | [`agentic-awesome-skills-react-patterns`](./agentic-awesome-skills-react-patterns) | Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices. |
 | [`agentic-awesome-skills-react-state-management`](./agentic-awesome-skills-react-state-management) | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing b |
 | [`agentic-awesome-skills-react-ui-patterns`](./agentic-awesome-skills-react-ui-patterns) | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states. |
-| [`agentic-awesome-skills-saas-billing-ui-edge-cases`](./agentic-awesome-skills-saas-billing-ui-edge-cases) | Audit and implement production SaaS checkout, dunning, proration, payment confirmation, and cancel-retention UI edge cases in React TSX or Tailwind HTML. |
 | [`agentic-awesome-skills-senior-frontend`](./agentic-awesome-skills-senior-frontend) | Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Next.js performance, an |
 | [`agentic-awesome-skills-shadcn`](./agentic-awesome-skills-shadcn) | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems. |
 | [`agentic-awesome-skills-styleseed-design-review`](./agentic-awesome-skills-styleseed-design-review) | Reviews UI/frontend code and tells you exactly why it \"looks AI-generated\" — then how to fix it. |
@@ -94,7 +80,6 @@
 | [`claude-code-templates-astro`](./claude-code-templates-astro) | Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support. |
 | [`claude-code-templates-avalonia-viewmodels-zafiro`](./claude-code-templates-avalonia-viewmodels-zafiro) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. |
 | [`claude-code-templates-cc-skill-frontend-patterns`](./claude-code-templates-cc-skill-frontend-patterns) | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. |
-| [`claude-code-templates-frontend-design`](./claude-code-templates-frontend-design) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making ch |
 | [`claude-code-templates-frontend-dev-guidelines`](./claude-code-templates-frontend-dev-guidelines) | Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with fe |
 | [`claude-code-templates-nextjs-app-router-patterns`](./claude-code-templates-nextjs-app-router-patterns) | Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React development. |
 | [`claude-code-templates-nextjs-best-practices`](./claude-code-templates-nextjs-best-practices) | Next.js App Router principles. Server Components, data fetching, routing patterns. |
@@ -111,7 +96,6 @@
 | [`claude-skills-landing-page-generator`](./claude-skills-landing-page-generator) | Use when asked for a landing, marketing or campaign page as a Next.js TSX component with Tailwind. Scaffolds it with landing_page_scaffolder.py using PAS, AIDA  |
 | [`claude-skills-senior-frontend`](./claude-skills-senior-frontend) | Build and review React, Next.js, TypeScript or Tailwind frontends: components, scaffolding, performance and bundle size. Use whenever the user wants a new compo |
 | [`code-showcase-react-ui-patterns`](./code-showcase-react-ui-patterns) | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states. |
-| [`coolify-tailwindcss-development`](./coolify-tailwindcss-development) | Always invoke when the user's message includes 'tailwind' in any form. Also invoke for: building responsive grid layouts (multi-column card grids, product grids |
 | [`cs-frontend-engineer`](./cs-frontend-engineer) | ../../../agents/engineering/cs-frontend-engineer.md |
 | [`cs-frontend-review`](./cs-frontend-review) | ../../../commands/cs-frontend-review.md |
 | [`design-it`](./design-it) | Routes frontend design tasks to 48 specific UI styles. Triggers for websites, app screens, or UI components requesting a specific aesthetic. |
@@ -159,7 +143,6 @@
 | [`nextjs-turbopack`](./nextjs-turbopack) | Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middlew |
 | [`nuxt4-patterns`](./nuxt4-patterns) | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. Use when building o |
 | [`openmontage-tailwind-design-system`](./openmontage-tailwind-design-system) | Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implemen |
-| [`openmontage-vercel-react-best-practices`](./openmontage-vercel-react-best-practices) | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js c |
 | [`papermark-frontend-design`](./papermark-frontend-design) | Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts,  |
 | [`papermark-vercel-react-best-practices`](./papermark-vercel-react-best-practices) | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js c |
 | [`pb-sdk`](./pb-sdk) | JavaScript SDK usage for PocketBase client applications. Use when calling PocketBase from frontend or Node.js, authenticating users, subscribing to realtime eve |

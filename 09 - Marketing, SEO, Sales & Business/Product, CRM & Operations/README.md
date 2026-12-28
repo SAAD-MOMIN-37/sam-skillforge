@@ -4,7 +4,7 @@
 
 **09 - Marketing, SEO, Sales & Business**
 
-![Skills](https://img.shields.io/badge/Skills-275-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-236-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -20,69 +20,34 @@
 | Skill | Description |
 |---|---|
 | [`Claude-BugHunter-hunt-business-logic`](./Claude-BugHunter-hunt-business-logic) | Hunting skill for business logic vulnerabilities. Built from 25 cited public bug bounty reports. Covers coupon-race-stacking (Instacart, Stripe, Reverb), negati |
-| [`agentic-awesome-skills-ai-competitor-title-rewriter`](./agentic-awesome-skills-ai-competitor-title-rewriter) | AI Competitor Title Rewriter. Use when working with competitor title and your page topic. |
 | [`agentic-awesome-skills-airtable-automation`](./agentic-awesome-skills-airtable-automation) | Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-asana-automation`](./agentic-awesome-skills-asana-automation) | Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first for current schemas. |
-| [`agentic-awesome-skills-boring-marketing-ads-incrementality-check`](./agentic-awesome-skills-boring-marketing-ads-incrementality-check) | Design a matched ad pause test using call or sales logs. |
-| [`agentic-awesome-skills-boring-marketing-ai-search`](./agentic-awesome-skills-boring-marketing-ai-search) | Audit and improve a brand's citations in AI search results. |
-| [`agentic-awesome-skills-boring-marketing-audience-research`](./agentic-awesome-skills-boring-marketing-audience-research) | Mine public conversations for audience segments and verbatim customer language. |
-| [`agentic-awesome-skills-boring-marketing-brand-voice`](./agentic-awesome-skills-boring-marketing-brand-voice) | Extract a brand voice profile with evidence and observable writing checks. |
-| [`agentic-awesome-skills-boring-marketing-competitive-intel`](./agentic-awesome-skills-boring-marketing-competitive-intel) | Compare competitor positioning, offers, ads and public customer feedback. |
-| [`agentic-awesome-skills-boring-marketing-creative`](./agentic-awesome-skills-boring-marketing-creative) | Plan and produce campaign visuals, product media and short advertising videos. |
-| [`agentic-awesome-skills-boring-marketing-find-local-clients`](./agentic-awesome-skills-boring-marketing-find-local-clients) | Build a ranked list of local businesses from public search and directory evidence. |
-| [`agentic-awesome-skills-boring-marketing-first-screen-check`](./agentic-awesome-skills-boring-marketing-first-screen-check) | Audit what a mobile visitor sees on an ad destination or business homepage. |
-| [`agentic-awesome-skills-boring-marketing-google-ads-tracking`](./agentic-awesome-skills-boring-marketing-google-ads-tracking) | Audit Google Ads lead signals and plan or verify tracking corrections. |
-| [`agentic-awesome-skills-boring-marketing-google-business-profile`](./agentic-awesome-skills-boring-marketing-google-business-profile) | Audit a Google Business Profile against nearby competitors and draft profile posts. |
-| [`agentic-awesome-skills-boring-marketing-landing-page`](./agentic-awesome-skills-boring-marketing-landing-page) | Build or audit a mobile-first offer page with message match and conversion checks. |
-| [`agentic-awesome-skills-boring-marketing-long-form-article`](./agentic-awesome-skills-boring-marketing-long-form-article) | Research and draft a long-form guide with sourced facts and platform-specific edits. |
-| [`agentic-awesome-skills-boring-marketing-performance-review`](./agentic-awesome-skills-boring-marketing-performance-review) | Analyze campaign data to identify a measurable bottleneck and rank next tests. |
-| [`agentic-awesome-skills-boring-marketing-positioning-angles`](./agentic-awesome-skills-boring-marketing-positioning-angles) | Build positioning options and an ad matrix from customer and competitive research. |
-| [`agentic-awesome-skills-boring-marketing-reviews`](./agentic-awesome-skills-boring-marketing-reviews) | Assess review coverage, draft owner replies and plan compliant review requests. |
-| [`agentic-awesome-skills-boring-marketing-service-area-pages`](./agentic-awesome-skills-boring-marketing-service-area-pages) | Create distinct local service pages backed by credible evidence for each location. |
-| [`agentic-awesome-skills-boring-marketing-speed-to-lead`](./agentic-awesome-skills-boring-marketing-speed-to-lead) | Analyze missed calls and response time, then design a follow-up workflow. |
-| [`agentic-awesome-skills-boring-marketing-start-here`](./agentic-awesome-skills-boring-marketing-start-here) | Build project marketing context from business evidence and route work to a matching skill. |
 | [`agentic-awesome-skills-brand-guidelines-anthropic`](./agentic-awesome-skills-brand-guidelines-anthropic) | To access Anthropic's official brand identity and style resources, use this skill. |
-| [`agentic-awesome-skills-brand-kit-print-collateral`](./agentic-awesome-skills-brand-kit-print-collateral) | Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM, finish, safe margin, print method, quantity |
-| [`agentic-awesome-skills-brand-motion-guidelines`](./agentic-awesome-skills-brand-motion-guidelines) | Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”. |
 | [`agentic-awesome-skills-brand-perception-psychologist`](./agentic-awesome-skills-brand-perception-psychologist) | Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position. |
-| [`agentic-awesome-skills-brand-vibes`](./agentic-awesome-skills-brand-vibes) | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn. |
 | [`agentic-awesome-skills-business-analyst`](./agentic-awesome-skills-business-analyst) | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predictive models |
-| [`agentic-awesome-skills-business-continuity`](./agentic-awesome-skills-business-continuity) | Develop business continuity plans and impact analysis. Implement BCP |
 | [`agentic-awesome-skills-co-marketing`](./agentic-awesome-skills-co-marketing) | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. |
 | [`agentic-awesome-skills-competitor-alternatives`](./agentic-awesome-skills-competitor-alternatives) | You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine v |
 | [`agentic-awesome-skills-competitor-analysis`](./agentic-awesome-skills-competitor-analysis) | Research competitors with Browserbase discovery, enrichment lanes, screenshots, matrices, and HTML reports. |
-| [`agentic-awesome-skills-competitor-backlink-idea-generator`](./agentic-awesome-skills-competitor-backlink-idea-generator) | Competitor Backlink Idea Generator. Use when working with your niche and competitor backlink examples or export. |
-| [`agentic-awesome-skills-competitor-gap-analyzer`](./agentic-awesome-skills-competitor-gap-analyzer) | Competitor Gap Analyzer. Use when working with your offering and at least one competitor profile. |
-| [`agentic-awesome-skills-competitor-keyword-overlap-checker`](./agentic-awesome-skills-competitor-keyword-overlap-checker) | Competitor Keyword Overlap Checker. Use when working with two labeled keyword sets. |
 | [`agentic-awesome-skills-competitor-profiling`](./agentic-awesome-skills-competitor-profiling) | When the user wants to research, profile, or analyze competitors from their URLs. |
-| [`agentic-awesome-skills-competitor-summary-report-creator`](./agentic-awesome-skills-competitor-summary-report-creator) | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. |
 | [`agentic-awesome-skills-discord-automation`](./agentic-awesome-skills-discord-automation) | Automate Discord tasks via Rube MCP (Composio): messages, channels, roles, webhooks, reactions. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-discord-bot-architect`](./agentic-awesome-skills-discord-bot-architect) | Specialized skill for building production-ready Discord bots. |
 | [`agentic-awesome-skills-docs-as-marketing`](./agentic-awesome-skills-docs-as-marketing) | Transform documentation into a powerful marketing channel that attracts, converts, and retains developers. |
-| [`agentic-awesome-skills-fontsona-brand-fonts`](./agentic-awesome-skills-fontsona-brand-fonts) | Set pages, slides and documents in the user's own brand fonts: read their saved type preset from Fontsona over MCP, apply its stylesheet and pass on font risks. |
 | [`agentic-awesome-skills-hubspot-automation`](./agentic-awesome-skills-hubspot-automation) | Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using Composio integration. |
 | [`agentic-awesome-skills-hubspot-integration`](./agentic-awesome-skills-hubspot-integration) | Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations, webhooks, and custom objects. Covers No |
-| [`agentic-awesome-skills-hunt-business-logic`](./agentic-awesome-skills-hunt-business-logic) | Hunting skill for business logic vulnerabilities. |
 | [`agentic-awesome-skills-intercom-automation`](./agentic-awesome-skills-intercom-automation) | Automate Intercom tasks via Rube MCP (Composio): conversations, contacts, companies, segments, admins. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-jira-automation`](./agentic-awesome-skills-jira-automation) | Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-linear-automation`](./agentic-awesome-skills-linear-automation) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. |
 | [`agentic-awesome-skills-linear-claude-skill`](./agentic-awesome-skills-linear-claude-skill) | Manage Linear issues, projects, and teams |
-| [`agentic-awesome-skills-local-business-demo-pitch`](./agentic-awesome-skills-local-business-demo-pitch) | Run demo-first local business outreach: verify a shop's facts, build a demo site, draft a pitch for human approval, and track follow-ups. Use to find first webs |
 | [`agentic-awesome-skills-market-sizing-analysis`](./agentic-awesome-skills-market-sizing-analysis) | Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market  |
-| [`agentic-awesome-skills-marketing-mindset`](./agentic-awesome-skills-marketing-mindset) | Use when a user asks how to win first customers, whether doing X will produce Y, how to write an ad or judge a marketing test — a marketer's decision framework, |
 | [`agentic-awesome-skills-marketing-plan`](./agentic-awesome-skills-marketing-plan) | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. |
 | [`agentic-awesome-skills-marketing-psychology`](./agentic-awesome-skills-marketing-psychology) | Apply behavioral science and mental models to marketing decisions, prioritized using a psychological leverage and feasibility scoring system. |
 | [`agentic-awesome-skills-monday-automation`](./agentic-awesome-skills-monday-automation) | Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube MCP (Composio). Always search tools first for curre |
 | [`agentic-awesome-skills-notion-automation`](./agentic-awesome-skills-notion-automation) | Automate Notion tasks via Rube MCP (Composio): pages, databases, blocks, comments, users. Always search tools first for current schemas. |
-| [`agentic-awesome-skills-notion-manual-import`](./agentic-awesome-skills-notion-manual-import) | Notion Manual Import: the Notion step for any module - CSV, property mapping, import steps and verification for the field list the active module confirmed. Use  |
 | [`agentic-awesome-skills-notion-template-business`](./agentic-awesome-skills-notion-template-business) | Expert in building and selling Notion templates as a business - not |
 | [`agentic-awesome-skills-odoo-sales-crm-expert`](./agentic-awesome-skills-odoo-sales-crm-expert) | Expert guide for Odoo Sales and CRM: pipeline stages, quotation templates, pricelists, sales teams, lead scoring, and forecasting. |
-| [`agentic-awesome-skills-offer-appointment`](./agentic-awesome-skills-offer-appointment) | Offer register: candidate, position, department, employment type, offered salary and currency, offer date and expiry, joining date, probation, approver and sign |
 | [`agentic-awesome-skills-offers`](./agentic-awesome-skills-offers) | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarci |
 | [`agentic-awesome-skills-pipedrive-automation`](./agentic-awesome-skills-pipedrive-automation) | Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and pipeline management via Rube MCP (Composio). Always search to |
 | [`agentic-awesome-skills-pitch-psychologist`](./agentic-awesome-skills-pitch-psychologist) | Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when presentations need stronger progression. |
-| [`agentic-awesome-skills-ppl-personal-crm`](./agentic-awesome-skills-ppl-personal-crm) | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log interactions and manage relationship follow-ups. |
-| [`agentic-awesome-skills-product-engineering-competitor-analysis`](./agentic-awesome-skills-product-engineering-competitor-analysis) | Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate. |
 | [`agentic-awesome-skills-product-manager`](./agentic-awesome-skills-product-manager) | Review product decisions, discovery evidence and requirements, and turn them into measurable experiments or delivery plans. |
 | [`agentic-awesome-skills-product-manager-toolkit`](./agentic-awesome-skills-product-manager-toolkit) | Essential tools and frameworks for modern product management, from discovery to delivery. |
 | [`agentic-awesome-skills-product-marketing`](./agentic-awesome-skills-product-marketing) | When the user wants to create or update their product marketing context document. |
@@ -94,9 +59,7 @@
 | [`agentic-awesome-skills-startup-analyst`](./agentic-awesome-skills-startup-analyst) | Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies. |
 | [`agentic-awesome-skills-startup-business-analyst-business-case`](./agentic-awesome-skills-startup-business-analyst-business-case) | Generate comprehensive investor-ready business case document with |
 | [`agentic-awesome-skills-startup-business-analyst-financial-projections`](./agentic-awesome-skills-startup-business-analyst-financial-projections) | Create detailed 3-5 year financial model with revenue, costs, cash |
-| [`agentic-awesome-skills-startup-credits`](./agentic-awesome-skills-startup-credits) | Find the startup credits, discounts and free plans a company can get for the tools its project already uses, and say which ones it does not qualify for and why. |
 | [`agentic-awesome-skills-startup-financial-modeling`](./agentic-awesome-skills-startup-financial-modeling) | Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups. |
-| [`agentic-awesome-skills-startup-it-troubleshooting`](./agentic-awesome-skills-startup-it-troubleshooting) | Practical IT troubleshooting playbooks for small teams without dedicated |
 | [`agentic-awesome-skills-telegram`](./agentic-awesome-skills-telegram) | Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhooks, inline keyboards, grupos, canais. Boilerplates Node.js e Python. |
 | [`agentic-awesome-skills-telegram-automation`](./agentic-awesome-skills-telegram-automation) | Automate Telegram tasks via Rube MCP (Composio): send messages, manage chats, share photos/documents, and handle bot commands. Always search tools first for cur |
 | [`agentic-awesome-skills-telegram-bot-builder`](./agentic-awesome-skills-telegram-bot-builder) | Expert in building Telegram bots that solve real problems - from |
@@ -142,7 +105,6 @@
 | [`career-ops`](./career-ops) | Open-source AI job search agent for AI coding CLIs: evaluate offers, |
 | [`cdo-review`](./cdo-review) | Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data monetization. |
 | [`cfo-advisor`](./cfo-advisor) | Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Load whenever the user asks how long the cash lasts, if burn is  |
-| [`claude-code-templates-brand-guidelines`](./claude-code-templates-brand-guidelines) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color |
 | [`claude-code-templates-brand-guidelines-anthropic`](./claude-code-templates-brand-guidelines-anthropic) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color |
 | [`claude-code-templates-discord-bot-architect`](./claude-code-templates-discord-bot-architect) | Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive c |
 | [`claude-code-templates-hubspot-integration`](./claude-code-templates-hubspot-integration) | Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations, webhooks, and custom objects. Covers No |
@@ -152,7 +114,6 @@
 | [`claude-code-templates-product-manager-toolkit`](./claude-code-templates-product-manager-toolkit) | Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, and go-to-market str |
 | [`claude-code-templates-salesforce-development`](./claude-code-templates-salesforce-development) | Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex triggers and classes, REST/Bulk APIs, Connected Apps, and Sal |
 | [`claude-code-templates-slack-automation`](./claude-code-templates-slack-automation) | Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit. |
-| [`claude-code-templates-slack-gif-creator`](./claude-code-templates-slack-gif-creator) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request a |
 | [`claude-code-templates-telegram-bot-builder`](./claude-code-templates-telegram-bot-builder) | This skill should be used when the user asks to "create a Telegram bot", "build a Telegram chatbot", "set up a Telegram webhook", "add inline keyboards to a bot |
 | [`claude-code-templates-telegram-mini-app`](./claude-code-templates-telegram-mini-app) | Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Covers the TON ecosystem, Telegram Web App API, pay |
 | [`claude-skills-brand-guidelines`](./claude-skills-brand-guidelines) | Use when writing or enforcing brand guidelines (colors, typography, logo rules, imagery, tone of voice), or checking an asset against them. Builds the color sys |

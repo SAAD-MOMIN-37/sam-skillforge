@@ -4,7 +4,7 @@
 
 **10 - Docs, Content & Productivity**
 
-![Skills](https://img.shields.io/badge/Skills-338-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-310-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -25,9 +25,7 @@
 | [`agentic-awesome-skills-architecture`](./agentic-awesome-skills-architecture) | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing sys |
 | [`agentic-awesome-skills-architecture-decision-records`](./agentic-awesome-skills-architecture-decision-records) | Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant te |
 | [`agentic-awesome-skills-architecture-patterns`](./agentic-awesome-skills-architecture-patterns) | Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to build maintainable, testable, and  |
-| [`agentic-awesome-skills-architecture-review`](./agentic-awesome-skills-architecture-review) | Review repository architecture using Ontoly Software Graph and MCP capabilities. |
 | [`agentic-awesome-skills-audio-transcriber`](./agentic-awesome-skills-audio-transcriber) | Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration |
-| [`agentic-awesome-skills-blockvectra-docs`](./agentic-awesome-skills-blockvectra-docs) | Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for source guidance, not blockchain execution. |
 | [`agentic-awesome-skills-brain-to-docs`](./agentic-awesome-skills-brain-to-docs) | Interview the user to turn project vision and decisions into README and ADR documentation. |
 | [`agentic-awesome-skills-c4-architecture-c4-architecture`](./agentic-awesome-skills-c4-architecture-c4-architecture) | Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach. |
 | [`agentic-awesome-skills-c4-code`](./agentic-awesome-skills-c4-code) | Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signatures, argu |
@@ -35,60 +33,38 @@
 | [`agentic-awesome-skills-c4-container`](./agentic-awesome-skills-c4-container) | Expert C4 Container-level documentation specialist. |
 | [`agentic-awesome-skills-c4-context`](./agentic-awesome-skills-c4-context) | Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external d |
 | [`agentic-awesome-skills-changelog-automation`](./agentic-awesome-skills-changelog-automation) | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes |
-| [`agentic-awesome-skills-changelog-entry`](./agentic-awesome-skills-changelog-entry) | Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or PR. Groups changes into Added/Changed/Deprecated/Removed/Fixe |
 | [`agentic-awesome-skills-changelog-updates`](./agentic-awesome-skills-changelog-updates) | Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning communication, breakin |
 | [`agentic-awesome-skills-code-documentation-code-explain`](./agentic-awesome-skills-code-documentation-code-explain) | You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdowns. Transform diffic |
 | [`agentic-awesome-skills-code-documentation-doc-generate`](./agentic-awesome-skills-code-documentation-doc-generate) | Compatibility alias of documentation-generation-doc-generate. Generate scoped documentation from verified source while preserving existing callers of this ID. |
-| [`agentic-awesome-skills-contract-document-renewal`](./agentic-awesome-skills-contract-document-renewal) | Contract register: counterparty, owner, start and end dates, auto-renewal flag, renewal notice deadline, value and tax basis. Use for renewal tracking and notic |
 | [`agentic-awesome-skills-cv-generator`](./agentic-awesome-skills-cv-generator) | Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD targeting, seniority adaptation, and humanize |
 | [`agentic-awesome-skills-daily-news-report`](./agentic-awesome-skills-daily-news-report) | Scrapes content based on a preset URL list, filters high-quality technical information, and generates daily Markdown reports. |
 | [`agentic-awesome-skills-doc2math`](./agentic-awesome-skills-doc2math) | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty. |
 | [`agentic-awesome-skills-docs-architect`](./agentic-awesome-skills-docs-architect) | Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form t |
-| [`agentic-awesome-skills-docs-generator`](./agentic-awesome-skills-docs-generator) | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF write-ups, and signature-analysis documentat |
-| [`agentic-awesome-skills-docs-guard`](./agentic-awesome-skills-docs-guard) | Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs, tutorials, and documentation sites. |
-| [`agentic-awesome-skills-document-app`](./agentic-awesome-skills-document-app) | Document the app'': write or refresh an app''s system docs from its code. ''Are the docs right?'': check mode, which only reports where docs and code disagree. |
-| [`agentic-awesome-skills-document-management-system`](./agentic-awesome-skills-document-management-system) | Document register: type, owner, upload and signed dates, version, storage link, confidentiality and signature-required flag. Use for document control. |
 | [`agentic-awesome-skills-documentation`](./agentic-awesome-skills-documentation) | Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing. |
 | [`agentic-awesome-skills-documentation-and-adrs`](./agentic-awesome-skills-documentation-and-adrs) | Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that f |
 | [`agentic-awesome-skills-documentation-generation-doc-generate`](./agentic-awesome-skills-documentation-generation-doc-generate) | Generate API, architecture or user documentation from current code and tests; validate examples and label gaps without inventing behavior or deploying a site. |
 | [`agentic-awesome-skills-documentation-templates`](./agentic-awesome-skills-documentation-templates) | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. |
 | [`agentic-awesome-skills-docusign-automation`](./agentic-awesome-skills-docusign-automation) | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search tools first for current schemas. |
-| [`agentic-awesome-skills-editorial-academic-slides`](./agentic-awesome-skills-editorial-academic-slides) | Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for papers, lab meetings, and course talks. |
 | [`agentic-awesome-skills-effect-smol-ai-docs`](./agentic-awesome-skills-effect-smol-ai-docs) | Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage. |
 | [`agentic-awesome-skills-effect-smol-jsdocs`](./agentic-awesome-skills-effect-smol-jsdocs) | Write or review Effect public JSDoc against declaration, implementation, call-site and doctest evidence. |
 | [`agentic-awesome-skills-employment-contract-templates`](./agentic-awesome-skills-employment-contract-templates) | Templates and patterns for creating draft employment documentation for jurisdiction-specific legal review including contracts, offer letters, and HR policies. |
-| [`agentic-awesome-skills-extract-document-data`](./agentic-awesome-skills-extract-document-data) | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips |
-| [`agentic-awesome-skills-gdocs-agent-memory`](./agentic-awesome-skills-gdocs-agent-memory) | Use when a coding agent in ephemeral cloud VMs needs persistent cross-session memory in a 2-tab Google Doc with hot/cold token discipline, secret blocking, and  |
 | [`agentic-awesome-skills-gh-image`](./agentic-awesome-skills-gh-image) | Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attach a screenshot to a PR, issue, or comment, or to embed befor |
 | [`agentic-awesome-skills-google-docs-automation`](./agentic-awesome-skills-google-docs-automation) | Read and edit Google Docs through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification. |
 | [`agentic-awesome-skills-google-slides-automation`](./agentic-awesome-skills-google-slides-automation) | Read and edit Google Slides through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification. |
 | [`agentic-awesome-skills-grill-with-docs`](./agentic-awesome-skills-grill-with-docs) | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
-| [`agentic-awesome-skills-image-ocr`](./agentic-awesome-skills-image-ocr) | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8  |
 | [`agentic-awesome-skills-imagen`](./agentic-awesome-skills-imagen) | AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, documentation, and design assets. |
 | [`agentic-awesome-skills-improve-codebase-architecture`](./agentic-awesome-skills-improve-codebase-architecture) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
 | [`agentic-awesome-skills-interview-style-doc-building`](./agentic-awesome-skills-interview-style-doc-building) | Build structured strategy documents by asking one question at a time and patching the file. |
 | [`agentic-awesome-skills-langchain-architecture`](./agentic-awesome-skills-langchain-architecture) | Master the LangChain framework for building sophisticated LLM applications with agents, chains, memory, and tool integration. |
 | [`agentic-awesome-skills-lightning-architecture-review`](./agentic-awesome-skills-lightning-architecture-review) | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs. Covers trust models, on-chain foot |
-| [`agentic-awesome-skills-md2video-audio`](./agentic-awesome-skills-md2video-audio) | Convert Markdown documents into narrated MP4 videos with synchronized visuals and voice narration. |
 | [`agentic-awesome-skills-obsidian-markdown`](./agentic-awesome-skills-obsidian-markdown) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in  |
-| [`agentic-awesome-skills-omnipdf`](./agentic-awesome-skills-omnipdf) | Typeset Markdown as a polished PDF with themes and publication checks. Merge PDFs with bookmarks, make scans searchable, extract tables, compress files and veri |
 | [`agentic-awesome-skills-pdf-conversion-router`](./agentic-awesome-skills-pdf-conversion-router) | Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the agent must choose the best extraction route, |
-| [`agentic-awesome-skills-photo-slideshow`](./agentic-awesome-skills-photo-slideshow) | Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”. |
 | [`agentic-awesome-skills-planning-with-files`](./agentic-awesome-skills-planning-with-files) | Work like Manus: Use persistent markdown files as your \"working memory on disk.\ |
-| [`agentic-awesome-skills-presentation-deck`](./agentic-awesome-skills-presentation-deck) | Build an evidence-linked slide register after context-first intake. Use when an SME needs a presentation deck, speaker notes, or a structured business story. |
-| [`agentic-awesome-skills-presentation-video`](./agentic-awesome-skills-presentation-video) | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”. |
 | [`agentic-awesome-skills-read-all-adrs`](./agentic-awesome-skills-read-all-adrs) | Read every ADR in a project before summarizing architectural context or decisions. |
 | [`agentic-awesome-skills-readme`](./agentic-awesome-skills-readme) | You are an expert technical writer creating comprehensive project documentation. Write an accurate README sized to the project and task, with verified setup ins |
 | [`agentic-awesome-skills-robius-app-architecture`](./agentic-awesome-skills-robius-app-architecture) | / |
 | [`agentic-awesome-skills-site-architecture`](./agentic-awesome-skills-site-architecture) | Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping pages, sections, and site structure, but no |
-| [`agentic-awesome-skills-slideshow`](./agentic-awesome-skills-slideshow) | Build live HyperFrames slide decks with fragments, branching hotspots and presenter notes. |
 | [`agentic-awesome-skills-software-architecture`](./agentic-awesome-skills-software-architecture) | Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, in any case that re |
-| [`agentic-awesome-skills-sop-company-wiki`](./agentic-awesome-skills-sop-company-wiki) | SOP and company wiki register: title, category, department, owner, version, priority and review dates. Use for process documentation. |
-| [`agentic-awesome-skills-source-document-filing`](./agentic-awesome-skills-source-document-filing) | Source document register: document type and number, party, amount, index key, storage location, retention period and verification. Use for document filing. |
-| [`agentic-awesome-skills-tech-writing-proofread`](./agentic-awesome-skills-tech-writing-proofread) | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized Original → Suggestion  |
-| [`agentic-awesome-skills-trtc-docs`](./agentic-awesome-skills-trtc-docs) | Check Tencent RTC pricing, quotas, errors, API usage, product comparisons and migration decisions against official documentation. |
-| [`agentic-awesome-skills-url-to-markdown`](./agentic-awesome-skills-url-to-markdown) | Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its source URL. |
-| [`agentic-awesome-skills-verify-document`](./agentic-awesome-skills-verify-document) | Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a payslip, invoice, bank sta |
 | [`agentic-awesome-skills-video-content-extractor`](./agentic-awesome-skills-video-content-extractor) | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped te |
 | [`agentic-awesome-skills-wiki-architect`](./agentic-awesome-skills-wiki-architect) | You are a documentation architect that produces structured wiki catalogues and onboarding guides from codebases. |
 | [`agentic-awesome-skills-wiki-builder`](./agentic-awesome-skills-wiki-builder) | Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs. |
@@ -97,8 +73,6 @@
 | [`agentic-awesome-skills-wiki-qa`](./agentic-awesome-skills-wiki-qa) | Answer repository questions grounded entirely in source code evidence. Use when user asks a question about the codebase, user wants to understand a specific fil |
 | [`agentic-awesome-skills-wiki-researcher`](./agentic-awesome-skills-wiki-researcher) | You are an expert software engineer and systems analyst. Use when user asks \"how does X work\" with expectation of depth, user wants to understand a complex sy |
 | [`agentic-awesome-skills-wiki-vitepress`](./agentic-awesome-skills-wiki-vitepress) | Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive Mermaid diagrams. Use when user asks to \"build a  |
-| [`agentic-awesome-skills-wiki-yylo`](./agentic-awesome-skills-wiki-yylo) | Use YYLO Ledger wiki Records as durable project knowledge. Search before |
-| [`agentic-awesome-skills-wikivectors`](./agentic-awesome-skills-wikivectors) | Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API or MCP. Use when you need fresh, cited Wik |
 | [`architect-review`](./architect-review) | Master software architect specializing in modern architecture |
 | [`architecture`](./architecture) | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing sys |
 | [`architecture-decision-records`](./architecture-decision-records) | Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant te |
@@ -165,7 +139,6 @@
 | [`doc-chaser-lite`](./doc-chaser-lite) | Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short brief plus the practice profile. A strict sub |
 | [`doc-maintenance`](./doc-maintenance) | > |
 | [`doc2math`](./doc2math) | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty. |
-| [`docs`](./docs) |  |
 | [`docs-architect`](./docs-architect) | Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form t |
 | [`docs-demo`](./docs-demo) | Add an interactive demo to the Remotion documentation. Use when creating a new <Demo> component for docs pages. |
 | [`docs-generator`](./docs-generator) | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF write-ups, and signature-analysis documentat |
@@ -218,7 +191,6 @@
 | [`gsd-ns-context`](./gsd-ns-context) | codebase intel / map graphify docs learnings mempalace |
 | [`gstack-plan`](./gstack-plan) | Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and end with a plan to build. (gstack) |
 | [`handoff`](./handoff) | Compact the current conversation into a handoff document for another agent to pick up. |
-| [`hyperframes-changelog-video`](./hyperframes-changelog-video) | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey c |
 | [`hyperframes-slideshow`](./hyperframes-slideshow) | Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes prese |
 | [`image-enhancer`](./image-enhancer) | Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documen |
 | [`image-ocr`](./image-ocr) | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8  |

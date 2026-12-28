@@ -4,7 +4,7 @@
 
 **11 - Game Dev & 3D**
 
-![Skills](https://img.shields.io/badge/Skills-168-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-129-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -21,56 +21,18 @@
 |---|---|
 | [`add-community-extension`](./add-community-extension) | Add a community extension to the Spec Kit catalog from a GitHub issue submission. USE FOR: processing extension submission issues, validating catalog entries, u |
 | [`add-community-skill`](./add-community-skill) | > |
-| [`agentic-awesome-skills-blender-folk-horror-style`](./agentic-awesome-skills-blender-folk-horror-style) | Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling. |
-| [`agentic-awesome-skills-blender-voxel-style`](./agentic-awesome-skills-blender-voxel-style) | Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets. |
 | [`agentic-awesome-skills-brand-guidelines-community`](./agentic-awesome-skills-brand-guidelines-community) | Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and typography only when that brand is requested. |
 | [`agentic-awesome-skills-community-building`](./agentic-awesome-skills-community-building) | When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. |
-| [`agentic-awesome-skills-gamedev-performance-optimization`](./agentic-awesome-skills-gamedev-performance-optimization) | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spik |
-| [`agentic-awesome-skills-gamedev-router`](./agentic-awesome-skills-gamedev-router) | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pyg |
-| [`agentic-awesome-skills-godot-2d-movement`](./agentic-awesome-skills-godot-2d-movement) | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test |
-| [`agentic-awesome-skills-godot-3d-essentials`](./agentic-awesome-skills-godot-3d-essentials) | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a he |
 | [`agentic-awesome-skills-godot-4-migration`](./agentic-awesome-skills-godot-4-migration) | Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax changes, Tweens, and exports. |
-| [`agentic-awesome-skills-godot-animation`](./agentic-awesome-skills-godot-animation) | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test. |
-| [`agentic-awesome-skills-godot-audio`](./agentic-awesome-skills-godot-audio) | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync. |
-| [`agentic-awesome-skills-godot-gdscript`](./agentic-awesome-skills-godot-gdscript) | GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code. |
-| [`agentic-awesome-skills-godot-gdscript-headless-testing`](./agentic-awesome-skills-godot-gdscript-headless-testing) | Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges. |
 | [`agentic-awesome-skills-godot-gdscript-patterns`](./agentic-awesome-skills-godot-gdscript-patterns) | Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learn |
-| [`agentic-awesome-skills-godot-multiplayer`](./agentic-awesome-skills-godot-multiplayer) | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test. |
-| [`agentic-awesome-skills-godot-nodes-scenes`](./agentic-awesome-skills-godot-nodes-scenes) | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids. |
-| [`agentic-awesome-skills-godot-physics`](./agentic-awesome-skills-godot-physics) | Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D defa |
-| [`agentic-awesome-skills-godot-resources`](./agentic-awesome-skills-godot-resources) | Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading |
-| [`agentic-awesome-skills-godot-shaders`](./agentic-awesome-skills-godot-shaders) | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x po |
-| [`agentic-awesome-skills-godot-signals-groups`](./agentic-awesome-skills-godot-signals-groups) | Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts. |
-| [`agentic-awesome-skills-godot-tilemap`](./agentic-awesome-skills-godot-tilemap) | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. |
-| [`agentic-awesome-skills-godot-ui-control`](./agentic-awesome-skills-godot-ui-control) | Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check. |
-| [`agentic-awesome-skills-guest-posting-opportunity-finder`](./agentic-awesome-skills-guest-posting-opportunity-finder) | Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list. |
 | [`agentic-awesome-skills-hugging-face-community-evals`](./agentic-awesome-skills-hugging-face-community-evals) | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between v |
-| [`agentic-awesome-skills-huggingface-community-evals`](./agentic-awesome-skills-huggingface-community-evals) | Evaluate Hugging Face Hub models with Inspect using local GPU inference or explicitly approved remote providers. |
 | [`agentic-awesome-skills-internal-comms-community`](./agentic-awesome-skills-internal-comms-community) | Compatibility alias for internal-comms: draft status updates, newsletters and FAQs from approved sources. |
 | [`agentic-awesome-skills-minecraft-bukkit-pro`](./agentic-awesome-skills-minecraft-bukkit-pro) | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. |
-| [`agentic-awesome-skills-online-community-research`](./agentic-awesome-skills-online-community-research) | Find public online communities in a niche: VK groups, LinkedIn groups and Discord servers, with member counts and links. Use for audience or community research. |
-| [`agentic-awesome-skills-ranking-opportunity-finder`](./agentic-awesome-skills-ranking-opportunity-finder) | Ranking Opportunity Finder. Use when working with query/page performance export or dated ranking evidence. |
-| [`agentic-awesome-skills-reel-minecraft`](./agentic-awesome-skills-reel-minecraft) | Makes a Minecraft-style blocky voxel animation for a reel. |
 | [`agentic-awesome-skills-startup-business-analyst-market-opportunity`](./agentic-awesome-skills-startup-business-analyst-market-opportunity) | Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
 | [`agentic-awesome-skills-unity-ai-game-creator`](./agentic-awesome-skills-unity-ai-game-creator) | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development proced |
-| [`agentic-awesome-skills-unity-animation`](./agentic-awesome-skills-unity-animation) | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. |
-| [`agentic-awesome-skills-unity-build-pipeline`](./agentic-awesome-skills-unity-build-pipeline) | Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless b |
-| [`agentic-awesome-skills-unity-build-size`](./agentic-awesome-skills-unity-build-size) | Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers. |
-| [`agentic-awesome-skills-unity-csharp-scripting`](./agentic-awesome-skills-unity-csharp-scripting) | Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests. |
 | [`agentic-awesome-skills-unity-developer`](./agentic-awesome-skills-unity-developer) | Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform deplo |
 | [`agentic-awesome-skills-unity-ecs-patterns`](./agentic-awesome-skills-unity-ecs-patterns) | Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler. |
-| [`agentic-awesome-skills-unity-input-system`](./agentic-awesome-skills-unity-input-system) | Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes. |
-| [`agentic-awesome-skills-unity-navmesh`](./agentic-awesome-skills-unity-navmesh) | Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes. |
-| [`agentic-awesome-skills-unity-physics`](./agentic-awesome-skills-unity-physics) | Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. |
-| [`agentic-awesome-skills-unity-scriptableobjects`](./agentic-awesome-skills-unity-scriptableobjects) | Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from cod |
-| [`agentic-awesome-skills-unity-tilemap-2d`](./agentic-awesome-skills-unity-tilemap-2d) | Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile. |
-| [`agentic-awesome-skills-unreal-behavior-trees`](./agentic-awesome-skills-unreal-behavior-trees) | Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an |
-| [`agentic-awesome-skills-unreal-blueprints`](./agentic-awesome-skills-unreal-blueprints) | Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers. |
-| [`agentic-awesome-skills-unreal-cpp-gameplay`](./agentic-awesome-skills-unreal-cpp-gameplay) | Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds. |
 | [`agentic-awesome-skills-unreal-engine-cpp-pro`](./agentic-awesome-skills-unreal-engine-cpp-pro) | Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, and best practices. |
-| [`agentic-awesome-skills-unreal-enhanced-input`](./agentic-awesome-skills-unreal-enhanced-input) | Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys. |
-| [`agentic-awesome-skills-unreal-niagara`](./agentic-awesome-skills-unreal-niagara) | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim. |
-| [`agentic-awesome-skills-unreal-packaging`](./agentic-awesome-skills-unreal-packaging) | Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading. |
 | [`anatomy`](./anatomy) | Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet o |
 | [`awesome-gamedev-agent-skills-godot-2d-movement`](./awesome-gamedev-agent-skills-godot-2d-movement) | > |
 | [`awesome-gamedev-agent-skills-godot-3d-essentials`](./awesome-gamedev-agent-skills-godot-3d-essentials) | > |
@@ -121,7 +83,6 @@
 | [`community-marketing`](./community-marketing) | When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack,  |
 | [`community-pr-readiness-check`](./community-pr-readiness-check) | >- |
 | [`community-sweep`](./community-sweep) | Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, ex |
-| [`coolify-socialite-development`](./coolify-socialite-development) | Manages OAuth social authentication with Laravel Socialite. Activate when adding social login providers; configuring OAuth redirect/callback flows; retrieving a |
 | [`create-community-node-lint-rule`](./create-community-node-lint-rule) | >- |
 | [`customer-success-manager`](./customer-success-manager) | Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py, churn with churn_risk_analyzer.py and u |
 | [`events`](./events) | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, sho |

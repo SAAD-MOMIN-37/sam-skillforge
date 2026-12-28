@@ -4,7 +4,7 @@
 
 **03 - Mobile & Native Apps**
 
-![Skills](https://img.shields.io/badge/Skills-168-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-147-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -20,26 +20,14 @@
 | Skill | Description |
 |---|---|
 | [`add-effect`](./add-effect) | Add a new effect to @remotion/effects, including implementation, package exports, docs, demos, preview images, Remotion skill updates, formatting, and builds. |
-| [`agentic-awesome-skills-ai-chat-export-to-obsidian`](./agentic-awesome-skills-ai-chat-export-to-obsidian) | Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib. |
 | [`agentic-awesome-skills-android-cli`](./agentic-awesome-skills-android-cli) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool |
 | [`agentic-awesome-skills-android-dev`](./agentic-awesome-skills-android-dev) | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. |
 | [`agentic-awesome-skills-android-jetpack-compose-expert`](./agentic-awesome-skills-android-jetpack-compose-expert) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. |
 | [`agentic-awesome-skills-android-ui-journey-testing`](./agentic-awesome-skills-android-ui-journey-testing) | XML-specified Android UI journey testing, interactive step execution, assertion verification, and JSON outcome reporting. |
 | [`agentic-awesome-skills-android_ui_verification`](./agentic-awesome-skills-android_ui_verification) | Automated end-to-end UI testing and verification on an Android Emulator using ADB. |
-| [`agentic-awesome-skills-animate-expo`](./agentic-awesome-skills-animate-expo) | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. |
 | [`agentic-awesome-skills-azure-monitor-opentelemetry-exporter-java`](./agentic-awesome-skills-azure-monitor-opentelemetry-exporter-java) | Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azure Monitor/Application Insights. |
 | [`agentic-awesome-skills-azure-monitor-opentelemetry-exporter-py`](./agentic-awesome-skills-azure-monitor-opentelemetry-exporter-py) | Azure Monitor OpenTelemetry Exporter for Python. Use for low-level OpenTelemetry export to Application Insights. |
-| [`agentic-awesome-skills-blender-export-pipeline`](./agentic-awesome-skills-blender-export-pipeline) | Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MC |
-| [`agentic-awesome-skills-blender-godot-export`](./agentic-awesome-skills-blender-godot-export) | Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP. |
-| [`agentic-awesome-skills-blender-unity-export`](./agentic-awesome-skills-blender-unity-export) | Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP. |
-| [`agentic-awesome-skills-blender-unreal-export`](./agentic-awesome-skills-blender-unreal-export) | Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP. |
-| [`agentic-awesome-skills-chatexport-need-miner`](./agentic-awesome-skills-chatexport-need-miner) | Mines offline Telegram Desktop chat exports (result.json) for unmet market needs and product opportunities using chunked streaming and verbatim quote grounding. |
-| [`agentic-awesome-skills-csv-manual-export`](./agentic-awesome-skills-csv-manual-export) | CSV Manual Export: a UTF-8 CSV template from a confirmed field list, empty by default, with no invented columns or values. Use for an import, staging or handoff |
-| [`agentic-awesome-skills-dart`](./agentic-awesome-skills-dart) | Language-specific super-code guidelines for dart. |
-| [`agentic-awesome-skills-data-export-engine`](./agentic-awesome-skills-data-export-engine) | Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and status. Use for export audit trails. |
-| [`agentic-awesome-skills-diagnose-android-overheating`](./agentic-awesome-skills-diagnose-android-overheating) | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery drain with read-only ADB evidence and approv |
 | [`agentic-awesome-skills-electron-development`](./agentic-awesome-skills-electron-development) | Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, electron-builder packaging, code signing |
-| [`agentic-awesome-skills-expo-animation`](./agentic-awesome-skills-expo-animation) | Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device. |
 | [`agentic-awesome-skills-expo-api-routes`](./agentic-awesome-skills-expo-api-routes) | Guidelines for creating API routes in Expo Router with EAS Hosting |
 | [`agentic-awesome-skills-expo-cicd-workflows`](./agentic-awesome-skills-expo-cicd-workflows) | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, ment |
 | [`agentic-awesome-skills-expo-dev-client`](./agentic-awesome-skills-expo-dev-client) | Build Expo app for development |
@@ -49,19 +37,11 @@
 | [`agentic-awesome-skills-expo-ui-jetpack-compose`](./agentic-awesome-skills-expo-ui-jetpack-compose) | Build Android-native Expo SDK 55 UI with Jetpack Compose views/modifiers, Host sizing and platform-specific integration. |
 | [`agentic-awesome-skills-flutter-expert`](./agentic-awesome-skills-flutter-expert) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. |
 | [`agentic-awesome-skills-frontend-mobile-development-component-scaffold`](./agentic-awesome-skills-frontend-mobile-development-component-scaffold) | Scaffold React and React Native components with TypeScript, accessibility, tests, styles, and documentation. |
-| [`agentic-awesome-skills-godot-export`](./agentic-awesome-skills-godot-export) | Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. |
-| [`agentic-awesome-skills-kotlin`](./agentic-awesome-skills-kotlin) | Language-specific super-code guidelines for kotlin. |
 | [`agentic-awesome-skills-kotlin-coroutines-expert`](./agentic-awesome-skills-kotlin-coroutines-expert) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. |
 | [`agentic-awesome-skills-mobile-developer`](./agentic-awesome-skills-mobile-developer) | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, a |
-| [`agentic-awesome-skills-mobile-friendly-test`](./agentic-awesome-skills-mobile-friendly-test) | Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML. |
-| [`agentic-awesome-skills-mobile-games`](./agentic-awesome-skills-mobile-games) | Mobile game development principles. Touch input, battery, performance, app stores. |
-| [`agentic-awesome-skills-mobile-native`](./agentic-awesome-skills-mobile-native) | Improve mobile web behavior for touch, viewport sizing, safe areas, inputs, scrolling, and native-feeling interaction. |
 | [`agentic-awesome-skills-react-native-architecture`](./agentic-awesome-skills-react-native-architecture) | Architecture and integration patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architec |
 | [`agentic-awesome-skills-react-native-skills`](./agentic-awesome-skills-react-native-skills) | Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior. |
-| [`agentic-awesome-skills-redock-mobile-workflow`](./agentic-awesome-skills-redock-mobile-workflow) | Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan. |
 | [`agentic-awesome-skills-sybil-local-studio-test-t3-mobile`](./agentic-awesome-skills-sybil-local-studio-test-t3-mobile) | Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific controls. |
-| [`agentic-awesome-skills-trtc-chat-android`](./agentic-awesome-skills-trtc-chat-android) | Android Chat (IM) integration for TUIKit: View/Compose UI integration, customization, troubleshooting, demo data and capability boundaries. |
-| [`agentic-awesome-skills-typescript-isolated-declaration-exports`](./agentic-awesome-skills-typescript-isolated-declaration-exports) | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check. |
 | [`agentic-awesome-skills-upgrading-expo`](./agentic-awesome-skills-upgrading-expo) | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | [`ahrefs-research`](./ahrefs-research) | Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics and find editorial fit. |
 | [`ai-chat-export-to-obsidian`](./ai-chat-export-to-obsidian) | Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib. |
@@ -155,7 +135,6 @@
 | [`nanoclaw-repl`](./nanoclaw-repl) | Operate and extend NanoClaw, ECC's zero-dependency session-aware REPL, with persistent markdown-backed sessions and slash commands for model switching, skill lo |
 | [`offensive-initial-access`](./offensive-initial-access) | Initial access techniques checklist: phishing (spear/smishing), credential stuffing, exposed service exploitation, supply chain attacks, watering hole, VPN/RDP  |
 | [`offensive-z-wave`](./offensive-z-wave) | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (modern) ECDH com |
-| [`openmontage-lottie-bodymovin`](./openmontage-lottie-bodymovin) | Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects |
 | [`partspec`](./partspec) | Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, FreeCAD, and SolidC |
 | [`paywalls`](./paywalls) | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgr |
 | [`photopea-embedded-editor`](./photopea-embedded-editor) | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and the full Photoshop-compatible API. |

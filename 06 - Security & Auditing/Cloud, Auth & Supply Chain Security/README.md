@@ -4,7 +4,7 @@
 
 **06 - Security & Auditing**
 
-![Skills](https://img.shields.io/badge/Skills-96-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-78-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -21,12 +21,6 @@
 |---|---|
 | [`access-review`](./access-review) | Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare |
 | [`agent-skill-security-audit`](./agent-skill-security-audit) | Offline static security scanner for Agent Skills (SKILL.md, .zip, ~/.claude/skills, ~/.cursor/skills) detecting bundled node_modules, prompt smuggling, and Lead |
-| [`agentic-awesome-skills-access-review`](./agentic-awesome-skills-access-review) | Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare |
-| [`agentic-awesome-skills-aws-compliance-checker`](./agentic-awesome-skills-aws-compliance-checker) | Automated compliance checking against CIS, PCI-DSS, HIPAA, and SOC 2 benchmarks |
-| [`agentic-awesome-skills-aws-secrets-manager`](./agentic-awesome-skills-aws-secrets-manager) | Store and rotate secrets in AWS Secrets Manager. |
-| [`agentic-awesome-skills-aws-secrets-rotation`](./agentic-awesome-skills-aws-secrets-rotation) | Automate AWS secrets rotation for RDS, API keys, and credentials |
-| [`agentic-awesome-skills-aws-security-audit`](./agentic-awesome-skills-aws-security-audit) | Comprehensive AWS security posture assessment using AWS CLI and security best practices |
-| [`agentic-awesome-skills-azure-keyvault`](./agentic-awesome-skills-azure-keyvault) | Manage secrets and certificates in Azure Key Vault. Configure access |
 | [`agentic-awesome-skills-azure-keyvault-certificates-rust`](./agentic-awesome-skills-azure-keyvault-certificates-rust) | Azure Key Vault Certificates SDK for Rust. Use for creating, importing, and managing certificates. |
 | [`agentic-awesome-skills-azure-keyvault-keys-rust`](./agentic-awesome-skills-azure-keyvault-keys-rust) | Azure Key Vault Keys SDK for Rust. Use for creating, managing, and using cryptographic keys. Triggers: "keyvault keys rust", "KeyClient rust", "create key rust" |
 | [`agentic-awesome-skills-azure-keyvault-keys-ts`](./agentic-awesome-skills-azure-keyvault-keys-ts) | Manage cryptographic keys using Azure Key Vault Keys SDK for JavaScript (@azure/keyvault-keys). Use when creating, encrypting/decrypting, signing, or rotating k |
@@ -37,23 +31,11 @@
 | [`agentic-awesome-skills-azure-security-keyvault-keys-java`](./agentic-awesome-skills-azure-security-keyvault-keys-java) | Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, performing encrypt/decrypt/sign/verify operat |
 | [`agentic-awesome-skills-azure-security-keyvault-secrets-java`](./agentic-awesome-skills-azure-security-keyvault-secrets-java) | Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, connection strings, or other sensitive co |
 | [`agentic-awesome-skills-cloud-penetration-testing`](./agentic-awesome-skills-cloud-penetration-testing) | Conduct comprehensive security assessments of cloud infrastructure across Microsoft Azure, Amazon Web Services (AWS), and Google Cloud Platform (GCP). |
-| [`agentic-awesome-skills-container-hardening`](./agentic-awesome-skills-container-hardening) | Secure Docker images and container runtime configurations. |
 | [`agentic-awesome-skills-container-security-hardening`](./agentic-awesome-skills-container-security-hardening) | > |
-| [`agentic-awesome-skills-disaster-recovery`](./agentic-awesome-skills-disaster-recovery) | Plan service recovery after an outage. Set RTO and RPO targets, compare recovery strategies and prepare AWS cross-region failover runbooks and recovery drills. |
-| [`agentic-awesome-skills-epub-accessibility-audit`](./agentic-awesome-skills-epub-accessibility-audit) | Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment targets, a11y metadat |
-| [`agentic-awesome-skills-fedramp-compliance`](./agentic-awesome-skills-fedramp-compliance) | Implement FedRAMP requirements for federal cloud services. Configure |
-| [`agentic-awesome-skills-gcp-audit-logs`](./agentic-awesome-skills-gcp-audit-logs) | Review Google Cloud Audit Logs, Data Access settings and export sinks. Use for Cloud Logging queries, BigQuery analysis and audit alerts in GCP. |
-| [`agentic-awesome-skills-hashicorp-vault`](./agentic-awesome-skills-hashicorp-vault) | Manage secrets and PKI with HashiCorp Vault. |
 | [`agentic-awesome-skills-k8s-security-policies`](./agentic-awesome-skills-k8s-security-policies) | Guide for NetworkPolicy, RBAC, and Pod Security Admission/Standards (PodSecurityPolicy was removed in Kubernetes1.25) in Kubernetes. |
-| [`agentic-awesome-skills-legal-compliance-vault`](./agentic-awesome-skills-legal-compliance-vault) | Legal and compliance document vault: document type, framework, owner and department, effective and expiry dates, renewal flag, storage link, confidentiality and |
-| [`agentic-awesome-skills-model-supply-chain-security`](./agentic-awesome-skills-model-supply-chain-security) | Secure the AI model supply chain with artifact signing, provenance attestation, |
 | [`agentic-awesome-skills-production-audit`](./agentic-awesome-skills-production-audit) | Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe idempotency, mobile UX, and deployment health. |
-| [`agentic-awesome-skills-rds-pg14-audit`](./agentic-awesome-skills-rds-pg14-audit) | Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. Use when asked what staying on RDS PostgreSQ |
 | [`agentic-awesome-skills-secrets-management`](./agentic-awesome-skills-secrets-management) | Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools. |
-| [`agentic-awesome-skills-security-checklist`](./agentic-awesome-skills-security-checklist) | Review a scoped architecture against evidence-based network, identity, data, secrets, dependency and incident-response controls. |
-| [`agentic-awesome-skills-supply-chain-security`](./agentic-awesome-skills-supply-chain-security) | Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dependency provenance,  |
 | [`agentic-awesome-skills-vibe-code-auditor`](./agentic-awesome-skills-vibe-code-auditor) | Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks. |
-| [`agentic-awesome-skills-vibecode-launch-audit`](./agentic-awesome-skills-vibecode-launch-audit) | Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, security headers, OG/llms.txt, and JSX bugs. |
 | [`apt29`](./apt29) | APT29 (Cozy Bear / Midnight Blizzard, SVR) adversary-emulation playbook — malware-light cloud-identity espionage: no-MFA password spray, OAuth consent/token abu |
 | [`aws-compliance-checker`](./aws-compliance-checker) | Automated compliance checking against CIS, PCI-DSS, HIPAA, and SOC 2 benchmarks |
 | [`aws-secrets-manager`](./aws-secrets-manager) | Store and rotate secrets in AWS Secrets Manager. |
