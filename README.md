@@ -8,8 +8,9 @@
 [![Total Skills](https://img.shields.io/badge/Skills-11,365-0EA5E9?style=for-the-badge)](./catalog.json)
 [![Domains](https://img.shields.io/badge/Domains-12-10B981?style=for-the-badge)](#end-to-end-categorization)
 [![Subcategories](https://img.shields.io/badge/Subcategories-32-8B5CF6?style=for-the-badge)](#end-to-end-categorization)
+[![Tools Vault](https://img.shields.io/badge/Companion-sam--tools--vault-F59E0B?style=for-the-badge)](https://github.com/SAAD-MOMIN-37/sam-tools-vault)
 
-[Watch 1080p MP4](./assets/sam-skillforge-launch.mp4) · [Film Script](./FILM_SCRIPT.md) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [Tools & Libraries](./TOOLS_AND_LIBRARIES.md)
+[Watch 1080p MP4](./assets/sam-skillforge-launch.mp4) · [Film Script](./FILM_SCRIPT.md) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [sam-tools-vault](https://github.com/SAAD-MOMIN-37/sam-tools-vault)
 
 <br/>
 
@@ -19,6 +20,18 @@
 
 <sub>Built with <b>Cinetic Studio (Remotion 4)</b> · Click the video above for full <code>1920×1080</code> 30fps MP4 · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
 
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/architecture.svg" width="100%" alt="Zero-Duplicate Junction Architecture"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/vault-stats.svg" width="100%" alt="Vault Distribution by Domain"/>
 </div>
 
 ---
@@ -91,6 +104,8 @@ All **11,365 skills** live at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and
 
 ---
 
-## Standalone Tools, Engines & Libraries
+## Companion Repository: Standalone Tools, Engines & Libraries
 
-Non-skill repositories (3D/physics engines, video tools, AEC/BIM platforms, UI frameworks, and MCP servers without `SKILL.md` packs) are indexed separately in [**TOOLS_AND_LIBRARIES.md**](./TOOLS_AND_LIBRARIES.md).
+All **74** non-skill open-source repositories (3D/physics engines, video automation like `MoneyPrinterTurbo`, AEC/BIM platforms, UI frameworks, MCP servers, and self-hosted AI apps) now live in their own dedicated repository:
+
+👉 [**SAAD-MOMIN-37/sam-tools-vault**](https://github.com/SAAD-MOMIN-37/sam-tools-vault) *(also mirrored locally in [`TOOLS_AND_LIBRARIES.md`](./TOOLS_AND_LIBRARIES.md))*
