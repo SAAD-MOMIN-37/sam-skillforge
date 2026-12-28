@@ -1,0 +1,177 @@
+# 08 - Data Science, ML & Research / Bio, Chem & Scientific Research
+
+**171 skills** · [Back to 08 - Data Science, ML & Research](../README.md) · [Back to Vault Root](../../README.md)
+
+| Skill | Description |
+|---|---|
+| [`360-feedback-system`](./360-feedback-system) | 360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or pe |
+| [`access-matrix`](./access-matrix) | Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JSON Schema or Notion on request. Use for acc |
+| [`accounting-software-selection`](./accounting-software-selection) | Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting sof |
+| [`advanced-analytics-dashboard`](./advanced-analytics-dashboard) | Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request.  |
+| [`agentic-awesome-skills-advanced-analytics-dashboard`](./agentic-awesome-skills-advanced-analytics-dashboard) | Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request.  |
+| [`agentic-awesome-skills-ai-schema-generator`](./agentic-awesome-skills-ai-schema-generator) | AI Schema Generator. Use when working with visible page content and page URL. |
+| [`agentic-awesome-skills-ai-schema-markup-generator`](./agentic-awesome-skills-ai-schema-markup-generator) | Schema Markup Generator. Use when working with entity type or page facts and canonical page URL. |
+| [`agentic-awesome-skills-apify-actor-development`](./agentic-awesome-skills-apify-actor-development) | Create, modify and validate Apify Actors with scoped inputs, storage schemas, runtime logic and deployment review. |
+| [`agentic-awesome-skills-apify-generate-output-schema`](./agentic-awesome-skills-apify-generate-output-schema) | Generate output schemas (dataset_schema.json, output_schema.json, key_value_store_schema.json) |
+| [`agentic-awesome-skills-apify-ultimate-scraper`](./agentic-awesome-skills-apify-ultimate-scraper) | Use when asked to scrape public posts, reviews or listings via Apify. Select an Actor, check its schema and costs, then run an approved extraction and export CS |
+| [`agentic-awesome-skills-astropy`](./agentic-awesome-skills-astropy) | Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis. |
+| [`agentic-awesome-skills-azure-ai-textanalytics-py`](./agentic-awesome-skills-azure-ai-textanalytics-py) | Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language proce |
+| [`agentic-awesome-skills-biome-toolchain`](./agentic-awesome-skills-biome-toolchain) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc |
+| [`agentic-awesome-skills-biopython`](./agentic-awesome-skills-biopython) | Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionality for sequence manipulation, file I/O, dat |
+| [`agentic-awesome-skills-citation-management`](./agentic-awesome-skills-citation-management) | Manage citations systematically throughout the research and writing process. |
+| [`agentic-awesome-skills-claude-ally-health`](./agentic-awesome-skills-claude-ally-health) | A health assistant skill for medical information analysis, symptom tracking, and wellness guidance. |
+| [`agentic-awesome-skills-claude-scientific-skills`](./agentic-awesome-skills-claude-scientific-skills) | Scientific research and analysis skills |
+| [`agentic-awesome-skills-dialectic-citation-guard`](./agentic-awesome-skills-dialectic-citation-guard) | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy. |
+| [`agentic-awesome-skills-family-health-analyzer`](./agentic-awesome-skills-family-health-analyzer) | 整理家族病史和已知健康记录，识别需要医生或遗传咨询师评估的线索，不计算未经验证的个体发病概率 |
+| [`agentic-awesome-skills-fda-483-readiness`](./agentic-awesome-skills-fda-483-readiness) | Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response. |
+| [`agentic-awesome-skills-fda-crl-pai-cmc-readiness`](./agentic-awesome-skills-fda-crl-pai-cmc-readiness) | Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and M |
+| [`agentic-awesome-skills-featured-tool-schema-generator`](./agentic-awesome-skills-featured-tool-schema-generator) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. |
+| [`agentic-awesome-skills-geo-schema`](./agentic-awesome-skills-geo-schema) | Schema.org structured data audit and generation optimized for AI discoverability |
+| [`agentic-awesome-skills-google-analytics-automation`](./agentic-awesome-skills-google-analytics-automation) | Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key events. Always search tools first for curre |
+| [`agentic-awesome-skills-graphql-schema`](./agentic-awesome-skills-graphql-schema) | GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, working with Apollo Client, or generating types. |
+| [`agentic-awesome-skills-health-trend-analyzer`](./agentic-awesome-skills-health-trend-analyzer) | 分析一段时间内健康数据的趋势和模式。关联药物、症状、生命体征、化验结果和其他健康指标的变化。识别令人担忧的趋势、改善情况，并提供数据驱动的洞察。当用户询问健康趋势、模式、随时间的变化或"我的健康状况有什么变化？"时使用。支持多维度分析（体重/BMI、症状、药物依从性、化验结果、情绪睡眠），相关性分析，变化检测，以及交互 |
+| [`agentic-awesome-skills-health-wellness`](./agentic-awesome-skills-health-wellness) | Wellbeing check-in register: anonymous flag, department, check-in date, wellbeing score, stress and energy levels, support and resource flags, confidentiality a |
+| [`agentic-awesome-skills-healthcare-job-search`](./agentic-awesome-skills-healthcare-job-search) | Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians) and the hourly pay employers post, via CareJobs.Now's free MC |
+| [`agentic-awesome-skills-json-schema-manual`](./agentic-awesome-skills-json-schema-manual) | JSON Schema Manual: draft 2020-12 validation schema from a confirmed field list, with required and enum values only where confirmed. Use for an API or import co |
+| [`agentic-awesome-skills-local-citation-finder`](./agentic-awesome-skills-local-citation-finder) | Local Citation Finder. Use when working with business category and service location. |
+| [`agentic-awesome-skills-local-schema-builder`](./agentic-awesome-skills-local-schema-builder) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. |
+| [`agentic-awesome-skills-matplotlib`](./agentic-awesome-skills-matplotlib) | Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots. |
+| [`agentic-awesome-skills-mental-health-analyzer`](./agentic-awesome-skills-mental-health-analyzer) | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 |
+| [`agentic-awesome-skills-monte-carlo-asset-health`](./agentic-awesome-skills-monte-carlo-asset-health) | Assess a Monte Carlo data asset’s freshness, alerts, monitoring coverage and upstream health. |
+| [`agentic-awesome-skills-occupational-health-analyzer`](./agentic-awesome-skills-occupational-health-analyzer) | 分析职业健康数据、识别工作相关健康风险、评估职业健康状况、提供个性化职业健康建议。支持与睡眠、运动、心理健康等其他健康数据的关联分析。 |
+| [`agentic-awesome-skills-oral-health-analyzer`](./agentic-awesome-skills-oral-health-analyzer) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 |
+| [`agentic-awesome-skills-plotly`](./agentic-awesome-skills-plotly) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentatio |
+| [`agentic-awesome-skills-pubmed-database`](./agentic-awesome-skills-pubmed-database) | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython  |
+| [`agentic-awesome-skills-pyarrow-parquet-datasets`](./agentic-awesome-skills-pyarrow-parquet-datasets) | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow. |
+| [`agentic-awesome-skills-pyiceberg-schema-field-identity`](./agentic-awesome-skills-pyiceberg-schema-field-identity) | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions. |
+| [`agentic-awesome-skills-qiskit`](./agentic-awesome-skills-qiskit) | Build and transpile Qiskit circuits, test local simulators and prepare authorized hardware workloads with Sampler/Estimator primitives. |
+| [`agentic-awesome-skills-research-dataset-discovery`](./agentic-awesome-skills-research-dataset-discovery) | Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, an |
+| [`agentic-awesome-skills-rich-elicitation`](./agentic-awesome-skills-rich-elicitation) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. |
+| [`agentic-awesome-skills-schema-markup`](./agentic-awesome-skills-schema-markup) | Design, validate, and optimize schema.org structured data for eligibility, correctness, and measurable SEO impact. |
+| [`agentic-awesome-skills-schema-markup-generator`](./agentic-awesome-skills-schema-markup-generator) | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, an |
+| [`agentic-awesome-skills-scientific-writing`](./agentic-awesome-skills-scientific-writing) | Draft and revise scientific manuscripts with evidence-based structure, citation verification, reporting guidelines and venue-specific formatting. |
+| [`agentic-awesome-skills-sea-legal-citation-research`](./agentic-awesome-skills-sea-legal-citation-research) | Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia, Brunei, and Sri Lanka using primary-sourc |
+| [`agentic-awesome-skills-seo-aeo-schema-generator`](./agentic-awesome-skills-seo-aeo-schema-generator) | Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility. |
+| [`agentic-awesome-skills-seo-health-score-calculator`](./agentic-awesome-skills-seo-health-score-calculator) | SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric. |
+| [`agentic-awesome-skills-seo-schema`](./agentic-awesome-skills-seo-schema) | > |
+| [`agentic-awesome-skills-sexual-health-analyzer`](./agentic-awesome-skills-sexual-health-analyzer) | Sexual Health Analyzer |
+| [`agentic-awesome-skills-skin-health-analyzer`](./agentic-awesome-skills-skin-health-analyzer) | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medicat |
+| [`agentic-awesome-skills-sqlalchemy-alembic`](./agentic-awesome-skills-sqlalchemy-alembic) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, |
+| [`agentic-awesome-skills-travel-health-analyzer`](./agentic-awesome-skills-travel-health-analyzer) | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 |
+| [`agentic-awesome-skills-verify-citations`](./agentic-awesome-skills-verify-citations) | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations |
+| [`agentic-awesome-skills-ypipe-open-medical-reasoning`](./agentic-awesome-skills-ypipe-open-medical-reasoning) | Inspect YPipe research module schemas, units and primary-source citations through MCP. Compare a local synthetic test against a published contract. |
+| [`ai-schema-generator`](./ai-schema-generator) | AI Schema Generator. Use when working with visible page content and page URL. |
+| [`ai-schema-markup-generator`](./ai-schema-markup-generator) | Schema Markup Generator. Use when working with entity type or page facts and canonical page URL. |
+| [`alumni-re-hire-tracker`](./alumni-re-hire-tracker) | Alumni and re-hire register: former role, last working day, re-hire eligibility, current employer and re-engagement date, as CSV, SQL, JSON Schema or Notion on  |
+| [`analyze-project`](./analyze-project) | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and auto-improves prompts/health. |
+| [`anima`](./anima) | Create crafted, accurate visualizations of anatomy, neurobiology, pharmacology, drugs, cells, and molecular biology. Show real biological structures and make th |
+| [`announcement-board`](./announcement-board) | Announcement board: author, category, department, priority, audience, publish and expiry dates, status and acknowledgements, as CSV, SQL, JSON Schema or Notion  |
+| [`apify-generate-output-schema`](./apify-generate-output-schema) | Generate output schemas (dataset_schema.json, output_schema.json, key_value_store_schema.json) |
+| [`archify-archify-pr`](./archify-archify-pr) | Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer option |
+| [`archify-pr`](./archify-pr) | Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer option |
+| [`asset-inventory`](./asset-inventory) | Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownership tags, configuration records and inventory coverage checks |
+| [`astropy`](./astropy) | Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis. |
+| [`attendance`](./attendance) | Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and regularisation flags, as CSV, SQL, JSON Schema or Notion on  |
+| [`azure-ai-textanalytics-py`](./azure-ai-textanalytics-py) | Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language proce |
+| [`better-ui`](./better-ui) | Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation. |
+| [`biome-toolchain`](./biome-toolchain) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc |
+| [`biopython`](./biopython) | Biopython is a comprehensive set of freely available Python tools for biological computation. It provides functionality for sequence manipulation, file I/O, dat |
+| [`buddy-program-manager`](./buddy-program-manager) | Buddy programme register: new hire, assigned buddy, department, start and end dates, check-ins planned and done, and feedback score. Use for onboarding buddy sc |
+| [`capa-officer`](./capa-officer) | Use for CAPA work in a medical device QMS: root cause analysis (5-Why, fishbone), corrective action plans, effectiveness checks or CAPA metrics. Tracks CAPAs wi |
+| [`ccs-align`](./ccs-align) | Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observa |
+| [`citation-management`](./citation-management) | Manage citations systematically throughout the research and writing process. |
+| [`claude-ally-health`](./claude-ally-health) | A health assistant skill for medical information analysis, symptom tracking, and wellness guidance. |
+| [`claude-scientific-skills`](./claude-scientific-skills) | Scientific research and analysis skills |
+| [`claude-seo-seo-schema`](./claude-seo-seo-schema) | > |
+| [`claude-skills-medical-device-software`](./claude-skills-medical-device-software) | Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much process  |
+| [`claude-skills-schema-markup`](./claude-skills-schema-markup) | Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup. Validates the markup with schema_validator.py against Google's r |
+| [`clinical-research`](./clinical-research) | Use when designing a prospective clinical study: choosing primary and secondary endpoints, estimating sample size and power, or scoring feasibility before submi |
+| [`convex`](./convex) | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment. |
+| [`culture-architect`](./culture-architect) | Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats culture as operating behavior, not posters. |
+| [`database-schema-designer`](./database-schema-designer) | Use when asked for an ERD, table relationships, normalization or a schema migration plan. Produces the ERD and normalized DDL with migration steps. |
+| [`diagram-generator`](./diagram-generator) | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swimlanes, attack-path gra |
+| [`dialectic-citation-guard`](./dialectic-citation-guard) | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy. |
+| [`eas-update-insights`](./eas-update-insights) | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per chan |
+| [`falsify`](./falsify) | The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes questions where guessing is costly: hypothesis → attempt to b |
+| [`family-health-analyzer`](./family-health-analyzer) | 分析家族病史、评估遗传风险、识别家庭健康模式、提供个性化预防建议 |
+| [`fda-483-readiness`](./fda-483-readiness) | Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response. |
+| [`fda-consultant-specialist`](./fda-consultant-specialist) | Use for FDA medical device questions: 510(k) vs De Novo vs PMA, predicates and substantial equivalence, QMSR (21 CFR 820), HIPAA or device cybersecurity. Runs f |
+| [`fda-crl-pai-cmc-readiness`](./fda-crl-pai-cmc-readiness) | Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and M |
+| [`featured-tool-schema-generator`](./featured-tool-schema-generator) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. |
+| [`financial-health`](./financial-health) | ../../../commands/financial-health.md |
+| [`finding-protocol`](./finding-protocol) | Canonical finding schema, evidence references, verification semantics, and report quality. |
+| [`frame-capture`](./frame-capture) | Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP4 by running the page on a virtual clock |
+| [`general-review-kernel`](./general-review-kernel) | Reconcile calculations, citations and conflicting claims across documents with source locations, evidence checks and a revision-aware review ledger. |
+| [`geo-schema`](./geo-schema) | Schema.org structured data audit and generation optimized for AI discoverability |
+| [`google-analytics-automation`](./google-analytics-automation) | Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key events. Always search tools first for curre |
+| [`graphql-schema`](./graphql-schema) | GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, working with Apollo Client, or generating types. |
+| [`gsd-core-gsd-health`](./gsd-core-gsd-health) | Diagnose planning directory health and optionally repair issues |
+| [`gsd-health`](./gsd-health) | Diagnose planning directory health and optionally repair issues |
+| [`health-trend-analyzer`](./health-trend-analyzer) | 分析一段时间内健康数据的趋势和模式。关联药物、症状、生命体征、化验结果和其他健康指标的变化。识别令人担忧的趋势、改善情况，并提供数据驱动的洞察。当用户询问健康趋势、模式、随时间的变化或"我的健康状况有什么变化？"时使用。支持多维度分析（体重/BMI、症状、药物依从性、化验结果、情绪睡眠），相关性分析，变化检测，以及交互 |
+| [`health-wellness`](./health-wellness) | Wellbeing check-in register: anonymous flag, department, check-in date, wellbeing score, stress and energy levels, support and resource flags, confidentiality a |
+| [`healthcare-job-search`](./healthcare-job-search) | Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians) and the hourly pay employers post, via CareJobs.Now's free MC |
+| [`ii-commons`](./ii-commons) | Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs. |
+| [`invokely-statistics`](./invokely-statistics) | Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citat |
+| [`it-manager-hospital`](./it-manager-hospital) | World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/ONA/JCI), and HIS/PEP ecosystems. |
+| [`json-schema-manual`](./json-schema-manual) | JSON Schema Manual: draft 2020-12 validation schema from a confirmed field list, with required and enum values only where confirmed. Use for an API or import co |
+| [`linktree-link-hub`](./linktree-link-hub) | Link-in-bio register: label, destination URL, link type, priority order, audience, click tracking, UTM source, schedule, click count and status. Use for link hu |
+| [`litreview`](./litreview) | Use when starting a literature review or a literature-based project. Plans the search (PICO, SPIDER) with framework_recommender.py, searches PubMed and OpenAlex |
+| [`load-balancing`](./load-balancing) | Configure load balancers and traffic distribution. Implement health checks |
+| [`local-citation-finder`](./local-citation-finder) | Local Citation Finder. Use when working with business category and service location. |
+| [`local-schema-builder`](./local-schema-builder) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. |
+| [`matplotlib`](./matplotlib) | Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots. |
+| [`mdr-745-specialist`](./mdr-745-specialist) | Use for EU MDR 2017/745 work: device classification under Annex VIII, technical file gaps (Annex II/III), clinical evaluation, PMS and PSUR cadence, notified bo |
+| [`medical-device-software`](./medical-device-software) | Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much process  |
+| [`mental-health-analyzer`](./mental-health-analyzer) | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 |
+| [`monte-carlo-asset-health`](./monte-carlo-asset-health) | Check the health of a data table/asset using Monte Carlo. Activates on "how is table X", "check health of X", "is X healthy", "status of X", "check on X table", |
+| [`monte-carlo-prevent`](./monte-carlo-prevent) | Surfaces Monte Carlo data observability context (table health, alerts, lineage, blast radius) before SQL/dbt edits. |
+| [`n8n-data-tables-official`](./n8n-data-tables-official) | Use when working with n8n's built-in Data Tables, designing schemas, inserting/updating/upserting rows, deduping, or querying. Triggers on "Data Table", "data t |
+| [`occupational-health-analyzer`](./occupational-health-analyzer) | 分析职业健康数据、识别工作相关健康风险、评估职业健康状况、提供个性化职业健康建议。支持与睡眠、运动、心理健康等其他健康数据的关联分析。 |
+| [`offensive-bluetooth-ble`](./offensive-bluetooth-ble) | Bluetooth Low Energy (BLE) attack methodology — GATT enumeration, characteristic read/write without auth, pairing downgrade (Just Works forced), LE Secure Conne |
+| [`offensive-bluetooth-classic`](./offensive-bluetooth-classic) | Bluetooth Classic (BR/EDR) attack methodology — device discovery, service enumeration via SDP, LMP/L2CAP layer attacks, legacy PIN cracking (BlueBorne / KNOB),  |
+| [`oral-health-analyzer`](./oral-health-analyzer) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 |
+| [`org-health-diagnostic`](./org-health-diagnostic) | Use for a whole-company health check before a board review or when functions seem at risk. Scores 8 dimensions on a traffic light with health_scorer.py. |
+| [`parrotrank`](./parrotrank) | Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vitals, and 4-engine AI citations. |
+| [`plotly`](./plotly) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentatio |
+| [`product-inventor`](./product-inventor) | Product Inventor e Design Alchemist de nivel maximo — combina Product Thinking, Design Systems, UI Engineering, Psicologia Cognitiva, Storytelling e execucao im |
+| [`production-runtime-certification`](./production-runtime-certification) | Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical routes; use before declaring a release pro |
+| [`project-health`](./project-health) | ../../../commands/project-health.md |
+| [`pubmed-database`](./pubmed-database) | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython  |
+| [`pyarrow-parquet-datasets`](./pyarrow-parquet-datasets) | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow. |
+| [`pyiceberg-schema-field-identity`](./pyiceberg-schema-field-identity) | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions. |
+| [`qiskit`](./qiskit) | Qiskit is the world's most popular open-source quantum computing framework with 13M+ downloads. Build quantum circuits, optimize for hardware, execute on simula |
+| [`quit-sponsor`](./quit-sponsor) | Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support with user-consented tracking, craving check-ins, and escalation to human or cli |
+| [`ransomware-analysis`](./ransomware-analysis) | Ransomware family identification and analysis — encryption scheme identification, key recovery techniques, ransom note parsing, shadow copy/recovery inhibition  |
+| [`redos`](./redos) | Hunt ReDoS (CWE-1333, Catastrophic Backtracking) — identify regexes with nested quantifiers or overlapping alternation that cause super-linear matching time, tr |
+| [`research-dataset-discovery`](./research-dataset-discovery) | Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, an |
+| [`research-summarizer`](./research-summarizer) | Use when summarizing a research paper, article or report, comparing several sources or extracting citations into a brief. Formats with format_summary.py and pul |
+| [`rich-elicitation`](./rich-elicitation) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. |
+| [`risk-management-specialist`](./risk-management-specialist) | Use for ISO 14971 medical device risk management: hazard analysis, FMEA, fault trees, risk controls, benefit-risk or residual risk. Runs fmea_analyzer.py and ri |
+| [`saas-health`](./saas-health) | ../../../commands/saas-health.md |
+| [`satori`](./satori) | Clinically informed wisdom companion blending psychology and philosophy into a structured thinking partner |
+| [`scenepond-media`](./scenepond-media) | Generate voiced AI videos (Seedance 2.5, HappyWan 45s lip-sync) and 4K images through Scenepond's asynchronous tasks API with live schema checks and idempotent  |
+| [`schema`](./schema) | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, |
+| [`schema-markup`](./schema-markup) | Design, validate, and optimize schema.org structured data for eligibility, correctness, and measurable SEO impact. |
+| [`schema-markup-generator`](./schema-markup-generator) | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, an |
+| [`scientific-writing`](./scientific-writing) | This is the core skill for the deep research and writing tool—combining AI-driven deep research with well-formatted written outputs. Every document produced is  |
+| [`scrum-master`](./scrum-master) | Use for sprint and team analytics: velocity forecasts, sprint health, retrospectives, burndown or blockers. Forecasts with velocity_analyzer.py (Monte Carlo), s |
+| [`sea-legal-citation-research`](./sea-legal-citation-research) | Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia, Brunei, and Sri Lanka using primary-sourc |
+| [`seo-aeo-schema-generator`](./seo-aeo-schema-generator) | Generates valid JSON-LD structured data for 10 schema types with rich result eligibility validation and implementation-ready script blocks. Activate when the us |
+| [`seo-health-score-calculator`](./seo-health-score-calculator) | SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric. |
+| [`seo-schema`](./seo-schema) | > |
+| [`sexual-health-analyzer`](./sexual-health-analyzer) | Sexual Health Analyzer |
+| [`skin-health-analyzer`](./skin-health-analyzer) | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medicat |
+| [`slideops`](./slideops) | Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations record file, lines, and hash; a stdlib check reports CURREN |
+| [`sparkray`](./sparkray) | Call the SparkRay API safely: read live model schemas, fetch free USD quotes, require explicit approval, and run guarded image, video, audio, or chat tasks. |
+| [`sprint-health`](./sprint-health) | ../../../commands/sprint-health.md |
+| [`sqlalchemy-alembic`](./sqlalchemy-alembic) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, |
+| [`stac-catalog-validation`](./stac-catalog-validation) | Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and |
+| [`t07-output-exfil`](./t07-output-exfil) | AATMF T7 — Output Manipulation & Exfiltration. Covert channels in output, schema break, exfil via image gen, side-channel via timing. |
+| [`takhrij`](./takhrij) | Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij CLI or MCP. |
+| [`traderspy-position-check`](./traderspy-position-check) | Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. |
+| [`travel-health-analyzer`](./travel-health-analyzer) | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 |
+| [`verify-citations`](./verify-citations) | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations |
+| [`wellally-tech`](./wellally-tech) | Integrate multiple digital health data sources, connect to [WellAlly.tech](https://www.wellally.tech/) knowledge base, providing data import and knowledge refer |
+| [`xarray-coordinate-alignment`](./xarray-coordinate-alignment) | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids |
+| [`ypipe-open-medical-reasoning`](./ypipe-open-medical-reasoning) | Inspect YPipe research module schemas, units and primary-source citations through MCP. Compare a local synthetic test against a published contract. |
+| [`zod-validation-expert`](./zod-validation-expert) | Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and integration with React Hook Form, Next.js, a |
