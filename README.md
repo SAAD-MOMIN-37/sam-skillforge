@@ -1,36 +1,25 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="sam-skillforge"/>
+# sam-skillforge
 
-<br/>
+**10,059+ AI Agent Skills · 12 Domains · 32 Subcategories · Zero-Duplicate Junction Vault**
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-SAAD--MOMIN--37%2Fsam--skillforge-247BFF?style=for-the-badge&logo=github)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
 [![Total Skills](https://img.shields.io/badge/Skills-10,059-0EA5E9?style=for-the-badge)](./catalog.json)
 [![Domains](https://img.shields.io/badge/Domains-12-10B981?style=for-the-badge)](#end-to-end-categorization)
 [![Subcategories](https://img.shields.io/badge/Subcategories-32-8B5CF6?style=for-the-badge)](#end-to-end-categorization)
 
-[Launch Film](./assets/sam-skillforge-launch.mp4) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [Tools & Libraries](./TOOLS_AND_LIBRARIES.md)
-
-</div>
+[Watch 1080p MP4](./assets/sam-skillforge-launch.mp4) · [Film Script](./FILM_SCRIPT.md) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [Tools & Libraries](./TOOLS_AND_LIBRARIES.md)
 
 <br/>
 
-<div align="center">
-  <img src="./assets/architecture.svg" width="100%" alt="Zero-Duplicate Junction Architecture"/>
+<a href="https://github.com/SAAD-MOMIN-37/sam-skillforge/raw/main/assets/sam-skillforge-launch.mp4">
+  <img src="./assets/sam-skillforge-launch.gif" width="100%" alt="sam-skillforge Launch Film — Built with Cinetic Studio (Click to watch 1080p MP4)"/>
+</a>
+
+<sub>Built with <b>Cinetic Studio (Remotion 4)</b> · Click the video above for full <code>1920×1080</code> 30fps MP4 · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
+
 </div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/vault-stats.svg" width="100%" alt="Vault Distribution by Domain"/>
-</div>
-
----
-
-## Launch Film (Built with Cinetic Studio)
-
-- **Watch:** [`assets/sam-skillforge-launch.mp4`](./assets/sam-skillforge-launch.mp4) (`1920×1080`, `30fps`, rendered with Remotion 4 + `cinetic`)
-- **Storyboard & Script:** [`FILM_SCRIPT.md`](./FILM_SCRIPT.md)
 
 ---
 
