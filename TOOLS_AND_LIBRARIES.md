@@ -58,3 +58,10 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 | [datadrivenconstruction/OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Open-source construction ERP for BOQ, PDF/CAD/BIM takeoff, and AI cost matching. |
 | [OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) | Free, open-source PDF editor for architectural/engineering drawings, markup, and CAD import. |
 
+## Security, Fingerprinting & Diagramming Tools
+
+| Resource | Description |
+|---|---|
+| [fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) | Open-source browser fingerprinting library. |
+| [Tinycharts](https://april-zhu.com/tinycharts) | Interactive, hand-drawn marker-and-pencil isometric HTML statechart generator. |
+

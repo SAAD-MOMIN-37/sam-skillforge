@@ -1,6 +1,6 @@
 # sam-skillforge
 
-Total unique skills sorted: **10040**
+Total unique skills sorted: **10056**
 
 > Single source of truth for all AI agent skills, linked to `.agents`, `.claude`, `.hermes`, and `.gemini` via Directory Junctions (`link-skill.ps1`).
 > See [TOOLS_AND_LIBRARIES.md](TOOLS_AND_LIBRARIES.md) for standalone 3D, video, UI, and CLI tool repositories.
@@ -11,17 +11,17 @@ Total unique skills sorted: **10040**
 |---|---:|
 | [.git](#.git) | 5 |
 | [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2475 |
-| [02 - Frontend, UI & Design](#02--frontend-ui-design) | 846 |
+| [02 - Frontend, UI & Design](#02--frontend-ui-design) | 847 |
 | [03 - Mobile & Native Apps](#03--mobile-native-apps) | 255 |
 | [04 - Backend, APIs & Databases](#04--backend-apis-databases) | 1031 |
 | [05 - Cloud, DevOps & Infrastructure](#05--cloud-devops-infrastructure) | 657 |
-| [06 - Security & Auditing](#06--security-auditing) | 904 |
+| [06 - Security & Auditing](#06--security-auditing) | 905 |
 | [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 695 |
-| [08 - Data Science, ML & Research](#08--data-science-ml-research) | 453 |
-| [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 1210 |
-| [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 657 |
-| [11 - Game Dev & 3D](#11--game-dev-3d) | 496 |
-| [12 - General & Utilities](#12--general-utilities) | 356 |
+| [08 - Data Science, ML & Research](#08--data-science-ml-research) | 454 |
+| [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 1211 |
+| [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 658 |
+| [11 - Game Dev & 3D](#11--game-dev-3d) | 499 |
+| [12 - General & Utilities](#12--general-utilities) | 364 |
 
 ## .git
 
@@ -3243,6 +3243,7 @@ Total unique skills sorted: **10040**
 | `scaffold-nextjs` | Scaffolds a Next.js turborepo with Blode UI, icons, Ultracite (oxlint/shadcn), workspace hooks, and GitHub/Vercel setup. Use when asked to \ |
 | `scala-pro` | Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, |
 | `sci-fi-interface` | Web and App implementation guide for Sci-Fi Interface Design. Trigger when user wants HUDs, spacecraft dashboards, or tactical military read |
+| `seecode` | Create animated, explorable editorial diagrams in 45 types (architecture, flowchart, sequence, state, ER, DB schema, UML class, swimlane, ti |
 | `senior-frontend` | Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Nex |
 | `shadcn` | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems. |
 | `shadcn-ui` | Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customizat |
@@ -6227,6 +6228,7 @@ Total unique skills sorted: **10040**
 | `xss-to-takeover` | Build chains from XSS into account takeover or privileged action execution. |
 | `yara-hunting` | YARA rule authoring + hunting — `condition:` syntax, hex patterns with wildcards, `for`/`any of them`, PE module, ELF module, hash module, m |
 | `youtube-shorts-originality-firstframe-audit` | Audit a YouTube Short before upload with local FFmpeg: scan the first 3.2s for black frames and silence, render a 4-frame 0-3s hook strip PN |
+| `yt-audit` | >- |
 | `zeroize-audit` | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-lev |
 | `zigbee-touchlink` | Touchlink commissioning abuse on Zigbee Light Link (ZLL) devices using the well-known ZLL transport key, ZCL command injection (toggle/move/ |
 | `zip-filename-encoding-audit` | Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts, and decoded-name collisions. |
@@ -7108,6 +7110,7 @@ Total unique skills sorted: **10040**
 | `analytics-product` | Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto. |
 | `analytics-tracking` | Design, audit, and improve analytics tracking systems that produce reliable, decision-ready data. |
 | `analyze-project` | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and auto-improves pr |
+| `anima` | Create crafted, accurate visualizations of anatomy, neurobiology, pharmacology, drugs, cells, and molecular biology. Show real biological st |
 | `announcement-board` | Announcement board: author, category, department, priority, audience, publish and expiry dates, status and acknowledgements, as CSV, SQL, JS |
 | `anti-sleep` | Keep a Mac awake with caffeinate during long builds, downloads, or supervised automation runs. |
 | `apify-actor-development` | Important: Before you begin, fill in the generatedBy property in the meta section of .actor/actor.json. Replace it with the tool and model y |
@@ -8600,6 +8603,7 @@ Total unique skills sorted: **10040**
 | `youtube-seo-optimizer` | > |
 | `youtube-sponsor-discovery` | Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the paid-promotion flag and description text vi |
 | `youtube-summarizer` | Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelligent analysis frameworks |
+| `yt-seo` | >- |
 | `zambo` | Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every  |
 | `zendesk-automation` | Automate Zendesk tasks via Rube MCP (Composio): tickets, users, organizations, replies. Always search tools first for current schemas. |
 | `zoho-crm-automation` | Automate Zoho CRM tasks via Rube MCP (Composio): create/update records, search contacts, manage leads, and convert leads. Always search tool |
@@ -9265,6 +9269,7 @@ Total unique skills sorted: **10040**
 | `writing-skills` | Use when creating, updating, or improving agent skills. |
 | `xlsx` | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or |
 | `yolf` | Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance image |
+| `yt-plan` | >- |
 
 ## 11 - Game Dev & 3D
 
@@ -9653,6 +9658,7 @@ Total unique skills sorted: **10040**
 | `ebitengine-game` | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WA |
 | `events` | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences,  |
 | `exploded-view` | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x |
+| `factory-skill` | Turn a one line description of a factory ("a line that makes 2,000 e-bike motors a day", "a bakery that bakes 10,000 croissants an hour", "a |
 | `fin7` | FIN7 (Carbon Spider / Sangria Tempest) adversary-emulation playbook — revenue-targeted spearphishing with phone follow-up, EDR-evasion trade |
 | `game-ai` | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. |
 | `game-art` | Game art principles. Visual style selection, asset pipeline, animation workflow. |
@@ -9701,6 +9707,7 @@ Total unique skills sorted: **10040**
 | `lookdev` | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or an  |
 | `lookdev-auto` | Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled variants into one artifact, ask t |
 | `love2d-core` | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves |
+| `machine-skill` | Turn one line ("a turbofan jet engine", "a mechanical watch", "an LVAD heart pump") into a photoreal, physics based, interactive 3D simulati |
 | `makepad-shaders` | / |
 | `mapshroom` | Plan and verify Mapshroom projection mapping from a photo, select masks or depth for the effect, and preview a shader before sending it to a |
 | `minecraft-bukkit-pro` | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. |
@@ -9739,6 +9746,7 @@ Total unique skills sorted: **10040**
 | `startup-business-analyst-market-opportunity` | Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
 | `steam-publish` | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive |
 | `style-sampling` | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True C |
+| `teardown-teardown` | Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one of |
 | `threejs-shaders` | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing frag |
 | `tower-defense` | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the g |
 | `unity-ai-game-creator` | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-ste |
@@ -10126,5 +10134,13 @@ Total unique skills sorted: **10040**
 | `word-count-structure-checker` | Word Count & Structure Checker. Use when working with text or structured article. |
 | `x402-bazaar-check` | Check x402 Bazaar discovery metadata before expecting a resource listing. |
 | `x402-cors-and-tags-check` | Check that x402 CORS headers and resource tags fit client requirements. |
+| `yt-chapters` | >- |
+| `yt-comment` | >- |
+| `yt-edit` | >- |
+| `yt-package` | >- |
+| `yt-retention` | >- |
+| `yt-script` | >- |
+| `yt-shorts` | >- |
+| `yt-viral` | >- |
 | `zk-proof-verification-pipeline` | Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs, and gas costs. |
 
