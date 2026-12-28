@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # sam-skillforge
 
@@ -18,7 +18,7 @@
   <img src="./assets/sam-skillforge-launch.gif" width="100%" alt="sam-skillforge Launch Film — Built with Cinetic Studio (Click to watch 1080p MP4)"/>
 </a>
 
-<sub>Built with <b>Cinetic Studio (Remotion 4)</b> · Click the video above for full <code>1920×1080</code> 30fps MP4 with voiceover &amp; sound design · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
+<sub>60 fps · 120 BPM original synthesized score &amp; 3D cartridge choreography · Click above for full <code>1920×1080</code> MP4 · <a href="./FILM_SCRIPT.md">Read the Storyboard</a></sub>
 
 </div>
 

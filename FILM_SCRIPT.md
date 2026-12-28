@@ -1,27 +1,20 @@
-# `sam-skillforge` — Launch Film Script (Cinetic Studio / Remotion 4)
+# `sam-skillforge` — 24.5s Launch Film (`1920×1080`, `60 fps`, `120 BPM`)
 
-**Format:** 38.9s Launch Film (`1,167 frames @ 30 fps`, `1920×1080`, `H.264 + AAC`)  
-**Voiceover:** Neural Narration (`edge-tts` · `en-US-AndrewMultilingualNeural`, `+4%` rate)  
-**Music & Sound Design:** Warm dark-ambient synth bed in A minor (dynamically ducked under voiceover) + dry, short, unpitched mechanical UI clicks/ticks/taps (music + voice only on the ending lockup)  
-**Palette:** Obsidian (`#050811`) · Slate (`#0B1324`) · Cyan (`#7DD3FC`) · Cobalt (`#247BFF`) · Emerald (`#10B981`) · Amber (`#F59E0B`)  
-**Rendered Output:** [`assets/sam-skillforge-launch.mp4`](./assets/sam-skillforge-launch.mp4)
+Inspired directly by `pickshelf-film` & `HistoLens-film`: bespoke 3D CSS (`preserve-3d`) skill-cartridge choreography, multi-subframe linear-light motion blur, hard diagonal color-block wipes, and an original synthesized **120 BPM** electronic score + physical SFX (`-14.5 LUFS`).
+
+- **Output:** [`assets/sam-skillforge-launch.mp4`](./assets/sam-skillforge-launch.mp4) (`H.264` Rec.709 + `AAC` 192 kbps, `24.5s`, `60 fps`)
+- **Inline README Preview:** [`assets/sam-skillforge-launch.gif`](./assets/sam-skillforge-launch.gif)
 
 ---
 
-## Story, Visuals & Voiceover
+## Storyboard (120 BPM — 1 Beat = 0.5s)
 
-### Act 1 — The Fragmentation Problem (`0.0s – 10.0s` | Frames `0–300`)
-- **Visual:** `TechGrid` drafting table, animated counter climbing `0 → 11,365 skills. Scattered everywhere.`, warning badge (`1,823+ DUPLICATE COPIES DETECTED`), and 5 drifting, slightly rotated agent folder cards (`~/.agents/skills`, `~/.claude/skills`, `~/.hermes/skills`, `~/.gemini/antigravity/skills`, `~/.adal · ~/.kiro · ~/.roo`), exiting via Cinetic's **`DotReveal`** mosaic wipe at frame `282`.
-- **Voiceover (`vo1` @ `f=10`):** *"Eleven thousand, three hundred and sixty-five AI agent skills. Scattered across dozens of folders. Duplicated everywhere."*
-
-### Act 2 — One Canonical Vault & Instant Search (`10.0s – 19.1s` | Frames `300–572`)
-- **Visual:** Split-stage showcase pairing the isometric 3D obsidian vault core (`vault-3d.jpg`, wrapped inside **`LightSweep`** with exact pixel-locked **`TrackOverlay`** CAD corner brackets tracking `SAM_VAULT_CORE`) alongside Cinetic's interactive **`PickList`** command palette typing `playwright`, scrolling to `playwright-skill`, and locking in with Enter + soft dry tap SFX.
-- **Voiceover (`vo2` @ `f=314`):** *"Meet sam skillforge. One canonical vault. Search the entire catalog, pick the exact skill you need, and lock it in."*
-
-### Act 3 — Zero-Byte Directory Junction Sync (`19.1s – 29.1s` | Frames `572–873`)
-- **Visual:** Ambient 3D fiber-optic network (`agent-network.jpg`) pushing gently behind Cinetic's **`RowCool`** progress log (`Indexed → Sorted → Linked → Rendered → Published`, dry tick SFX per row) and **`SlotLine`** cycling `Claude Code (~/.claude)`, `Gemini & Antigravity`, `Codex & Cursor`, and `Hermes & 40+ Agents`.
-- **Voiceover (`vo3` @ `f=586`):** *"Zero duplicate bytes. Directory junctions sync your active stack straight to Claude Code, Gemini, Codex, and Hermes. Instantly."*
-
-### Act 4 — Dual Ecosystem Payoff (`29.1s – 38.9s` | Frames `873–1167`)
-- **Visual:** Concentric kinetic orbital rings behind **`GlyphSheen`** sweeping across the `sam-skillforge` hero wordmark, crisp domain summary (`11,365+ AI Agent Skills · 12 Domains · 32 Subcategories · 74 Companion Tools`), and two balanced, **`LightSweep`**-wrapped repository cards (`SAAD-MOMIN-37/sam-skillforge` · `11,365 SKILLS` & `SAAD-MOMIN-37/sam-toolforge` · `74 TOOLS`). Music and voiceover only (no SFX on ending).
-- **Voiceover (`vo4` @ `f=891`):** *"sam skillforge. And its companion, sam toolforge. One ecosystem. Built for every agent."*
+| Time | Ground | On-Screen Line | Visual | Sound |
+|---|---|---|---|---|
+| `0.0–1.9s` | Deep Navy `#0F2357` | *You need one skill.* | 60 colorful 3D skill spines race across a gold shelf bar, brake on `playwright-skill`, part open, and flip `playwright-skill` 90° in 3D to reveal its emblem card. | Hat build, soft tock ticks, kick enters at `1.0s` |
+| `1.9–4.8s` | Deep Navy `#0F2357` | *SkillForge pulls 11,365.* | Shelf glides left; 5 hero cartridges (`cinetic`, `superpowers`, `trailofbits`, `claude-seo`, `anatomy`) leap out on the beat, flip in 3D, and receive gold numbered badges (`1–5`). | Full 120 BPM groove, rising plucks + tocks |
+| `4.8–8.0s` | Paper `#F4F5FA` | *Sorted into 12 domains.* | Diagonal wipe; `cinetic` slides left while the real top-5 domain counts (`AI & Agents`, `Marketing & SEO`, `Backend & SQL`, `Security Audit`, `Frontend & UI`) slide in and fill a proportional bar, which expands full-screen and morphs into the search bar. | Diagonal swish, pluck ticks, bass swell |
+| `8.0–12.6s` | Midnight `#0A1330` | *Or just link it.* | `link-skill playwright` types into the search bar over a scrolling mini-shelf, highlights in gold, pops 3 tags (`0 extra bytes`, `Claude · Gemini`, `Codex · Hermes`), and drops 5 3D agent cartridges (`Claude Code`, `Gemini`, `Antigravity`, `OpenAI Codex`, `Hermes`). | Rapid mechanical key ticks, kick + plucks |
+| `12.4–16.0s` | Gold `#FFB830` | *Two repos. Zero bloat.* → *One source of truth.* | `sam-skillforge` (`11,365 Skills`) and `sam-toolforge` (`74 Open Tools`) slam together across a beat-stop silence (`13.36–13.50s`), split into 12 vertical mosaic strips, and flip 180° into **`ONE VAULT`** + `mklink /J · 0 bytes`. | Clap build, silence drop, muted impact punch |
+| `15.7–20.6s` | Deep Navy `#0F2357` | *11,365 skills. 32 subcategories.* → *Built for every agent.* | Exponential zoom-out into a **5×22 = 110-card wall of real skills** streaming in alternating rows; cards flip back to spines and cascade off-screen. | Full brass riff + groove |
+| `20.2–24.5s` | Deep Navy `#0F2357` | *sam-skillforge* | Three chunky leaning-bookend cartridge bars drop onto a white shelf; `sam-skillforge` wipes in cleanly with `11,365 skills · 74 tools · Claude, Gemini, Codex & Hermes` and `github.com/SAAD-MOMIN-37/sam-skillforge`. | Final Dm9/Fmaj9 chord + smooth tail |
