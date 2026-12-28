@@ -1,6 +1,15 @@
+<div align="center">
+
 # Curated Tools, Engines & Libraries
 
-These repositories are standalone frameworks, libraries, or CLIs (without `SKILL.md` packs) referenced alongside the skill vault.
+**Standalone frameworks, 3D/video engines, AEC/BIM platforms, MCP servers, and self-hosted AI apps**
+
+![Repo](https://img.shields.io/badge/Vault-sam--skillforge-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Companion_Skills-11,365-10B981?style=flat-square)
+
+[Vault Root](./README.md) · [Launch Film](./assets/sam-skillforge-launch.mp4) · [Film Script](./FILM_SCRIPT.md)
+
+</div>
 
 ## 3D, Video & Audio Libraries
 
