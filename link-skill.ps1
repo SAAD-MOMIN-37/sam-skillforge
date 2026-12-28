@@ -1,14 +1,17 @@
 <#
 .SYNOPSIS
-Link or unlink a skill from "All Skills" into your AI tools (.agents, .claude, .hermes, .gemini\antigravity\skills).
+Search, link, or unlink skills from sam-skillforge into your AI tools (.agents, .claude, .hermes, .gemini\antigravity\skills).
 
 .EXAMPLE
+.\link-skill.ps1 -Search playwright
 .\link-skill.ps1 fastapi-pro
 .\link-skill.ps1 -Remove fastapi-pro
 #>
 param(
-    [Parameter(Mandatory = $true, Position = 0)]
+    [Parameter(Position = 0)]
     [string]$SkillName,
+
+    [string]$Search,
 
     [switch]$Remove
 )
@@ -21,6 +24,25 @@ $AgentDirs = @(
     (Join-Path $UserHome ".hermes\skills"),
     (Join-Path $UserHome ".gemini\antigravity\skills")
 )
+
+if ($Search) {
+    $catalogPath = Join-Path $AllSkillsRoot "catalog.json"
+    if (Test-Path $catalogPath) {
+        $data = Get-Content $catalogPath -Raw | ConvertFrom-Json
+        $hits = $data.skills | Where-Object { $_.name -match $Search -or $_.description -match $Search } | Select-Object -First 25
+        $hits | Format-Table name, category, description -AutoSize
+    } else {
+        Get-ChildItem -Path $AllSkillsRoot -Directory |
+            ForEach-Object { Get-ChildItem -Path $_.FullName -Directory -Filter "*$Search*" -ErrorAction SilentlyContinue } |
+            Select-Object Name, @{N='Category';E={$_.Parent.Name}} | Format-Table -AutoSize
+    }
+    exit 0
+}
+
+if (-not $SkillName) {
+    Write-Host "Usage: .\link-skill.ps1 <skill-name> | -Remove <skill-name> | -Search <keyword>"
+    exit 1
+}
 
 if ($Remove) {
     foreach ($dir in $AgentDirs) {
