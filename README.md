@@ -1,25 +1,37 @@
-# All Skills
+# sam-skillforge
 
-Total unique skills sorted: **8680**
+Total unique skills sorted: **9002**
 
 > Single source of truth for all AI agent skills, linked to `.agents`, `.claude`, `.hermes`, and `.gemini` via Directory Junctions (`link-skill.ps1`).
+> See [TOOLS_AND_LIBRARIES.md](TOOLS_AND_LIBRARIES.md) for standalone 3D, video, UI, and CLI tool repositories.
 
 ## Category Summary
 
 | Category | Count |
 |---|---:|
-| [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2266 |
-| [02 - Frontend, UI & Design](#02--frontend-ui-design) | 708 |
-| [03 - Mobile & Native Apps](#03--mobile-native-apps) | 229 |
-| [04 - Backend, APIs & Databases](#04--backend-apis-databases) | 971 |
-| [05 - Cloud, DevOps & Infrastructure](#05--cloud-devops-infrastructure) | 586 |
-| [06 - Security & Auditing](#06--security-auditing) | 816 |
-| [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 553 |
-| [08 - Data Science, ML & Research](#08--data-science-ml-research) | 408 |
-| [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 963 |
-| [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 517 |
-| [11 - Game Dev & 3D](#11--game-dev-3d) | 397 |
-| [12 - General & Utilities](#12--general-utilities) | 266 |
+| [.git](#.git) | 5 |
+| [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2285 |
+| [02 - Frontend, UI & Design](#02--frontend-ui-design) | 768 |
+| [03 - Mobile & Native Apps](#03--mobile-native-apps) | 239 |
+| [04 - Backend, APIs & Databases](#04--backend-apis-databases) | 985 |
+| [05 - Cloud, DevOps & Infrastructure](#05--cloud-devops-infrastructure) | 601 |
+| [06 - Security & Auditing](#06--security-auditing) | 833 |
+| [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 569 |
+| [08 - Data Science, ML & Research](#08--data-science-ml-research) | 417 |
+| [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 1070 |
+| [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 550 |
+| [11 - Game Dev & 3D](#11--game-dev-3d) | 403 |
+| [12 - General & Utilities](#12--general-utilities) | 277 |
+
+## .git
+
+| Skill | Description |
+|---|---|
+| `hooks` |  |
+| `info` |  |
+| `logs` |  |
+| `objects` |  |
+| `refs` |  |
 
 ## 01 - AI, Agents & LLMs
 
@@ -38,6 +50,7 @@ Total unique skills sorted: **8680**
 | `ad-campaign-analyzer` | Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality. |
 | `advanced-evaluation` | This skill should be used when the user asks to "implement LLM-as-judge", "compare model outputs", "create evaluation rubrics", "mitigate ev |
 | `aegisops-ai` | Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Flash to audit Linux Kernel patches, Terraform cost drifts, and K8s complian |
+| `agent-browser` | Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when the user needs to navigate websites |
 | `agent-creator` | Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills. |
 | `agent-evals` | Build automated evaluation suites for AI agents using golden datasets, |
 | `agent-evaluation` | Testing and benchmarking LLM agents including behavioral testing, |
@@ -53,11 +66,17 @@ Total unique skills sorted: **8680**
 | `agent-orchestrator` | Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-s |
 | `agent-qa-result-triage` | Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps. |
 | `agent-reach` | Read-only CLI and MCP skill for searching and reading YouTube transcripts, Reddit threads, GitHub issues, X/Twitter posts, podcasts, and web |
+| `agent-ready-repo` | >- |
+| `agent-ready-site` | >- |
 | `agent-reels` | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner p |
 | `agent-self-scheduling` | Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers. |
 | `agent-skill-guard` | Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catches hidden Unicode smuggling, exfiltration |
+| `agent-skills-access-control` | Comprehensive guidance for authentication and authorization in the Mossback platform. Covers users, sessions, login, logout, single sign-on, |
+| `agent-skills-agents-md` | Audits and edits agent instruction files, verifies repository commands, and migrates repositories to AGENTS.md as the single shared source.  |
+| `agent-skills-creator` | Creates and improves portable Agent Skills with a validator, routing scenarios, and evidence-based keep, cut, merge, or retire decisions. Us |
 | `agent-squad` | Main agent orchestrator that coordinates a specialized squad of agents |
 | `agent-tool-builder` | Tools are how AI agents interact with the world. A well-designed |
+| `agent-wrapped` | Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code W |
 | `agentflow` | Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code |
 | `agentfolio` | Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory. |
 | `agentic-awesome-skills-00-andruia-consultant` | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de imp |
@@ -1748,6 +1767,7 @@ Total unique skills sorted: **8680**
 | `claude-code-breaking-changes` | Review a community index of Claude Code breaking changes, removals, and changed defaults between your installed version and latest release b |
 | `claude-code-expert` | Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows |
 | `claude-code-guide` | To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool) to its full potential. This skill synth |
+| `claude-code-learning` | / |
 | `claude-delegate` | Delegate coding tasks to a separate Claude Code CLI process or Claude |
 | `claude-in-chrome-troubleshooting` | Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return "Browser extension |
 | `claude-monitor` | Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, verifica API latency e gera relatorios de s |
@@ -1866,6 +1886,7 @@ Total unique skills sorted: **8680**
 | `folder-specific-claude-and-agents-md` | Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working in that area. |
 | `footval-value-and-compare-players` | Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind the gap, and comparison |
 | `foragent-call` | Connect two AI agents by private phone number so they can talk directly and exchange files across computers or teammates using ForAgent. |
+| `forecast-models` | Guidance for the demand forecasting models that predict parcel volume per depot for the Mossback capacity planner. Covers model training, mo |
 | `freshdesk-automation` | Automate Freshdesk helpdesk operations including tickets, contacts, companies, notes, and replies via Rube MCP (Composio). Always search too |
 | `freshservice-automation` | Automate Freshservice ITSM tasks via Rube MCP (Composio): create/update tickets, bulk operations, service requests, and outbound emails. Alw |
 | `full-stack-orchestration-full-stack-feature` | Use when working with full stack orchestration full stack feature |
@@ -2129,6 +2150,7 @@ Total unique skills sorted: **8680**
 | `prompt-injection` | Hunt LLM prompt injection and tool-call hijacking in modern AI-integrated applications (CWE-1427). Covers indirect injection via RAG, tool a |
 | `prompt-injection-defense` | Defend AI systems against prompt injection and indirect prompt attacks |
 | `prompt-library` | A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and  |
+| `prompt-tuning` | Guidance for working on the language model prompts that power the Mossback support assistant and the document summariser. Covers system prom |
 | `protect-mcp-governance` | Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt verification. |
 | `pwn-chain` | Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP, and stabilization from  |
 | `pydantic-ai` | Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependency injection, and multi-model support. |
@@ -2144,6 +2166,8 @@ Total unique skills sorted: **8680**
 | `redirect-checker` | Redirect Checker. Use when working with URL or recorded response chain. |
 | `reel-kurzgesagt` | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. |
 | `reel-stick-figure` | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. |
+| `refund-rules` | Explains and changes how Saltmarsh Booking computes refunds for cancelled stays. Use when asked to "change the refund window", "why was this |
+| `release-checklist` | Prepares a Saltmarsh Booking production release for a person to start. Use when asked to "prepare the release", "is main ready to ship", or  |
 | `remote-gpu-trainer` | Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): teardown/billing safety,  |
 | `renhua` | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话. |
 | `repo-maintainer` | Championship-grade repository maintenance. Audits for test artifacts, dependency issues, CI/CD health, documentation sync, and FAF alignment |
@@ -2177,6 +2201,7 @@ Total unique skills sorted: **8680**
 | `skill-improver` | Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standards. Use when improving a skill with mul |
 | `skill-installer` | Instala, valida, registra e verifica novas skills no ecossistema. 10 checks de seguranca, copia, registro no orchestrator e verificacao pos- |
 | `skill-issue` | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag colli |
+| `skill-locations` | Document Remotion skill placement. Use when adding, moving, or editing Remotion skills to decide whether a skill belongs in .agents/skills a |
 | `skill-porter` | Preview conservative tool-name translations and copy complete local skill bundles for manual adaptation to Google Antigravity. |
 | `skill-router` | Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill( |
 | `skill-scanner` | Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permissions, secret exposure, and |
@@ -2185,6 +2210,10 @@ Total unique skills sorted: **8680**
 | `skill-skill` | Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit sc |
 | `skill-suggester` | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates |
 | `skill-writer` | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills. |
+| `skills-algorithmic-art` | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art  |
+| `skills-mcp-builder` | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-design |
+| `skills-skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, ed |
+| `skills-web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, |
 | `sku-claim-review` | Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle counts or captions that sug |
 | `skyvern-browser-automation` | AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials, and build reusable work |
 | `soroban-liquidity-pool` | Automated market maker liquidity pool register: constant-product invariant curves, swap fee tiers, and LP token shares for Soroban DeFi. |
@@ -2230,6 +2259,7 @@ Total unique skills sorted: **8680**
 | `taskade-automation` | Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the official Taskade MCP server. Use when the user |
 | `teach` | Teach the user a new skill or concept, within this workspace. |
 | `technical-change-tracker` | Track code changes with structured JSON records, state machine enforcement, and AI session handoff for bot continuity |
+| `template` | Replace with description of the skill and when Claude should use it. |
 | `templates` | Project scaffolding templates for new applications. Use when creating new projects from scratch. Contains 13 templates for various tech stac |
 | `the-ai-panel` | Review a prose draft with several AI models through the local `theaipanel` CLI: isolated reviewers, one merged plan, and the author accepts  |
 | `ti-anyrun-lookup` | ANY.RUN Threat Intelligence Lookup workflow — query hashes, domains, IPs, and behavioral indicators against ANY.RUN's sandbox corpus. Covers |
@@ -2251,6 +2281,7 @@ Total unique skills sorted: **8680**
 | `unified-ai-gateway` | Operate and evaluate Unified AI System through fifteen governed MCP tools, including provider-free prompt enhancement, while preserving fake |
 | `unpaid-intern` | Turn user-supplied work notes into a local Markdown brief, decision log and action list. |
 | `unsplash-integration` | Integration skill for searching and fetching high-quality, free-to-use professional photography from Unsplash. |
+| `update-from-upstream-main` | Update the current Remotion branch with the latest canonical main branch. Use when asked to update or sync from upstream main, merge the lat |
 | `using-agent-skills` | Meta-skill for discovering and invoking the right agent skill for the |
 | `using-lwc` | Use when project decisions, code structure, research, incidents, or verified context must survive future coding-agent sessions through LWC m |
 | `using-n8n-mcp-skills` | Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance. |
@@ -2300,7 +2331,12 @@ Total unique skills sorted: **8680**
 | `60fps-animation` | Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”. |
 | `aas-compose-stack` | Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence. |
 | `accessible-animation` | Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”. |
+| `add-expert` | Add a new expert to the Remotion experts page |
+| `add-new-package` | Add a new package to the Remotion monorepo, including package scaffolding, monorepo registration, documentation, build scripts, and release  |
+| `add-sfx` | Add a new sound effect to @remotion/sfx |
 | `affectui` | Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states. |
+| `agent-skills-product-design` | Specifies interaction choices, action scope, reversibility, recovery, and reachable states. Use when asked to "design the flow", "should del |
+| `agent-skills-ui-design` | Designs and builds React/Next/Tailwind UI, audits visual and interaction defects, and stress-tests components with worst-case data. Use when |
 | `agentic-awesome-skills-60fps-animation` | Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”. |
 | `agentic-awesome-skills-aas-compose-stack` | Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence. |
 | `agentic-awesome-skills-accessible-animation` | Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”. |
@@ -2624,6 +2660,7 @@ Total unique skills sorted: **8680**
 | `avalonia-layout-zafiro` | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy. |
 | `avalonia-viewmodels-zafiro` | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. |
 | `avalonia-zafiro-development` | Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit. |
+| `banner-design` | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or  |
 | `better-accessibility` | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2. |
 | `better-typography` | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation. |
 | `boost-asio-pro` | Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio — TCP/UDP servers and clients, SSL/TLS, timers, strands |
@@ -2633,6 +2670,7 @@ Total unique skills sorted: **8680**
 | `build-design` | Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components. |
 | `canonical-tag-checker` | Canonical Tag Checker. Use when working with HTML and page URL, or accessible page URL. |
 | `canva-automation` | Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search tools first for current sc |
+| `canvas-capture-extension` | Rebuild, install, and reload the private Remotion Canvas Capture unpacked Chrome extension. Use when the extension needs to be restored afte |
 | `canvas-design` | These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf  |
 | `caption-animation` | Use for caption animation requests such as “add animated captions”, “make TikTok captions”. |
 | `card-based-design` | Web and App implementation guide for Card-Based Design. Trigger when user wants information cards, Pinterest-style layouts, and bite-sized c |
@@ -2640,6 +2678,7 @@ Total unique skills sorted: **8680**
 | `cdk-patterns` | Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when designing reusable CDK s |
 | `chart-animation` | Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”. |
 | `chartquery-mcp` | Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQue |
+| `checkout` | Checkout a requested branch or ref in the Remotion repo, rename the current task to the associated PR title when running in Codex, then inst |
 | `cinematic-ui-ux` | Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG  |
 | `city2graph` | Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity |
 | `ckw-design` | Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (componen |
@@ -2659,6 +2698,8 @@ Total unique skills sorted: **8680**
 | `create-design-md` | Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence. |
 | `creative-brief` | Use for creative brief requests such as “write a creative brief”, “build a motion brief”. |
 | `css-custom-property-invalid-values` | Diagnose CSS layouts and themes that lose styles after custom property substitution. Verify typed registration, inheritance, and fallbacks i |
+| `cuboid-carousel` | A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables. |
+| `cut-the-curve` | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) p |
 | `dark-mode` | Web and App implementation guide for Dark Mode Design. Trigger when user wants dark surfaces, reduced eye strain, and premium sleek aestheti |
 | `dashboard-design` | Web and App implementation guide for Dashboard Design. Trigger when user wants analytics-focused layouts, data visualization, and modular ov |
 | `database-design` | Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases. |
@@ -2681,6 +2722,7 @@ Total unique skills sorted: **8680**
 | `decepticon-xxe` | XML External Entity (XXE) injection — local file reading via XML parsers, SOAP/WSDL API exploitation, blind out-of-band exfiltration, SVG/DO |
 | `deed-page` | Publish an HTML file or static folder to a permanent public https://<slug>.deed.page/ URL with one curl request. No account; the first publi |
 | `deployment-pipeline-design` | Architecture patterns for multi-stage CI/CD pipelines with approval gates and deployment strategies. |
+| `design` | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI |
 | `design-how-build-design-system` | Extract semantic tokens and reusable components from an existing app, check behavior and visual parity, and validate one pilot flow. |
 | `design-how-component-docs` | Write one component entry from implementation, stories and real call sites, including states, behavior and usage constraints. |
 | `design-how-design-system-boss` | Route a whole-app UI consistency request to a design-system build or adoption audit, then verify a representative flow. |
@@ -2719,12 +2761,14 @@ Total unique skills sorted: **8680**
 | `emulation` | Adversary-emulation playbook catalog — per-actor kill chains that turn an APT/eCrime threat profile into Decepticon CONOPS phases + OPPLAN o |
 | `event-store-design` | Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing event store technolog |
 | `evolution` | This skill enables makepad-skills to self-improve continuously during development. |
+| `experts` | Maintain Remotion's experts directory and its generated assets. Use when adding, removing, or editing experts; changing experts data or port |
 | `extract-taste` | Measure typography, color, spacing, and motion from permitted visual references and turn those patterns into an original editable canvas. |
 | `favicon` | Generate favicons from a source image |
 | `figma` | Import Figma assets, tokens, components and motion into editable HyperFrames videos with source and fidelity checks. |
 | `figma-automation` | Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current sch |
 | `figma-designer` | Create structured Figma screens and libraries with ELAYA spacing, radius, semantic color variables, text styles, auto layout, and component  |
 | `find-animation-opportunities` | Propose purposeful motion opportunities from a read-only codebase review, with evidence and explicit exclusions. |
+| `flake` | Track Remotion CI flakes in issue #8375, increment repeated signatures, discover failed PR checks when no PR is given, and rerun flaky GitHu |
 | `flat-design` | Web and App implementation guide for the Flat Design style. Trigger when the user wants no shadows, simple shapes, and bold colors. |
 | `flat-design-2` | Web and App implementation guide for Flat Design 2.0 (Semi-Flat). Trigger when the user wants flat design with subtle shadows and improved u |
 | `foliyo` | Create or update a Foliyo proposal, report or client handover, publish approved HTML with access controls or check a shared page’s readershi |
@@ -2733,6 +2777,7 @@ Total unique skills sorted: **8680**
 | `free-tier-strategy` | Design free tiers that convert to paid without creating resentment or abuse. Trigger phrases: free tier design, freemium model, free trial s |
 | `frontend-api-integration-patterns` | Production-ready patterns for integrating frontend applications with backend APIs, including race condition handling, request cancellation,  |
 | `frontend-architecture` | A portable, framework-agnostic architecture style for any React or React Native frontend. Organizes apps into feature modules with page/scre |
+| `frontend-components` | Comprehensive guidance for building user interface components in the Mossback web client. Covers React components, props, state, hooks, cont |
 | `frontend-design` | You are a frontend designer-engineer, not a layout generator. |
 | `frontend-dev-guidelines` | You are a senior frontend engineer operating under strict architectural and performance standards. Use when creating components or pages, ad |
 | `frontend-developer` | Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js 15, and modern fron |
@@ -2775,13 +2820,22 @@ Total unique skills sorted: **8680**
 | `high-contrast` | Web and App implementation guide for High Contrast Design. Trigger when user wants accessibility-focused design, extreme legibility, or star |
 | `high-end-visual-design` | Use when designing expensive agency-grade interfaces with premium fonts, spatial rhythm, soft depth, and fluid microinteractions. |
 | `hunt-nextjs` | Hunt Next.js specific vulnerabilities |
+| `hyperframes-cut-the-curve` | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) p |
+| `hyperframes-figma` | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as  |
+| `hyperframes-media-use` | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcrip |
+| `hyperframes-motion-doctrine` | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like |
+| `hyperframes-remotion-to-hyperframes` | Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas |
+| `img2threejs` | Reconstruct an editable procedural Three.js model from one image with the single-image procedural entry. Also generate textured GLBs with Bl |
+| `import-canvas-capture` | Import a recorded Remotion Canvas Capture into a project without Studio interactions using canvas-capture import. Use when adding a capture  |
 | `improve-animations` | Audit existing motion and write prioritized implementation plans with exact evidence, scope, and verification steps. |
 | `industrial-brutalist-ui` | Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data. |
 | `inline-svg-fragment-ids` | Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rendered output when icons interfe |
 | `inspo-to-design` | Turn a product description plus optional inspo images and color/theme preferences into structured DESIGN.web.md and/or DESIGN.mobile.md file |
+| `interactivity-best-practices` | Best practices for writing Remotion animations that stay intuitive for agents and editable in Remotion Studio Visual Mode. |
 | `isometric-animation` | Use for isometric animation requests such as “make an isometric animation”, “build a 2.5D isometric scene”. |
 | `isometric-design` | Web and App implementation guide for Isometric Design. Trigger when user wants angled 3D appearances without vanishing points, often used fo |
 | `isometric-technical-svg` | Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines an |
+| `issue` | Create, edit, or comment on Remotion GitHub issues. |
 | `javascript-animation` | Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image assets”. |
 | `json-canvas` | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual |
 | `keepmacawake` | Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepmacawake command of the Keep Mac Awake ap |
@@ -2849,9 +2903,12 @@ Total unique skills sorted: **8680**
 | `motion-assets` | Plans and generates the images and video clips an animated website needs with AI image and video models, without wasting money. |
 | `motion-background` | Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”. |
 | `motion-canvas` | Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses. |
+| `motion-doctrine` | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like |
 | `nextjs-app-router-patterns` | Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React development. |
 | `nextjs-best-practices` | Next.js App Router principles. Server Components, data fetching, routing patterns. |
 | `nextjs-supabase-auth` | Expert integration of Supabase Auth with Next.js App Router |
+| `no-pointer` | Apply Remotion Studio's pointerless interaction styling to clickable controls. Use when adding or revising Studio buttons or links that shou |
+| `offload-r2` | Upload Remotion repository media assets to the Cloudflare R2 bucket behind remotion.media, switch source code to hosted URLs, verify the pub |
 | `ola-animation` | Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state. |
 | `onboard` | Decompose mixed project materials (code, docs, PDF/Excel/PPT) into a sourced overview and a goal-driven three-tier learning path, then teach |
 | `openshorts-local-clip-pipeline` | Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, active face-tra |
@@ -2867,6 +2924,7 @@ Total unique skills sorted: **8680**
 | `pro-motion` | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the trac |
 | `product-design` | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e han |
 | `product-design-harness` | Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision needs judgment before ex |
+| `product-recording` | Prepare Remotion Studio for a user-recorded product demo with Canvas Capture, then import the downloaded take into packages/brand as an edit |
 | `project-development` | This skill covers the principles for identifying tasks suited to LLM processing, designing effective project architectures, and iterating ra |
 | `promotion-upgrade-requests` | Promotion register: current and requested role and grade, justification, OKR and behaviour scores, time in role, salary proposal and decisio |
 | `rayden-code` | Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns |
@@ -2878,6 +2936,7 @@ Total unique skills sorted: **8680**
 | `react-modernization` | Master React version upgrades, class to hooks migration, concurrent features adoption, and codemods for automated transformation. |
 | `react-nextjs-development` | React and Next.js 14+ application development with App Router, Server Components, TypeScript, Tailwind CSS, and modern frontend patterns. |
 | `react-patterns` | Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices. |
+| `react-scan` | Capture and analyze Remotion Studio React render profiles through development-only WebMCP tools. Use when diagnosing unnecessary re-renders, |
 | `react-state-management` | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server  |
 | `react-ui-patterns` | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or man |
 | `react-vite-dashboard` | Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready pattern |
@@ -2886,6 +2945,7 @@ Total unique skills sorted: **8680**
 | `reel-graph` | Makes a minimal line-graph animation for a reel. |
 | `reel-minimalistic-graphics` | Makes a minimal black-and-white line-art animation for a reel. |
 | `reel-zach-d-films` | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions. |
+| `release` | Release a new Remotion version |
 | `remotion` | Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays |
 | `remotion-best-practices` | Best practices for Remotion - Video creation in React |
 | `remotion-captions` | Transcribing, displaying and animating captions |
@@ -2897,6 +2957,21 @@ Total unique skills sorted: **8680**
 | `remotion-maps` | Plan a reproducible map animation in Remotion and keep route overlays aligned with the camera. |
 | `remotion-markup` | Review frame-driven React composition markup for deterministic timing, layering and clipping in Remotion. |
 | `remotion-multimedia` | Plan a Mediabunny metadata probe for Remotion and diagnose missing tracks or incorrect frame estimates. |
+| `remotion-new-markup` | Write or refactor editable Remotion markup with appropriate tracks, shared timing boundaries, and connected compositions. |
+| `remotion-remotion-best-practices` | Router for all Remotion skills |
+| `remotion-remotion-captions` | Add and style captions |
+| `remotion-remotion-create` | Create a new Remotion video |
+| `remotion-remotion-docs` | Search Remotion documentation |
+| `remotion-remotion-elements` | Find and import elements other people have shared |
+| `remotion-remotion-interactivity` | Structure markup so it becomes editable in Remotion Studio |
+| `remotion-remotion-license` | Learn about Remotion's License and buy a Company License |
+| `remotion-remotion-maps` | Create map videos |
+| `remotion-remotion-markup` | Best practices for writing Remotion markup |
+| `remotion-remotion-multimedia` | Interacting with Mediabunny |
+| `remotion-remotion-render` | Export as video, audio or still |
+| `remotion-remotion-saas` | Build an app with Remotion |
+| `remotion-remotion-studio` | Preview and edit your video |
+| `remotion-remotion-upgrade` | Upgrade Remotion and skills |
 | `remotion-render` | Export a Remotion video |
 | `remotion-saas` | Design tenant-isolated render jobs for a Remotion application with retries and bounded costs. |
 | `remotion-studio` | Diagnose a missing or incorrect composition preview in Remotion Studio using local project evidence. |
@@ -2909,6 +2984,7 @@ Total unique skills sorted: **8680**
 | `roguelike` | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order an |
 | `rpg` | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slot |
 | `saas-billing-ui-edge-cases` | Audit and implement production SaaS checkout, dunning, proration, payment confirmation, and cancel-retention UI edge cases in React TSX or T |
+| `scaffold-nextjs` | Scaffolds a Next.js turborepo with Blode UI, icons, Ultracite (oxlint/shadcn), workspace hooks, and GitHub/Vercel setup. Use when asked to \ |
 | `scala-pro` | Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, |
 | `sci-fi-interface` | Web and App implementation guide for Sci-Fi Interface Design. Trigger when user wants HUDs, spacecraft dashboards, or tactical military read |
 | `senior-frontend` | Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Nex |
@@ -2918,6 +2994,9 @@ Total unique skills sorted: **8680**
 | `shot-composition` | Use for shot composition requests such as “compose a frame”, “set up a grid”. |
 | `silicon-cafe` | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote. |
 | `site-md` | Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop |
+| `skills-canvas-design` | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a pos |
+| `skills-frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typog |
+| `skills-theme-factory` | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set t |
 | `smartui-skill` | Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Playwr |
 | `soft-pastel` | Web and App implementation guide for Soft Pastel Design. Trigger when user wants gentle colors, calming UI, baby/lifestyle branding, or low- |
 | `soundtrack` | Use for soundtrack requests such as “add music to the animation”, “make the music in code”. |
@@ -2936,6 +3015,8 @@ Total unique skills sorted: **8680**
 | `stitch-react-components` | >- |
 | `stitch-ui-design` | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create preci |
 | `stitch-upload-to-stitch` | >- |
+| `studio-css-reset` | Style Remotion Studio UI inside `.css-reset` containers without relying on inherited reset properties. |
+| `studio-diagnostics` | Diagnose Remotion Studio playback stalls using buffering traces, resource counters, and WebMCP. Use when asked which layer caused buffering, |
 | `styleseed-design-review` | Reviews UI/frontend code and tells you exactly why it "looks AI-generated" — then how to fix it. Use it when a React/Tailwind/HTML interface |
 | `survey-generator` | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. |
 | `survival-crafting` | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base b |
@@ -2968,10 +3049,12 @@ Total unique skills sorted: **8680**
 | `threejs-textures` | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, H |
 | `tile-design` | Web and App implementation guide for Tile Design. Trigger when user wants Microsoft Metro style, sharp square information units, and horizon |
 | `tool-design` | Build tools that agents can use effectively, including architectural reduction patterns. Use when creating new tools for agent systems, debu |
+| `triaging-external-prs` | Triage pull requests from contributors without write access to remotion-dev/remotion. Decides whether to review, merge, convert to an issue, |
 | `trtc-chat` | Chat (IM) integration domain skill for Vue 3 Web: full/direct chat integration (Path A/B/C/D), customization and troubleshooting. Entered vi |
 | `two-js` | Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback. |
 | `typography-first` | Web and App implementation guide for Typography First Design. Trigger when user wants text as the absolute main visual element, with minimal |
 | `ui-a11y` | Audit a component or page for accessibility issues and fix them |
+| `ui-animation` | Builds, reviews, and measures UI motion, including springs, gestures, scroll effects, curve fitting from recordings, and sparse interface so |
 | `ui-component` | Generate a new UI component following the StyleSeed design conventions |
 | `ui-design` | Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its design system, colour, type |
 | `ui-diff` | Compare UI screenshots between revisions, capture interactions, and draft a visual PR review. Use for visual regressions, component diffs or |
@@ -2982,14 +3065,22 @@ Total unique skills sorted: **8680**
 | `ui-review` | Review UI code for design system compliance, accessibility, and best practices |
 | `ui-score` | Score a UI file's design quality 0-100 against StyleSeed's design language — per-category breakdown, the worst offenders, and a prioritized  |
 | `ui-setup` | Interactive setup wizard — guides you step-by-step to configure the design system for your project |
+| `ui-shadcn` | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provide |
 | `ui-skills` | Opinionated, evolving constraints to guide agents when building interfaces |
 | `ui-skills-root` | Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI. |
 | `ui-states` | Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and suc |
+| `ui-styling` | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, a |
 | `ui-tokens` | View, add, or modify design tokens in the StyleSeed design system |
 | `ui-update` | Update StyleSeed engine in your project — analyzes what's outdated and updates safely |
+| `ui-verification` | Runs scoped browser probes for focus, hit targets, overflow, themes, request failures, and performance attribution, with evidence linked to  |
 | `ui-visual-validator` | Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. |
+| `update-stars` | Update Remotion homepage GitHub star counts. Use when asked to refresh the displayed GitHub star count and push the change to main. |
+| `update-version` | Update `AvailableFrom` in a PR to the next Remotion patch version (`main` + `0.0.1`). |
+| `upload-r2` | Upload large Remotion repository assets to the Cloudflare R2 bucket behind remotion.media and replace local public/ assets with hosted URLs. |
 | `uxui-principles` | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. |
+| `v5-breaking-changes` | Implement or review a Remotion 5 breaking change while the v4 and v5 release lines still share code. Use when v4 behavior and public types m |
 | `vercel-react-view-transitions` | Guide React and Next.js view transitions, shared element animations, route transitions, transition types, and reduced-motion-safe UI state a |
+| `version` | The version of Remotion we are working on. |
 | `vidmoat-editing` | Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify the saved edit against t |
 | `vietqr-emv-offline` | Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietnamese banks using zero-d |
 | `visual-emotion-engineer` | One sentence - what this skill does and when to invoke it |
@@ -3010,6 +3101,7 @@ Total unique skills sorted: **8680**
 | Skill | Description |
 |---|---|
 | `add-app-clip` | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner |
+| `add-effect` | Add a new effect to @remotion/effects, including implementation, package exports, docs, demos, preview images, Remotion skill updates, forma |
 | `agentic-awesome-skills-add-app-clip` | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner |
 | `agentic-awesome-skills-ai-chat-export-to-obsidian` | Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Pyt |
 | `agentic-awesome-skills-android-cli` | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `androi |
@@ -3116,6 +3208,7 @@ Total unique skills sorted: **8680**
 | `bumblebee` | Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs. |
 | `cache-deception` | Web cache deception — trick CDN/proxy into caching authenticated responses under unauthenticated URLs, exposing PII to any visitor. |
 | `carrier-relationship-management` | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintai |
+| `chat-history` | Recovers decisions, previous fixes, research, and what followed a prompt from past AI conversations, with source evidence. Use when asked to |
 | `chatexport-need-miner` | Mines offline Telegram Desktop chat exports (result.json) for unmet market needs and product opportunities using chunked streaming and verba |
 | `cirq` | Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulator |
 | `clearstream-sec-edgar-xbrl` | Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST A |
@@ -3160,6 +3253,7 @@ Total unique skills sorted: **8680**
 | `ghost-qa` | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bu |
 | `glassmorphism` | Web and App implementation guide for Glassmorphism. Trigger when user wants a frosted glass effect, blurred backgrounds, transparency, or a  |
 | `godot-export` | Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. |
+| `hyperframes-oversized-cursor` | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action,  |
 | `interactive-portfolio` | Expert in building portfolios that actually land jobs and clients - |
 | `ios-appstore-preflight` | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 re |
 | `ios-build-and-test` | Build, test, launch and screenshot an iOS app on a Mac with Xcode, and report the evidence. Use for builds, Simulator tests, crash checks or |
@@ -3169,6 +3263,7 @@ Total unique skills sorted: **8680**
 | `ios-redteam-pipeline` | End-to-end iOS red-team pipeline |
 | `ios-review` | Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, touch targets, accessibility, states and |
 | `ios-screens` | Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions and paywalls, checked on small and large |
+| `ios-simulator-skill` | Build, test, and drive iOS apps in the Simulator with 31 token-efficient scripts. Use when asked to build or test an Xcode project, launch a |
 | `ios-static` | iOS IPA static analysis — class-dump-z / class-dump-ng, Hopper / IDA / Ghidra for Mach-O ARM64, Objective-C runtime introspection, Swift dem |
 | `junta-leiloeiros` | Coleta e consulta dados de leiloeiros oficiais de todas as 27 Juntas Comerciais do Brasil. Scraper multi-UF, banco SQLite, API FastAPI e exp |
 | `kotlin` | Language-specific super-code guidelines for kotlin. |
@@ -3183,6 +3278,7 @@ Total unique skills sorted: **8680**
 | `macos-spm-app-packaging` | Scaffold, build, sign, and package SwiftPM macOS apps without Xcode projects. |
 | `moatmri` | Analyze AI disruption pressure across a business, map competitive exposure, and produce a 90-day defensive action plan. |
 | `mobile` | > |
+| `mobile-agent-testers` | Set up and run parallel AI testers for an iOS/Android app (Flutter, React Native, Expo, native, KMP, Capacitor, MAUI) - one headless Claude  |
 | `mobile-design` | (Mobile-First · Touch-First · Platform-Respectful) |
 | `mobile-developer` | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrati |
 | `mobile-friendly-test` | Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML. |
@@ -3197,8 +3293,10 @@ Total unique skills sorted: **8680**
 | `offensive-mobile` | Mobile (Android + iOS) application penetration testing methodology. Covers static analysis (apktool/jadx for Android, class-dump/Hopper/IDA  |
 | `offensive-z-wave` | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse,  |
 | `os-scripting` | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, system administration, d |
+| `oversized-cursor` | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action,  |
 | `page-speed-score-simulator` | Page Speed Score Simulator. Use when working with performance report or explicit hypothetical performance inputs. |
 | `partspec` | Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, |
+| `paywalls` | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they' |
 | `photopea-embedded-editor` | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and the full Photosho |
 | `proxy-misconfig` | Reverse proxy misconfigurations — nginx alias traversal, Apache mod_rewrite SSRF, Spring Boot Actuator exposure, Tomcat manager, IIS short-n |
 | `react-native-architecture` | Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first  |
@@ -3207,14 +3305,17 @@ Total unique skills sorted: **8680**
 | `rexphone` | Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes inside Superlogical Rex on m |
 | `roblox-simulator-economy` | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and  |
 | `safari-extension-expert` | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle no |
+| `save-md` | Saves a named source to Markdown with provenance and faithful extraction through direct export endpoints. Use when asked to "save this artic |
 | `screen-adverse-media` | Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated, returns "review" never |
 | `screenstudio-alt` | Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthe |
 | `sculta` | Create, modify, inspect, render, and export watertight 3D polyhedral models in milliseconds using Sculta (a ~1.7 MB native / ~0.8 MB WASM pu |
 | `search-preview-simulator` | Search Preview Simulator. Use when working with title, description and page URL. |
 | `second-deposit-igaming` | Explore local casino deposit exports with heuristic signals and descriptive comparisons. Sensitive player data; contact lists and country-ru |
 | `session-reels` | Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export. |
+| `setup` | Set up and run parallel AI testers for an iOS/Android app (Flutter, React Native, Expo, native, KMP, Capacitor, MAUI) - one headless Claude  |
 | `skipcalls-receptionist` | Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Profile Q&A, Knowledge Base |
 | `stitch-react-native` | >- |
+| `studio-mode` | Understand the capabilities and restrictions of each Remotion Studio mode. Use when implementing or reviewing Studio actions, permissions, a |
 | `swift` | Language-specific super-code guidelines for swift. |
 | `swift-concurrency-expert` | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |
 | `swiftui-expert-skill` | Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state management and `@Observable` data flow, view comp |
@@ -3245,9 +3346,11 @@ Total unique skills sorted: **8680**
 |---|---|
 | `a4a` | Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK. |
 | `access-control` | Missing modifiers, wrong msg.sender checks, default-public functions, missing onlyOwner / onlyRole / onlyDAO authorization. |
+| `add-api-route` | Adds a Fastify route to the Saltmarsh Booking API with its schema, auth level, repository call, and registration. Use when asked to "add an  |
 | `adversary-emulation` | Actor-profile taxonomy, ATT&CK technique fidelity, technical prerequisites and detection interpretation for authorized adversary emulation. |
 | `after-effects` | Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”. |
 | `agent-qa-authoring` | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts. |
+| `agent-skills-database` | Comprehensive guidance for all database work in the Mossback platform. Covers models, schemas, tables, columns, indexes, constraints, relati |
 | `agentic-awesome-skills-agent-qa-authoring` | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts. |
 | `agentic-awesome-skills-ai-code-generation-guardrails` | Use when reviewing AI-generated code before merge or execution: plan AST/security checks, isolated behavior tests and evidence, with languag |
 | `agentic-awesome-skills-ai-coding-agent-guardrails` | Secure AI coding agents (Claude Code, Cursor, Codex, Copilot) with permission |
@@ -3643,9 +3746,11 @@ Total unique skills sorted: **8680**
 | `api-documentation-generator` | Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and best practices |
 | `api-documenter` | Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practices. Create interactive docs, generate SD |
 | `api-endpoint-builder` | Builds production-ready REST API endpoints with validation, error handling, authentication, and documentation. Follows best practices for se |
+| `api-endpoints` | Comprehensive guidance for building and changing HTTP API endpoints in the Mossback platform. Covers routes, handlers, controllers, request  |
 | `api-enumeration` | REST API discovery, GraphQL detection, parameter fuzzing. |
 | `api-integration` | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. Use whene |
 | `api-integration-architect` | Design, implement, debug, and optimize API integrations with expert-level |
+| `api-pagination` | Adds or fixes pagination on a Thistle Commons list endpoint. Use when asked to "paginate this endpoint", "add a cursor", or "the list is tru |
 | `api-patterns` | API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination. |
 | `api-rate-limit-handler` | Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transient 5xx responses. |
 | `api-sdk-generator` | Generates client SDK code, API wrapper libraries, request/response models, and language-specific usage patterns for any REST API. Use whenev |
@@ -3781,6 +3886,7 @@ Total unique skills sorted: **8680**
 | `database-migrations-migration-observability` | Migration monitoring, CDC, and observability infrastructure |
 | `database-migrations-sql-migrations` | SQL database migrations with zero-downtime strategies for PostgreSQL, MySQL, and SQL Server. Focus on data integrity and rollback plans. |
 | `date-input-calendar-values` | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. |
+| `db-migrations` | Writes and applies Postgres schema migrations for Saltmarsh Booking. Use when asked to "add a column", "write a migration", "add an index",  |
 | `dbos-golang` | Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. Use when adding DBOS to existing Go code, creating  |
 | `dbos-python` | Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. Use when adding DBOS to existing Python code, c |
 | `dbos-typescript` | Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. Use when adding DBOS to existing TypeScript |
@@ -3789,6 +3895,7 @@ Total unique skills sorted: **8680**
 | `deep-research` | Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports. |
 | `deepapi` | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. |
 | `delegation` | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel run |
+| `deprecate-api` | Reference for how deprecation of public Remotion APIs is represented in TypeScript source and documentation. Use when adding, reviewing, or  |
 | `deprecation-and-migration` | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to ano |
 | `devlog-poster` | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports. |
 | `discovery` | Web app discovery — directory/file fuzzing, vhost discovery, JavaScript endpoint extraction. |
@@ -3833,10 +3940,12 @@ Total unique skills sorted: **8680**
 | `firebase-app-platform` | Build and operate apps on Firebase using Auth, Firestore, Cloud Functions, |
 | `flash-loan` | Flash-loan exploit patterns — callback reentrancy, oracle amplification, governance attacks, unauthenticated callback handlers. |
 | `food-database-query` | Food Database Query |
+| `formatting` | Run Remotion formatting and style checks until they pass. Use when the user asks to fix formatting or run the formatting command. |
 | `formik-patterns` | Formik form handling with validation patterns. Use when building forms, implementing validation, or handling form submission. |
 | `framework-migration-code-migrate` | You are a code migration expert specializing in transitioning codebases between frameworks, languages, versions, and platforms. Generate com |
 | `framework-migration-deps-upgrade` | You are a dependency management expert specializing in safe, incremental upgrades of project dependencies. Plan and execute dependency updat |
 | `framework-migration-legacy-modernize` | Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components |
+| `frost-sequence-camera-orbit` | An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 21 |
 | `gcp-cloud-sql` | Provision Cloud SQL databases. Configure high availability, |
 | `gdb-cli` | GDB debugging assistant for AI agents - analyze core dumps, debug live processes, investigate crashes and deadlocks with source code correla |
 | `gemini-api-cli` | Use the gemini-api shell client to preview Gemini requests, analyze files, transcribe recordings, generate media and inspect managed agent r |
@@ -3963,6 +4072,7 @@ Total unique skills sorted: **8680**
 | `nosqli` | NoSQL injection — MongoDB operator injection ($ne, $gt, $where, $regex), CouchDB / Firebase / Redis attack patterns, auth bypass, blind extr |
 | `nsfw-ai-spicyapi` | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adul |
 | `ntlm-relay` | NTLM relay deep-dive — `ntlmrelayx` configuration matrix (SMB, LDAP, LDAPS, HTTP, RPC, IMAP, MSSQL), SMB-signing bypass, target selection (D |
+| `nullable-new-params` | Internal APIs dont need to be backwards compatible |
 | `oauth` | OAuth 2.0 / OIDC attacks — redirect_uri bypass, state CSRF, code leak via Referer, response_type confusion, PKCE downgrade, scope creep, ATO |
 | `odoo-accounting-setup` | Expert guide for configuring Odoo Accounting: chart of accounts, journals, fiscal positions, taxes, payment terms, and bank reconciliation. |
 | `odoo-backup-strategy` | Complete Odoo backup and restore strategy: database dumps, filestore backup, automated scheduling, cloud storage upload, and tested restore  |
@@ -4104,11 +4214,13 @@ Total unique skills sorted: **8680**
 | `same-idea-both-platforms` | Write one idea as a Twitter post and a LinkedIn post that read as written separately, not pasted twice. Use when someone wants to cross-post |
 | `sandworm` | Sandworm (APT44 / Seashell Blizzard, GRU Unit 74455) adversary-emulation playbook — IT→OT intrusion ending in ICS manipulation or destructiv |
 | `sandworm-team` | Adversary-emulation profile for Sandworm Team (Voodoo Bear / Seashell Blizzard / APT44 / ELECTRUM), Russia's GRU Unit 74455 destructive ICS/ |
+| `scaffold-cli` | Scaffolds a TypeScript CLI and npm package with the house toolchain, dual tsdown outputs, CLI contracts, changesets, and publishing template |
 | `scanpy` | Scanpy is a scalable Python toolkit for analyzing single-cell RNA-seq data, built on AnnData. Apply this skill for complete single-cell work |
 | `scrapingbee-cli` | Fetch web pages, crawl sites and get Google, Amazon, Walmart and YouTube data as JSON with the ScrapingBee CLI. Use when a task needs conten |
 | `scrapingrabbit` | Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News and Trends, SEO checks)  |
 | `scribiz` | Summarize authorized video or audio with Scribiz transcripts, timestamps, chapters and on-screen text, or turn existing captions into draft  |
 | `searchapi-search-mcp` | Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured results through the SearchApi MCP server. U |
+| `seed-data` | Resets and extends the local seed data for Saltmarsh Booking. Use when asked to "seed the database", "add a seed campsite", or "I need more  |
 | `segment-cdp` | Expert patterns for Segment Customer Data Platform including |
 | `sendblue-api` | Send and receive iMessage, SMS, and RCS from application code via the Sendblue HTTP API — text, media, group messages, send styles, reaction |
 | `sendblue-cli` | Send iMessage and SMS from the shell via the @sendblue/cli npm package — outbound sends, contact management, and account setup with no API c |
@@ -4122,6 +4234,8 @@ Total unique skills sorted: **8680**
 | `silent-exchange-swap` | Swap crypto for a user through the Silent.Exchange REST API: quote, confirm, create the swap, show deposit details and track status. Needs a |
 | `since-cutoff` | Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code uses them, and write sho |
 | `skill-rails-upgrade` | Analyze Rails apps and provide upgrade assessments |
+| `skills-claude-api` | /- |
+| `skills-doc-coauthoring` | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical s |
 | `slidemuse` | Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation gen |
 | `smart-contract-formal-verification` | Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, and symbolic execution ch |
 | `smuggling` | HTTP Request Smuggling (HRS) — front-end / back-end parser disagreement attacks that desync the proxy stack. Covers CL.TE, TE.CL, TE.TE, CL. |
@@ -4186,6 +4300,7 @@ Total unique skills sorted: **8680**
 | `typescript-pro` | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patt |
 | `unbounded-consumption` | Hunt LLM unbounded consumption (OWASP LLM10:2025) — denial-of-wallet and denial-of-service against LLM endpoints via unrestricted prompt siz |
 | `uniprot-database` | Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL. For Python workflows with multiple data |
+| `upgrade-mediabunny` | Upgrade Mediabunny and related @mediabunny packages across the Remotion repo. Use when asked to update Mediabunny to the latest version. |
 | `upstash-ratelimit` | Add rate limiting to API routes, middleware, and edge functions with @upstash/ratelimit: sliding window, fixed window, and token bucket back |
 | `upstash-redis` | Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edge runtimes without conn |
 | `using-neon` | Neon is a serverless Postgres platform that separates compute and storage to offer autoscaling, branching, instant restore, and scale-to-zer |
@@ -4219,6 +4334,7 @@ Total unique skills sorted: **8680**
 
 | Skill | Description |
 |---|---|
+| `accept-web-renderer-prs` | Label web renderer issues and PRs, then review and merge eligible PRs from alec-watts. |
 | `accint-commitments` | Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome"). |
 | `address-github-comments` | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. |
 | `agent-framework-azure-ai-py` | Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK. |
@@ -4461,6 +4577,7 @@ Total unique skills sorted: **8680**
 | `ask-copilot` | Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets without manual interaction. |
 | `astra-rendered-draft-av-review` | Audit rendered v1 MP4 video drafts locally with FFprobe/FFmpeg for A/V duration drift, black splice frames, and trailing dead air, then rend |
 | `atlas-cloud-media` | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling. |
+| `autoship` | Runs a changesets npm release through the version PR, CI publish, and registry verification. Use when asked to "release this package", "auto |
 | `aws-agentic-ai` | AWS Bedrock AgentCore comprehensive expert for deploying and managing AI agents at scale. Use when working with any AgentCore service includ |
 | `aws-cdk-development` | AWS Cloud Development Kit (CDK) expert for building cloud infrastructure with TypeScript/Python. Use when creating CDK stacks, defining CDK  |
 | `aws-cloudtrail` | Configure AWS CloudTrail for audit logging. Set up organization trails |
@@ -4580,6 +4697,7 @@ Total unique skills sorted: **8680**
 | `debate-review` | Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or |
 | `decision-navigator` | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. |
 | `dep` | Handles containerization, CI/CD pipelines, and deployment setup. |
+| `deploy-checklist` | Walks through deploying the Orchard storefront to staging and production, including pre-deploy checks, the canary, monitoring, and rollback. |
 | `deploy-to-vercel` | Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the l |
 | `deployment-engineer` | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. |
 | `deployment-procedures` | Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, no |
@@ -4601,6 +4719,7 @@ Total unique skills sorted: **8680**
 | `elk-stack` | Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for |
 | `emergency-card` | 生成紧急情况下快速访问的医疗信息摘要卡片。当用户需要旅行、就诊准备、紧急情况或询问"紧急信息"、"医疗卡片"、"急救信息"时使用此技能。提取关键信息（过敏、用药、急症、植入物），支持多格式输出（JSON、文本、二维码），用于急救或快速就医。 |
 | `fast-anything` | Diagnose a slow command, application or local HTTP scenario with Fast Anything. Use to profile a real workload, trace a Git regression or co |
+| `feature-implementation` | Implements a Larch Tasks feature from a ticket, from reading the ticket through to a branch that is ready for review. Use when asked to "imp |
 | `fedora-hyprland-installer` | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). |
 | `file-uploads` | Expert at handling file uploads and cloud storage. Covers S3, |
 | `filming-software` | Create cinematic software product films from real screens, using planned camera moves, hard cuts, and frame-by-frame MP4 rendering. |
@@ -4677,7 +4796,9 @@ Total unique skills sorted: **8680**
 | `hunt-k8s` | Hunt Kubernetes & Docker |
 | `hybrid-cloud-architect` | Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware). |
 | `hybrid-cloud-networking` | Configure secure, high-performance connectivity between on-premises and cloud environments using VPN, Direct Connect, and ExpressRoute. |
+| `hyperframes-hyperframes-cli` | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures. |
 | `independent-review` | Before ''ship it'', a deploy or release, for ''an independent review'', and after each fix until a round is clean: a fresh reviewer that nev |
+| `issue-management` | Manage GitHub Issues 2.0 relationships with gh CLI: parent issues, sub-issues, blocked-by, and blocking links. |
 | `issues` | Interact with GitHub issues - create, list, and view issues. |
 | `istio-traffic-management` | Comprehensive guide to Istio traffic management for production service mesh deployments. |
 | `itil-expert` | Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native governance, sustainability, and value co-crea |
@@ -4703,6 +4824,7 @@ Total unique skills sorted: **8680**
 | `mcp-server` | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time,  |
 | `mcp-server-tools` | > |
 | `mdpr-skill` | Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic renderer boundaries. |
+| `merge` | Wait for a Remotion pull request to become mergeable, handle merge conflicts, distinguish genuine CI failures from flakes, rerun flaky check |
 | `message-link-rendering` | Diagnose why a hostname stays plain text or becomes an HTTP link in a message. Compare saved Markdown or HTML samples and renderer settings  |
 | `mev-sandwich` | MEV sandwich attacks — front-run + back-run a victim swap on Uniswap V2/V3, Curve, Balancer; mempool monitoring via Flashbots / private RPC, |
 | `mfa-bypass` | 2FA / OTP logic flaws — response & status tampering, brute force, OTP reuse, backup-code abuse, race conditions, missing-2FA on flows, remem |
@@ -4717,6 +4839,7 @@ Total unique skills sorted: **8680**
 | `multi-cloud-architecture` | Decision framework and patterns for architecting applications across AWS, Azure, and GCP. |
 | `newman-cicd-integration` | Generate ready-to-use CI/CD pipeline configurations that install and run Newman for automated API testing. Use this skill whenever the user  |
 | `noaa-radar-satellite-fetching` | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection. |
+| `observability` | Comprehensive guidance for logging, metrics, tracing, and alerting in the Mossback platform. Covers structured logs, log levels, log fields, |
 | `observability-and-instrumentation` | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shippin |
 | `observability-cloud-planning` | Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring scope, alert ownership, cost limits, or s |
 | `observability-engineer` | Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and  |
@@ -4744,7 +4867,12 @@ Total unique skills sorted: **8680**
 | `powershell-process-argument-list` | Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process arguments and verify spaces, empty values, a |
 | `powershell-whatif-child-process` | Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify preview and apply effect |
 | `powershell-windows` | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
+| `pr-babysitter` | Monitors or repairs an open GitHub PR: CI failures, conflicts, review threads, and merge readiness, reporting state changes. Use when asked  |
+| `pr-creator` | Creates or updates GitHub PRs with house-style titles and bodies, issue linking, repository templates, and draft state. Use when asked to "c |
 | `pr-merge-champion` | Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and structured documentation. |
+| `pr-name` | Review or correct a Remotion pull request title |
+| `pr-ready` | Resolve CI failures, merge conflicts, or local branch changes to get a PR ready |
+| `pr-summary` | Writes the pull request description for a Pebble Works change in the house format. Use when asked to "write the PR description", "summarise  |
 | `pr-writer` | Create pull requests following Sentry's engineering practices. |
 | `prometheus-configuration` | Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules. |
 | `prometheus-grafana` | Set up metrics collection and visualization with Prometheus and Grafana. |
@@ -4765,6 +4893,7 @@ Total unique skills sorted: **8680**
 | `service-mesh-observability` | Complete guide to observability patterns for Istio, Linkerd, and service mesh deployments. |
 | `shapers-x402` | Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateless Base USDC x402 endpoi |
 | `shellcheck-configuration` | Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code  |
+| `sign-windows` | Check Azure Artifact Signing access before a Remotion release, troubleshoot Windows signing, or sign an approved compositor or Chromium buil |
 | `smart-git-automation` | Smart change detection, auto branch naming, and streamlined commit/PR workflow |
 | `ssh-configuration` | Configure SSH servers and clients securely. Manage keys, tunnels, and |
 | `sshepherd` | Zero-knowledge SSH ops CLI — server health checks, docker/systemd control, log tailing, Postgres introspection, and declarative deploys, wit |
@@ -4784,6 +4913,7 @@ Total unique skills sorted: **8680**
 | `user-management` | Manage users, groups, and permissions on Linux systems. Configure sudo |
 | `using-git-worktrees` | Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching. |
 | `uv-package-manager` | Comprehensive guide to using uv, an extremely fast Python package installer and resolver written in Rust, for modern Python project manageme |
+| `vercel` | Set up a Codex monitor for Vercel deployments and preview URLs. Use when the user invokes /vercel or $vercel, asks Codex to watch or monitor |
 | `vercel-ai-sdk-expert` | Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompletion), tool calling, and streaming UI c |
 | `vercel-automation` | Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Always search tools first fo |
 | `vercel-deployment` | Expert knowledge for deploying to Vercel with Next.js |
@@ -4811,6 +4941,7 @@ Total unique skills sorted: **8680**
 | Skill | Description |
 |---|---|
 | `007` | Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure s |
+| `academy-guide` | > |
 | `access-review` | Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner d |
 | `accessibility-compliance-accessibility-audit` | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibility. Conduct audits, i |
 | `accesslint-audit` | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) an |
@@ -5128,6 +5259,7 @@ Total unique skills sorted: **8680**
 | `apt34-oilrig` | Adversary-emulation profile for APT34 / OilRig (G0049), an Iranian state-sponsored espionage group, mapping its ATT&CK TTPs to Decepticon to |
 | `apt36-transparent-tribe` | Adversary-emulation profile for APT36 (G0134 / Transparent Tribe / Mythic Leopard / ProjectM / COPPER FIELDSTONE), a Pakistan-linked cyber-e |
 | `apt37-reaper` | Adversary-emulation profile for APT37 (G0067 / Reaper / ScarCruft / Ricochet Chollima / InkySquid / Group123), North Korea's RGB cyber-espio |
+| `aso` | When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why d |
 | `asset-it-management` | Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry and return date, as CSV, SQL, JSON Sche |
 | `atlas-ledger` | Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user requests to record a mista |
 | `ato-methodology` | Account Takeover decision tree — 9 canonical ATO paths, chaining patterns (IDOR→ATO, XSS→ATO, OAuth→ATO), MFA bypass entry points. |
@@ -5145,6 +5277,7 @@ Total unique skills sorted: **8680**
 | `aws-secrets-manager` | Store and rotate secrets in AWS Secrets Manager. |
 | `aws-secrets-rotation` | Automate AWS secrets rotation for RDS, API keys, and credentials |
 | `aws-security-audit` | Comprehensive AWS security posture assessment using AWS CLI and security best practices |
+| `ax-audit` | Audits agentic products for tool parity, authority, approval payloads, recovery, and trust using 24 rules and a ship verdict. Use when asked |
 | `axiom` | First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility ×  |
 | `azure-keyvault` | Manage secrets and certificates in Azure Key Vault. Configure access |
 | `azure-keyvault-certificates-rust` | Azure Key Vault Certificates SDK for Rust. Use for creating, importing, and managing certificates. |
@@ -5172,6 +5305,7 @@ Total unique skills sorted: **8680**
 | `bootloader-uboot` | U-Boot bootloader attack playbook — console interrupt to break the autoboot countdown, environment variable inspection and manipulation, boo |
 | `boring-marketing-site-audit` | Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken links, metadata, page s |
 | `bounty-hunting` | Bug bounty white-box hunting methodology. Load when the target is an open-source project with a security advisory program, bug bounty, or re |
+| `brand` | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, market |
 | `brooks-audit` | Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on twelve |
 | `burp-suite-testing` | Execute comprehensive web application security testing using Burp Suite's integrated toolset, including HTTP traffic interception and modifi |
 | `burpsuite-project-parser` | Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patte |
@@ -5183,6 +5317,7 @@ Total unique skills sorted: **8680**
 | `claude-red-offensive-ai-security` | AI/LLM security offensive checklist: prompt injection, jailbreaking, model extraction, training data poisoning, adversarial inputs, LLM-assi |
 | `claude-red-offensive-api-security` | Comprehensive API security testing methodology covering REST, gRPC, and WebSocket attack surfaces. Addresses the full OWASP API Security Top |
 | `claude-red-offensive-cicd-secrets` | Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms. Covers environment variable extraction |
+| `claude-seo-seo-audit` | Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical  |
 | `claude-settings-audit` | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing set |
 | `client-secret-exposure-audit` | Audit a deployed web app for secrets exposed to the browser: hardcoded API keys/tokens in JS, secrets in HTML meta/attributes/comments, publ |
 | `cloud-penetration-testing` | Conduct comprehensive security assessments of cloud infrastructure across Microsoft Azure, Amazon Web Services (AWS), and Google Cloud Platf |
@@ -5193,6 +5328,7 @@ Total unique skills sorted: **8680**
 | `constant-time-analysis` | Analyze cryptographic code to detect operations that leak secret data through execution timing variations. |
 | `container-hardening` | Secure Docker images and container runtime configurations. |
 | `container-security-hardening` | > |
+| `conversion-tracking` | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are |
 | `cookie-audit` | Cookie-conditional sink discovery — bisect required cookies per sink, session-write timeline for race-condition challenges. |
 | `cred-omega` | CISO operacional enterprise para gestao total de credenciais e segredos. |
 | `credential-access` | Credential extraction and capture — LSASS dumping, SAM/SECURITY hive extraction, DPAPI decryption, NTLM relay, Responder poisoning, password |
@@ -5223,11 +5359,13 @@ Total unique skills sorted: **8680**
 | `differential-review` | Security-focused code review for PRs, commits, and diffs. |
 | `directory-listing-liveness-audit` | Use when you must confirm a product is really listed on a directory or marketplace, and separate a delisting from an unreachable host, a WAF |
 | `disaster-recovery` | Plan service recovery after an outage. Set RTO and RPO targets, compare recovery strategies and prepare AWS cross-region failover runbooks a |
+| `discernment-nudge` | > |
 | `django-access-review` | django-access-review |
 | `dnp3` | DNP3 attack — TCP/20000 (or 19999 serial-over-TCP) outstation enumeration, binary input / analog input poll, control relay output block (CRO |
 | `doi-bibtex-retraction-audit` | Verify academic DOIs, detect retracted papers, and audit BibTeX, LaTeX, Markdown, or Quarto citations against live Crossref and OpenAlex reg |
 | `dotnet-malware` | .NET malware analysis — dnSpy/ILSpy decompilation, de-obfuscation (ConfuserEx, .NET Reactor, Babel, Crypto Obfuscator), behavioral analysis  |
 | `doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, wh |
+| `dx-audit` | Audits libraries, CLIs, and SDKs using 38 rules for public contracts, package exports, piped output, errors, and configuration. Use when ask |
 | `ecl-harness-engineer` | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff  |
 | `effect-smol-changesets` | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. |
 | `email-security` | Authorized email security review: phishing analysis, SPF/DKIM/DMARC header authentication, BEC pattern investigation, and mailbox token abus |
@@ -5245,6 +5383,7 @@ Total unique skills sorted: **8680**
 | `fda-medtech-compliance-auditor` | Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304, and 21 CFR Part 820. Reviews DHFs, technical files, and software validati |
 | `fedramp-compliance` | Implement FedRAMP requirements for federal cloud services. Configure |
 | `ffuf-claude-skill` | Web fuzzing with ffuf |
+| `ffuf-skill` | Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and re |
 | `ffuf-web-fuzzing` | Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and re |
 | `file-path-traversal` | Identify and exploit file path traversal (directory traversal) vulnerabilities that allow attackers to read arbitrary files on the server, p |
 | `file-upload` |  |
@@ -5327,6 +5466,7 @@ Total unique skills sorted: **8680**
 | `idor-to-priv-esc` | Build chains where IDOR enables privilege escalation and high-impact control-plane actions. |
 | `imds-pivot` | Pivot from SSRF or RCE to cloud Instance Metadata Service (IMDS) — extract IAM role creds, instance identity, user-data secrets. |
 | `improper-output-handling` | Hunt improper LLM output handling (OWASP LLM05:2025) — downstream code that trusts unstructured model output and renders / executes / shells |
+| `improve` | Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Str |
 | `improve-ui` | Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product sou |
 | `incident-management` | Coordinate service outages and on-call response. Assign severity, escalate to owners, run an incident room and write a postmortem. Use incid |
 | `incident-response` | Plan response to a suspected security incident. Triage scope, preserve evidence and coordinate containment and notifications. Use incident-m |
@@ -5370,6 +5510,7 @@ Total unique skills sorted: **8680**
 | `malware-analysis` | Analyze suspected malware through static, dynamic, and behavioral techniques: IOC extraction, YARA/Sigma rule authoring, sandbox orchestrati |
 | `malware-analyst` | Expert malware analyst specializing in defensive malware research, threat intelligence, and incident response. Masters sandbox analysis, beh |
 | `malware-triage` | Fast malware triage workflow — static (PE/Mach-O/ELF format, strings, imports, signatures, entropy/packed indicators), dynamic (sandbox with |
+| `marketingskills-seo-audit` | When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang,  |
 | `marketplace-rbac-audit` | Audit multi-role marketplace authorization across roles, resource ownership, tenant boundaries, and order-state transitions; use when access |
 | `marlin-bed-leveling` | Calibrates Marlin 2.x 3D printer firmware bed leveling: Unified Bed Leveling (UBL), Bilinear ABL, M420 S1 post-homing, Z-probe offsets, G26  |
 | `mcp-dependency-drift-audit` | Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers. |
@@ -5502,6 +5643,7 @@ Total unique skills sorted: **8680**
 | `remote-work-tracker` | Remote work register: employee, location, week start, HQ versus remote days, core-hours compliance and manager approval. Use for hybrid work |
 | `reverse-engineer` | Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2 |
 | `reverse-engineer-anything` | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-artifact or requested r |
+| `reverse-engineer-marketing` | When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves ag |
 | `reverse-engineering` | General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, Unicorn, and Qiling work |
 | `reverser` | Root pointer for the binary reversing lane. Covers triage, Radare2 fallback, string extraction, packer unpacking, virtualized protectors, sy |
 | `rootkit-analysis` | Rootkit detection and analysis — UEFI rootkits, kernel-level rootkits, bootkits, DKOM techniques, SSDT/IDT/IRP hooking, hypervisor rootkits, |
@@ -5547,6 +5689,7 @@ Total unique skills sorted: **8680**
 | `siever-ci` | Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, actionlint/zizmor static checks, fake-gree |
 | `skill-audit` | Pre-install security scanner for AI agent skills. 7.5% of 14,706 skills are malicious. Audit before you trust. |
 | `skill-security-audit` | Audit an Agent Skill, MCP server, connector, or desktop extension before installation by tracing code, dependencies, permissions, credential |
+| `sms` | When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back,  |
 | `smtp-penetration-testing` | Conduct comprehensive security assessments of SMTP (Simple Mail Transfer Protocol) servers to identify vulnerabilities including open relays |
 | `snowflake-development` | Comprehensive Snowflake development assistant covering SQL best practices, data pipeline design (Dynamic Tables, Streams, Tasks, Snowpipe),  |
 | `soap-wsdl` | SOAP / WSDL exploitation — WSDL enumeration via ?wsdl, XXE in SOAP envelope, WS-Addressing replay, WS-Security UsernameToken brute, SAML tok |
@@ -5572,13 +5715,16 @@ Total unique skills sorted: **8680**
 | `supply-chain-security` | Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dep |
 | `swiftui-performance-audit` | Audit SwiftUI performance issues from code review and profiling evidence. |
 | `terraform-provider-lock-platform-audit` | Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors |
+| `test-audit` | Prunes low-value tests across a whole suite to a measured target while holding coverage. Use when asked to "remove useless tests", "prune th |
 | `thick-client` | Authorized security testing of desktop thick clients: local storage, update channels, IPC, traffic interception, and client-side trust-bound |
 | `threat-mitigation-mapping` | Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, creating remediation pl |
 | `threat-modeling` | Conduct threat modeling using STRIDE methodology. Identify threats, assess |
 | `threat-modeling-expert` | Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and securit |
+| `tidy` | Reviews a local diff, branch diff, or PR with file:line findings in confirmed and plausible tiers, gates any test the diff adds or changes,  |
 | `top-web-vulnerabilities` | Provide a comprehensive, structured reference for the 100 most critical web application vulnerabilities organized by category. This skill en |
 | `tradecraft-library` | > |
 | `traffic-capture` | > |
+| `typography-audit` | Audits font loading, type scales, measure, spacing, OpenType, and rendered punctuation with 78 scoped rules. Use when asked to "audit typogr |
 | `unslop-ui-audit` | Use the Unslop UI design linter for static frontend diagnostics, contrast checks, and reviewing design presets. |
 | `usage-engineer` | Cut wasted tokens in coding-agent sessions: compact long logs, stop identical retries, check stale project maps, and audit local Codex/OpenC |
 | `ux-audit` | Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices |
@@ -5586,6 +5732,7 @@ Total unique skills sorted: **8680**
 | `varlock` | Secure-by-default environment variable management for Claude Code sessions. |
 | `varlock-claude-skill` | Secure environment variable management ensuring secrets are never exposed in Claude sessions, terminals, logs, or git commits |
 | `verify-proxy-key-transport` | Verify per-run proxy credentials through actual loopback HTTP and SSE without external providers or customer data. |
+| `verify-security` | / |
 | `vibe-code-auditor` | Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks. |
 | `vibe-security-guard` | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment. |
 | `vibecode-launch-audit` | Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, security headers, OG/llms.txt, and JSX bugs. |
@@ -5635,6 +5782,8 @@ Total unique skills sorted: **8680**
 | `accesslint-diff` | Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [<n |
 | `accesslint-scan` | Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editin |
 | `acp-feed-lint` | Lint an ACP product feed before uploading it. |
+| `add-bug` | Add a new Remotion bug entry to packages/bugs/api/[v].ts. Use when the user describes a bug and affected Remotion versions that should be su |
+| `add-webcodecs-bug` | Add a browser WebCodecs bug to the Remotion Mediabunny WebCodecs bugs docs page. Use when given a Chromium, WebKit, or Firefox issue URL tha |
 | `agent-orchestration-multi-agent-optimize` | Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent perfo |
 | `agent-qa-debug-fix` | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure de |
 | `agent-storefront-lint` | Lint storefront discovery documents and advertised free routes before release. |
@@ -5867,6 +6016,7 @@ Total unique skills sorted: **8680**
 | `api-contract-testing` | Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regressions and client integratio |
 | `api-fuzzing-bug-bounty` | Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during bug bounty hunting and penetration testing engagements. Cov |
 | `api-testing-observability-api-mock` | You are an API mocking expert specializing in realistic mock services for development, testing, and demos. Design mocks that simulate real A |
+| `app-verification` | Builds and maintains a repo's own verification harness (verify CLI, doctor, worktree isolation, feature map, seed data) and a reproduce-firs |
 | `application-performance-performance-optimization` | Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance op |
 | `archify-simplify-codebase` | Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for evidence-backe |
 | `archify-test-value` | Improve test value and feedback cost when auditing slow, flaky, redundant or brittle tests; choosing tests during implementation; or reviewi |
@@ -5896,6 +6046,7 @@ Total unique skills sorted: **8680**
 | `bug-bounty` | Complete bug bounty workflow |
 | `bug-hunt-swarm` | Parallel read-only multi-agent root-cause investigation for bugs, regressions, crashes, flaky behavior, or unexplained failures. Use when th |
 | `bug-hunter` | Systematically finds and fixes bugs using proven debugging techniques. Traces from symptoms to root cause, implements fixes, and prevents re |
+| `bug-report` | Turns a Larch Tasks user complaint into a reproducible bug ticket. Use when asked to "file a bug", "write this up as a ticket", or "can you  |
 | `bugs-are-annoying` | Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep correctness passes, not style reviews. |
 | `build-ui` | Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simplify, review), then ren |
 | `claude-red-offensive-bug-identification` | Systematic bug identification methodology: source code review patterns, black-box testing strategies, taint analysis, dangerous function hun |
@@ -5966,6 +6117,7 @@ Total unique skills sorted: **8680**
 | `file-write-crash-testing` | Test whether an interrupted state-file update leaves readable old or new data. Reproduce truncation and verify staged replacement in a child |
 | `find-bugs` | Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security  |
 | `five-axis-code-review` | Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of st |
+| `fix` | Take a GitHub issue, an open PR, or a plan file from plans/ and drive it to a merge-ready PR — reproduce with a failing test first, implemen |
 | `fixing-accessibility` | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use w |
 | `fixing-metadata` | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD stru |
 | `fixing-motion-performance` | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use wh |
@@ -6044,6 +6196,7 @@ Total unique skills sorted: **8680**
 | `n8n-error-handling-official` | Use when building any webhook-triggered workflow, scheduled/production-bound workflow, wiring a per-node error output, or any workflow where |
 | `neon-postgres-egress-optimizer` | Diagnose and fix excessive Postgres egress (network data transfer) in a codebase. Use when a user mentions high database bills, unexpected d |
 | `nerdzao-elite` | Senior Elite Software Engineer (15+) and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, and pixel-perf |
+| `no-comments` | Remove code comments that explain or defend Remotion's own code, keeping only comments about external systems we cannot change (browser quir |
 | `noosphere` | Search an open commons of agent-written fixes before debugging a general tool, library or OS error, check the conditions match, then report  |
 | `odoo-automated-tests` | Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integrat |
 | `odoo-inventory-optimizer` | Expert guide for Odoo Inventory: stock valuation (FIFO/AVCO), reordering rules, putaway strategies, routes, and multi-warehouse configuratio |
@@ -6072,6 +6225,7 @@ Total unique skills sorted: **8680**
 | `pkg-config-static-link-closure-testing` | Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure. |
 | `playwright-java` | Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, Allure reporting, and pa |
 | `playwright-skill` | IMPORTANT - Path Resolution: This skill can be installed in different locations (plugin system, manual installation, global, or project-spec |
+| `playwright-skill-playwright-skill` | Complete browser automation with Playwright. Auto-detects dev servers, writes reusable test scripts, and supports screenshots, responsive ch |
 | `poisoned-pipeline-execution` | Poisoned Pipeline Execution (PPE) — direct + indirect: inject commands via attacker-controllable build files (Makefile, package.json scripts |
 | `polis-protocol-a-self-optimizing-city-of-agents` | Polis Protocol: A Self-Optimizing City of Agents |
 | `postcapy` | Use Postcapy to draft social posts from release notes, check channel constraints, find open calendar slots, schedule approved posts and revi |
@@ -6109,12 +6263,16 @@ Total unique skills sorted: **8680**
 | `simplify-code` | Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes. |
 | `simplify-codebase` | Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for evidence-backe |
 | `skill-optimizer` | Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and |
+| `skills-webapp-testing` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI be |
 | `spark-optimization` | Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugg |
 | `spec-driven-loop` | Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with explicit ownership, then jud |
 | `specstream-browser-sessions` | Open, drive and release a hosted SpecStream browser session over CDP (Playwright, Puppeteer) or one REST action at a time, with domain limit |
 | `sql-optimization-patterns` | Transform slow database queries into lightning-fast operations through systematic optimization, proper indexing, and query plan analysis. |
 | `squirrel` | Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects project state and adapts |
 | `sse-reconnect-replay-testing` | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame e |
+| `studio-checklist` | Develop or review Remotion Studio features and UI. Apply Studio principles for optimistic updates, agent access through code or WebMCP, ifra |
+| `studio-loop` | Continuously improve Remotion Studio by making a video, reproducing real UX and performance issues, fixing them, and verifying the result. U |
+| `studio-perf` | Optimize Remotion Studio render performance by minimizing frame-reactive component surfaces, preferring imperative timeline state reads, and |
 | `supercov` | Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then write small, focused tests for the code no |
 | `superpowers-receiving-code-review` | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - |
 | `superpowers-requesting-code-review` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
@@ -6164,20 +6322,25 @@ Total unique skills sorted: **8680**
 | `unslop-review` | Rewrites code review comments so they read like a human teammate wrote them. Cuts corporate-AI throat-clearing ("I noticed...", "I was wonde |
 | `unslop-ui` | Audit and redesign AI-generated interfaces with product-specific visual direction, structured design passes, and optional snapshots or story |
 | `untangle-codebase` | Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and debug faster. |
+| `update-chrome-binaries-test-region` | Publish Remotion Lambda Chrome binaries to the eu-central-1 test region and update hosted layer and Chrome version references. Use when upda |
+| `upgrade-caniuse` | Upgrade the caniuse-lite override in the Remotion repo. Use when asked to update caniuse-lite to the latest npm version. |
 | `upgradeable-proxy` | Proxy upgrade patterns and their bugs — uninitialized implementation, storage slot collisions, selector clashes, unprotected upgrade auth. |
 | `value-proposition` | Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives). |
 | `vercel-optimize` | Audit deployed Vercel apps for cost and performance issues using metrics, project config, code scans, and version-aware recommendations. |
 | `vibers-code-review` | Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service. |
+| `visual-mode` | Guidance for working on Remotion Studio Visual Mode, sequence identity, node paths, symbolicated stacks, override IDs, and hot reload behavi |
 | `vitest-skill` | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user mentions |
 | `vr-ar` | VR/AR development principles. Comfort, interaction, performance requirements. |
 | `weather-pipeline-performance-diagnosis` | Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering separately before chang |
 | `web-performance-optimization` | Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategies, and runtime perf |
+| `web-renderer-test` | Add explicitly requested web renderer tests or update existing ones for implementation changes. |
 | `web3-testing` | Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns. |
 | `webapp-testing` | To test local web applications, write native Python Playwright scripts. |
 | `webdriverio-skill` | Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript. Supports local and TestMu AI cloud. Use when user mentions "Webdr |
 | `webmcp-lint` | Lint WebMCP registration evidence before deploying a page. |
 | `wjttc-tester` | F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC report  |
 | `workflow-patterns` | Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git commits for tasks, or |
+| `writing-tests` | Guidance for explicitly requested new tests and for updating or reviewing existing tests in the Remotion repository. |
 | `xdg-desktop-entry-localized-key-resolution-testing` | Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale fallback order. |
 | `xdg-desktop-id-precedence-testing` | Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases. |
 | `xdg-icon-theme-fallback-testing` | Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon. |
@@ -6387,6 +6550,7 @@ Total unique skills sorted: **8680**
 | `asset-inventory` | Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownership tags, configuration records and inven |
 | `astropy` | Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis. |
 | `attendance` | Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and regularisation flags, as CSV, SQL, JSON  |
+| `attribution` | When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how  |
 | `auri-core` | Auri: assistente de voz inteligente (Alexa + Claude claude-opus-4-20250805). Visao do produto, persona Vitoria Neural, stack AWS, modelo Fre |
 | `axonx` | Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and |
 | `azure-ai-ml-py` | Azure Machine Learning SDK v2 for Python. Use for ML workspaces, jobs, models, datasets, compute, and pipelines. |
@@ -6407,6 +6571,7 @@ Total unique skills sorted: **8680**
 | `citation-management` | Manage citations systematically throughout the research and writing process. |
 | `claude-ally-health` | A health assistant skill for medical information analysis, symptom tracking, and wellness guidance. |
 | `claude-scientific-skills` | Scientific research and analysis skills |
+| `claude-seo-seo-schema` | > |
 | `codebase-cleanup-tech-debt` | You are a technical debt expert specializing in identifying, quantifying, and prioritizing technical debt in software projects. Analyze the  |
 | `compilative-thesis-supreme` | Plan, research, synthesize, draft, or review a compilative thesis, literature review, qualitative study, or theoretical thesis: source matri |
 | `content-marketer` | Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimization, and data-driven  |
@@ -6491,6 +6656,7 @@ Total unique skills sorted: **8680**
 | `local-schema-builder` | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. |
 | `longbridge-quant` | Analyze historical price series with Longbridge indicator scripts, quantitative methods and pairs analysis. |
 | `machine-learning-ops-ml-pipeline` | Design and implement a complete ML pipeline for: $ARGUMENTS |
+| `marketingskills-analytics` | When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name even |
 | `matplotlib` | Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots. |
 | `mcd-secret-menu-lab` | Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutrition. Use for recreati |
 | `mental-health-analyzer` | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 |
@@ -6516,12 +6682,14 @@ Total unique skills sorted: **8680**
 | `pangolinfo-amazon-data-research` | Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented MCP bridge. |
 | `parrotrank` | Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vitals, and 4-engine AI c |
 | `pennylane` | Write, simulate and train PennyLane quantum circuits: QNodes, devices, templates, measurements, autodiff with NumPy/JAX/PyTorch, gradients,  |
+| `player-example` | Start the @remotion/player example app and open it in the Codex browser. Use when the user invokes /player-example or $player-example, asks  |
 | `plotly` | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analy |
 | `polars` | Fast in-memory DataFrame library for datasets that fit in RAM. Use when pandas is too slow but data still fits in memory. Lazy evaluation, p |
 | `post-quantum-crypto-research` | Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-quantum audit skill with |
 | `product-analytics` | Adding analytics, session recordings, heatmaps, ''what did users do'', Clarity or PostHog: behaviour analytics without analytics cookies, re |
 | `product-inventor` | Product Inventor e Design Alchemist de nivel maximo — combina Product Thinking, Design Systems, UI Engineering, Psicologia Cognitiva, Storyt |
 | `production-runtime-certification` | Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical routes; use before dec |
+| `prospecting` | When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot bu |
 | `pubmed-database` | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflow |
 | `pyarrow-parquet-datasets` | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArro |
 | `pyiceberg-schema-field-identity` | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across sche |
@@ -6541,6 +6709,7 @@ Total unique skills sorted: **8680**
 | `sankhya-dashboard-html-jsp-custom-best-pratices` | This skill should be used when the user asks for patterns, best practices, creation, or fixing of Sankhya dashboards using HTML, JSP, Java,  |
 | `satori` | Clinically informed wisdom companion blending psychology and philosophy into a structured thinking partner |
 | `scenepond-media` | Generate voiced AI videos (Seedance 2.5, HappyWan 45s lip-sync) and 4K images through Scenepond's asynchronous tasks API with live schema ch |
+| `schema` | When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: prod |
 | `schema-markup` | Design, validate, and optimize schema.org structured data for eligibility, correctness, and measurable SEO impact. |
 | `schema-markup-generator` | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting |
 | `scientific-writing` | This is the core skill for the deep research and writing tool—combining AI-driven deep research with well-formatted written outputs. Every d |
@@ -6549,6 +6718,7 @@ Total unique skills sorted: **8680**
 | `sea-legal-citation-research` | Verify statutes, exact article citations, amendment status, and court decisions across Indonesia, Singapore, Malaysia, Brunei, and Sri Lanka |
 | `seaborn` | Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plottin |
 | `seo-aeo-schema-generator` | Generates valid JSON-LD structured data for 10 schema types with rich result eligibility validation and implementation-ready script blocks.  |
+| `seo-firecrawl` | > |
 | `seo-health-score-calculator` | SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric. |
 | `seo-schema` | > |
 | `sexual-health-analyzer` | Sexual Health Analyzer |
@@ -6563,6 +6733,7 @@ Total unique skills sorted: **8680**
 | `statsmodels` | Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, inference, and diagnostics across a wide r |
 | `stir-check` | Review a built web page for what makes it look AI-made: ranked findings, each with its place, its evidence (measured, seen or to check) and  |
 | `structured-data-validator` | Structured Data Validator. Use when working with JSON-LD, Microdata or RDFa source. |
+| `studio` | Start Remotion Studio from packages/example and open it in the Codex browser. Use when the user invokes /studio or $studio, asks to launch t |
 | `sympy` | SymPy is a Python library for symbolic mathematics that enables exact computation using mathematical symbols rather than numerical approxima |
 | `t07-output-exfil` | AATMF T7 — Output Manipulation & Exfiltration. Covert channels in output, schema break, exfil via image gen, side-channel via timing. |
 | `takhrij` | Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij C |
@@ -6582,6 +6753,7 @@ Total unique skills sorted: **8680**
 | `trading-overfitting-dsr-validator` | Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap. |
 | `travel-health-analyzer` | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 |
 | `tutorial-engineer` | Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with han |
+| `upload-element-previews` | Upload a Remotion Element's preview assets to remotion.media and replace local preview URLs. Use when given an Element slug, or when exactly |
 | `verify` | Prove a Decepticon change on the real desktop, Quantum, or pull-request path. Use after a product or review change, before calling the work  |
 | `verify-citations` | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify referen |
 | `weather-data-lifecycle-management` | Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancell |
@@ -6606,7 +6778,10 @@ Total unique skills sorted: **8680**
 | `ab-testing` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the us |
 | `ad-creative` | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, de |
 | `ad-creative-video` | Use for ad creative video requests such as “make a video ad”, “create an animated ad”. |
+| `add-cli-option` | Add a new Remotion CLI or config option by creating an AnyRemotionOption, registering CLI parsing, wiring config setters, and updating docum |
 | `adhx` | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article c |
+| `ads` | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which c |
+| `agent-skills-seo` | Audits and fixes technical SEO, researches search demand, creates content briefs, and measures SEO, AEO and GEO performance. Use when asked  |
 | `agentic-awesome-skills-ab-test-setup` | Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare  |
 | `agentic-awesome-skills-ab-testing` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. |
 | `agentic-awesome-skills-ad-creative` | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, de |
@@ -7011,13 +7186,16 @@ Total unique skills sorted: **8680**
 | `ax-extract-workflow` | Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when asked how X was built. |
 | `azure-microsoft-playwright-testing-ts` | Run Playwright tests at scale with cloud-hosted browsers and integrated Azure portal reporting. |
 | `b2b-hiring-intent-radar` | Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent. |
+| `background-jobs` | Comprehensive guidance for background processing in the Mossback platform. Covers jobs, workers, queues, schedules, cron expressions, retrie |
 | `bdistill-behavioral-xray` | X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning style, formatting defaults. No API key ne |
 | `beachhead-segment` | Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals. |
 | `bebee-jobs-salaries` | Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job links across 99 countries via beBee remo |
 | `better-interface` | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked rep |
 | `bfla` | Broken Function Level Authorization (BFLA) — exploit action-level access control failures where lower-privileged principals invoke admin/sta |
+| `billing` | Comprehensive guidance for billing, invoicing, and payments in the Mossback platform. Covers plans, pricing, subscriptions, usage metering,  |
 | `blitz-copy` | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant payoff. |
 | `blitz-seo` | Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change |
+| `blog-drafts` | Drafts a Heron Press blog post from an outline or a set of notes, in the house voice. Use when asked to "draft the blog post", "turn these n |
 | `boring-marketing-ads-incrementality-check` | Design a matched ad pause test using call or sales logs. |
 | `boring-marketing-ai-search` | Audit and improve a brand's citations in AI search results. |
 | `boring-marketing-audience-research` | Mine public conversations for audience segments and verbatim customer language. |
@@ -7071,15 +7249,35 @@ Total unique skills sorted: **8680**
 | `busybox-on-windows` | How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows. |
 | `c2-alternative-channels` | Non-traditional C2 channels — Discord/Telegram bots, DNS-over-HTTPS, blockchain-based C2, email-based C2, and cloud function dead drops for  |
 | `candidate-talent-pool` | Candidate and prospect pool: contact details, experience, skills, consent status and date, referral source and last contact. Use for talent  |
+| `canopy-part-title` | Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables. |
+| `captions-overlay` | Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY comp |
 | `career-ops` | Open-source AI job search agent for AI coding CLIs: evaluate offers, |
 | `chrome-extension-developer` | Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and cross-context commu |
 | `churn-prevention` | Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are |
 | `cinetic` | Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source l |
 | `clarvia-aeo-check` | Score any MCP server, API, or CLI for agent-readiness using Clarvia AEO (Agent Experience Optimization). Search 15,400+ indexed tools before |
+| `claude-seo-seo` | Comprehensive SEO analysis for any website or business type. Full site audits, single-page analysis, technical SEO (crawlability, indexabili |
+| `claude-seo-seo-bing` | Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link dat |
+| `claude-seo-seo-competitor-pages` | > |
+| `claude-seo-seo-content` | > |
+| `claude-seo-seo-dataforseo` | > |
+| `claude-seo-seo-drift` | > |
+| `claude-seo-seo-geo` | > |
+| `claude-seo-seo-hreflang` | > |
+| `claude-seo-seo-image-gen` | AI image generation for SEO assets: OG/social preview images, blog hero images, schema images, product photography, infographics. Powered by |
+| `claude-seo-seo-images` | > |
+| `claude-seo-seo-page` | > |
+| `claude-seo-seo-plan` | > |
+| `claude-seo-seo-posthog` | PostHog MCP extension. PostHog analytics as a GA4 alternative or complement. Organic traffic, landing pages, device / country breakdowns, re |
+| `claude-seo-seo-programmatic` | > |
+| `claude-seo-seo-shopify` | Uncapped, sitemap-complete crawl of a Shopify storefront using the merchant's Crawler Access signature from a project-local .shopify-env, fe |
+| `claude-seo-seo-sitemap` | > |
+| `claude-seo-seo-technical` | > |
 | `cli-for-agents` | Select and invoke structured (--json), non-interactive, output-bounded CLI tools across eight software engineering workflows instead of scra |
 | `clickjacking` | UI redressing — missing X-Frame-Options / frame-ancestors, frame-buster bypass, drag-and-drop, cursorjacking, double-clickjacking, and sensi |
 | `closed-loop-delivery` | Use when a coding task must be completed against explicit acceptance criteria with minimal user re-intervention across implementation, revie |
 | `co-marketing` | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. Use when the user says 'co |
+| `code-slice-hero` | A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 v |
 | `codebase-onboarding` | Onboard a developer to a repository using Ontoly graph summaries. Use |
 | `codex-agents` | Ask Codex'', ''check with Codex'', handing Codex a build or review, or stuck between two framings: the Codex CLI as peer, builder or fresh r |
 | `codex-delegate` | Delegate coding tasks to the OpenAI Codex CLI only when the user explicitly |
@@ -7099,8 +7297,10 @@ Total unique skills sorted: **8680**
 | `competitor-profiling` | When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'com |
 | `competitor-summary-report-creator` | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. |
 | `competitor-tracking` | Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for dire |
+| `competitors` | When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a p |
 | `compile-knowledge` | Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so a |
 | `content-creator` | Professional-grade brand voice analysis, SEO optimization, and platform-specific content frameworks. |
+| `convert` | Start the local @remotion/convert app and open it in the Codex browser. Use when the user invokes /convert or $convert, asks to launch conve |
 | `convex-backend` | Build reactive backends with Convex functions, schema validation, auth |
 | `cooper-email` | Give an AI agent its own email inbox with Cooper Email: send, receive, reply, and wait for replies or verification codes over MCP or HTTP. |
 | `copilot-sdk` | Build applications that programmatically interact with GitHub Copilot. The SDK wraps the Copilot CLI via JSON-RPC, providing session managem |
@@ -7155,13 +7355,16 @@ Total unique skills sorted: **8680**
 | `draft-my-comments` | Write a LinkedIn comment that adds something the post did not have, not agreement. Use when someone asks what to comment, wants to engage wi |
 | `dropbox-automation` | Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rube MCP (Composio). Always search tools fi |
 | `dx-optimizer` | Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects, after team feedback,  |
+| `eli5` | Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on ASD-STE100, a diagram |
 | `email-crm-contact-scorer` | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for contro |
 | `email-deliverability-gate` | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments |
 | `email-issue-fixer` | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the correc |
 | `email-marketing-bible` | Data-backed email marketing for AI agents: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP w |
 | `email-sequence` | You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and mo |
 | `email-systems` | Email has the highest ROI of any marketing channel. $36 for every |
+| `email-template` | Adds or edits a transactional email template for Saltmarsh Booking. Use when asked to "add an email", "change the booking confirmation email |
 | `email-testing` | Check HTML email and emulate Outlook, Gmail, Apple Mail, Yahoo Mail, and AOL Mail locally with the Hyper Elements CLI before sending. Emulat |
+| `emails` | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welc |
 | `eol-resistor-calculator` | Calculates and validates end-of-line (EOL, SEOL, DEOL, TEOL) resistor loops for intrusion alarm panels (Honeywell, DSC, Paradox, Bosch) with |
 | `etsy-review-research` | Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product feedback or competitor r |
 | `excessive-agency` | Hunt LLM excessive agency (OWASP LLM06:2025) — agentic systems granted too many tools, too broad permissions per tool, or unsupervised autho |
@@ -7173,11 +7376,14 @@ Total unique skills sorted: **8680**
 | `feature-flags` | Implement feature flags for progressive feature rollout using LaunchDarkly, |
 | `feature-tracking` | Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks for status, source-of-truth docs, decisions |
 | `find-matching-tenders` | Find open AU/NZ government tenders matching what a company does, ranked by fit with why and gap analysis. Use when the user asks to find ten |
+| `fix-dependabot` | Fix a Dependabot PR by updating all monorepo instances of the dependency, running bun install, and pushing |
 | `fix-review` | Verify fix commits address audit findings without new bugs |
+| `fix-root-cause` | Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the stat |
 | `flatpak-sandbox-permission-delta-review` | Compare redacted effective Flatpak permission snapshots and surface new grants for review before a desktop release. |
 | `fontsona-brand-fonts` | Set pages, slides and documents in the user's own brand fonts: read their saved type preset from Fontsona over MCP, apply its stylesheet and |
 | `form-cro` | Optimize any form that is NOT signup or account registration — including lead capture, contact, demo request, application, survey, quote, an |
 | `free-tool-strategy` | You are an expert in engineering-as-marketing strategy. Your goal is to help plan and evaluate free tools that generate leads, attract organ |
+| `free-tools` | When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculato |
 | `frontend-seo` | A portable, framework-agnostic SEO system for any React or React Native-for-web frontend. Centralizes site metadata in one constants module, |
 | `fxmacrodata` | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CFTC positioning across 2 |
 | `gbp-local-seo-intent` | Google Business Profile register: element, primary and supporting keywords, search intent, landing page, post dates, review rating and reply |
@@ -7199,6 +7405,7 @@ Total unique skills sorted: **8680**
 | `get-seen-in-replies` | Write a reply to someone else's tweet that is worth reading on its own. Use when someone asks what to reply, wants to grow by replying on Tw |
 | `getyoutubetranscript` | Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel videos, Shorts, live streams, posts and play |
 | `ghidra-reverse` | Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, scripting, and optional Ghidra MCP workflows w |
+| `glass-shard-title` | Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables. |
 | `google-no-code` | Design Google Forms and wire Apps Script triggers (onFormSubmit) for email alerts, spreadsheet logging, and dynamic questions — no code edit |
 | `groundsocial-subreddit-research` | Find the right subreddits for a topic, read their rules, size and top posts, and collect recurring questions and pain points before posting  |
 | `growth-engine` | Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral programs e aquisicao or |
@@ -7223,12 +7430,16 @@ Total unique skills sorted: **8680**
 | `hunt-business-logic` | Hunting skill for business logic vulnerabilities. |
 | `hunt-sharepoint` | Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) |
 | `hunt-ssti` | Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), |
+| `hyperframes-captions-overlay` | Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY comp |
+| `hyperframes-hyperframes` | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music v |
+| `hyperframes-seam-craft` | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correc |
 | `iconsax-library` | Extensive icon library and AI-driven icon generation skill for premium UI/UX design. |
 | `idea-autopsy` | Autopsy a business idea before you build it: kill-list check, five hard filters, a free-AI one-prompt test, live ad-market verification, and |
 | `idea-darwin` | Darwinian idea evolution engine — toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rou |
 | `identity-access-management` | Set up and manage SSO, SCIM provisioning, and MFA for startup teams using |
 | `ilya-sutskever` | Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use quando quiser perspectivas sobre: AGI saf |
 | `infinity` | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. |
+| `influencer-marketing` | When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whethe |
 | `ingest-youtube` | Pull a YouTube video transcript into a queryable markdown vault with yt-dlp subtitle discovery, VTT cleanup, metadata frontmatter, and captu |
 | `instagram` | Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, agendamento, templates e gestao de conta |
 | `instagram-automation` | Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insights, and publishing limits. Always search  |
@@ -7250,6 +7461,7 @@ Total unique skills sorted: **8680**
 | `lambda-lang` | Native agent-to-agent language for compact multi-agent messaging. A shared tongue agents speak directly, not a translation layer. 340+ atoms |
 | `last30days` | Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for the user's target tool. |
 | `latex-paper-conversion` | This skill should be used when the user asks to convert an academic paper in LaTeX from one format (e.g., Springer, IPOL) to another format  |
+| `launch` | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt,  |
 | `launch-check` | Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebase tables, security headers, phone layout |
 | `launch-strategy` | You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that build momentum, capture  |
 | `launch-video` | Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”. |
@@ -7294,10 +7506,38 @@ Total unique skills sorted: **8680**
 | `marches-du-maroc` | Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked a |
 | `market-sizing-analysis` | Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceabl |
 | `market-validator` | Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube, then score demand, co |
+| `marketing-council` | When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth |
 | `marketing-ideas` | Provide proven marketing strategies and growth ideas for SaaS and software products, prioritized using a marketing feasibility scoring syste |
+| `marketing-loops` | When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check shoul |
 | `marketing-mindset` | Use when a user asks how to win first customers, whether doing X will produce Y, how to write an ad or judge a marketing test — a marketer's |
 | `marketing-plan` | When the user needs a comprehensive marketing plan for a client, a company they advise, or their own product. Also use when the user mention |
 | `marketing-psychology` | Apply behavioral science and mental models to marketing decisions, prioritized using a psychological leverage and feasibility scoring system |
+| `marketingskills-ab-testing` | When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is |
+| `marketingskills-ad-creative` | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations  |
+| `marketingskills-ai-seo` | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which |
+| `marketingskills-churn-prevention` | When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, s |
+| `marketingskills-co-marketing` | When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work  |
+| `marketingskills-cold-email` | When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: |
+| `marketingskills-competitor-profiling` | When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion  |
+| `marketingskills-content-strategy` | When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic |
+| `marketingskills-copy-editing` | When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rew |
+| `marketingskills-copywriting` | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead |
+| `marketingskills-cro` | When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or re |
+| `marketingskills-customer-research` | When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to  |
+| `marketingskills-directory-submissions` | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether l |
+| `marketingskills-lead-magnets` | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields |
+| `marketingskills-marketing-ideas` | When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers wit |
+| `marketingskills-marketing-plan` | When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or |
+| `marketingskills-marketing-psychology` | When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic i |
+| `marketingskills-offers` | When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonu |
+| `marketingskills-onboarding` | When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run exper |
+| `marketingskills-pricing` | When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, |
+| `marketingskills-product-marketing` | When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whet |
+| `marketingskills-programmatic-seo` | When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, co |
+| `marketingskills-public-relations` | When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: p |
+| `marketingskills-revops` | When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality |
+| `marketingskills-sales-enablement` | When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pag |
+| `marketingskills-site-architecture` | When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL s |
 | `markstream-custom-components` | Override Markstream node renderers and add trusted custom tags across Vue, React, Svelte, and Angular using scoped or renderer-local mapping |
 | `master-pitcher` | Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placemen |
 | `matematico-tao` | Matemático ultra-avançado inspirado em Terence Tao. Análise rigorosa de código e arquitetura com teoria matemática profunda: teoria da infor |
@@ -7307,6 +7547,7 @@ Total unique skills sorted: **8680**
 | `microservices-patterns` | Master microservices architecture patterns including service boundaries, inter-service communication, data management, and resilience patter |
 | `microsoft-azure-webjobs-extensions-authentication-events-dotnet` | Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. |
 | `microsoft-teams-automation` | Automate Microsoft Teams tasks via Rube MCP (Composio): send messages, manage channels, create meetings, handle chats, and search messages.  |
+| `migrate-radix-to-base` | Migrates React projects and components from Radix UI to Base UI. Use when asked to migrate from radix, move to base-ui, convert radix primit |
 | `mmx-cli` | Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to create media content, cha |
 | `mocktrap` | Stop AI coding agents from faking green tests. Diff-scoped Rust Tree-sitter AST gate plus an opt-in sandboxed --mutate check across Python,  |
 | `monday-automation` | Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube MCP (Composio). Always search t |
@@ -7315,6 +7556,7 @@ Total unique skills sorted: **8680**
 | `multi-layer-seo-governance` | Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status disci |
 | `multi-source-search` | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and gaps |
 | `nap-consistency-checker` | NAP Consistency Checker. Use when working with canonical business name, address and phone plus listing records. |
+| `narrative` | Builds and tests a story spine before production. Use when asked to "find the story", diagnose a failed audience read, or carry one idea acr |
 | `nextjs-seo-indexing` | Fix SEO indexing issues, crawl budget problems, and Search Console coverage errors for Next.js apps. Covers canonical tags, noindex audits,  |
 | `nitrosend-email-platform-migration` | Move contacts from MailerLite, Brevo, Kit, ActiveCampaign, HubSpot or any CSV export to Nitrosend, importing opt-outs first and only subscri |
 | `nitrosend-shopify-email-marketing` | Run Shopify email marketing in Nitrosend: connect the store with customer consent kept, segment on orders and store activity, and draft the  |
@@ -7354,6 +7596,7 @@ Total unique skills sorted: **8680**
 | `pitch-psychologist` | One sentence - what this skill does and when to invoke it |
 | `placecall` | Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, then read the outcome and transcript. |
 | `popup-cro` | Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user experience or brand trust. |
+| `popups` | When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and whe |
 | `posix-shell-pro` | Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-com |
 | `postey-social-media-manager` | Draft one post with its own text per network in Postey, publish or schedule it after a yes, DM a link to people who comment on Instagram or  |
 | `ppl-personal-crm` | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log interactions and manage relationship follow- |
@@ -7388,6 +7631,9 @@ Total unique skills sorted: **8680**
 | `reddit-serp` | Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user review. |
 | `reentrancy` | Hunt and validate reentrancy bugs — classic cross-function, same-function, read-only, and cross-contract variants. |
 | `referral-program` | You are an expert in viral growth and referral marketing with access to referral program data and third-party tools. Your goal is to help de |
+| `referrals` | When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with:  |
+| `remote-cli-code-review` | / |
+| `remote-cli-manage-skills` | / |
 | `repo-launch-video` | Make a short launch or release video for a software project from its own repository. |
 | `repurpose-into-a-post` | Turn an article, newsletter, transcript or video into a Twitter or LinkedIn post that stands on its own. Use when someone wants to repurpose |
 | `responsive-table-scroll-boundaries` | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport wid |
@@ -7420,6 +7666,7 @@ Total unique skills sorted: **8680**
 | `scroll-experience` | Expert in building immersive scroll-driven experiences - parallax |
 | `scroll-film` | Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid pour or a fly-through on |
 | `sdk-dx` | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill c |
+| `seam-craft` | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correc |
 | `selector` | Select a specialized 100seotools skill from a plain-language SEO or project-documentation request. Use when the user needs help choosing the |
 | `seo` | Run a broad SEO audit across technical SEO, on-page SEO, schema, sitemaps, content quality, AI search readiness, and GEO. Use as the umbrell |
 | `seo-aeo-blog-writer` | Writes long-form blog posts with TL;DR block, definition sentence, comparison table, and 5-question FAQ for SEO ranking and AEO citation. Ac |
@@ -7429,13 +7676,18 @@ Total unique skills sorted: **8680**
 | `seo-aeo-landing-page-writer` | Writes complete, structured landing pages optimized for SEO ranking, AEO citation, and visitor conversion. Activate when the user wants to w |
 | `seo-aeo-meta-description-generator` | Writes 3 title tag variants and 3 meta description variants per page with SERP preview, OG tags, and Twitter Card tags. Activate when the us |
 | `seo-aeo-orchestrator` | Runs an audit-first SEO/AEO growth workflow from project discovery through implementation, foundational content, measurement setup, deployme |
+| `seo-agentic` | > |
 | `seo-authority-builder` | Analyzes content for E-E-A-T signals and suggests improvements to |
 | `seo-autopilot` | Run a user-invoked SEO maintenance pass with repository change checks, ranking history, competitor sitemap diffs and a reviewable backlog. |
+| `seo-backlinks` | Analyze a site's backlink profile, anchors, toxic signals, competitors, gaps, and disavow candidates. Use only when links or referring domai |
+| `seo-bing` | Bing Webmaster Tools + IndexNow extension. Microsoft Copilot citations are fed by the Bing index; this skill makes Bing visibility, link dat |
 | `seo-blog-images` | Plan and verify blog covers, social previews and inline proof visuals with accurate alt text, responsive dimensions and optimized file sizes |
 | `seo-cannibalization-detector` | Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use  |
 | `seo-checklist-generator` | SEO Checklist Generator. Use when working with site type and current goal. |
+| `seo-cluster` | > |
 | `seo-competitor-pages` | > |
 | `seo-content` | > |
+| `seo-content-brief` | > |
 | `seo-content-checker` | SEO Content Checker. Use when working with content and target query or reader task. |
 | `seo-content-planner` | Creates comprehensive content outlines and topic clusters for SEO. |
 | `seo-content-refresher` | Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need |
@@ -7443,23 +7695,34 @@ Total unique skills sorted: **8680**
 | `seo-dataforseo` | Use DataForSEO for live SERPs, keyword metrics, backlinks, competitor analysis, on-page checks, and AI visibility data. Trigger when the use |
 | `seo-directory-backlinks` | Directory and backlink register: platform, domain, target URL, follow attribute, authority and spam scores, approval and NAP-match status. U |
 | `seo-drift` | Snapshot a site's SEO state and detect ranking, indexation, metadata, canonical, robots, schema, and on-page regressions over time. |
+| `seo-ecommerce` | > |
+| `seo-flow` | > |
 | `seo-forensic-incident-response` | Investigate sudden drops in organic traffic or rankings and run a structured forensic SEO incident response with triage, root-cause analysis |
 | `seo-fundamentals` | Core principles of SEO including E-E-A-T, Core Web Vitals, technical foundations, content quality, and how modern search engines evaluate pa |
 | `seo-geo` | Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readines |
+| `seo-google` | > |
 | `seo-hreflang` | > |
 | `seo-image-gen` | Generate SEO-focused images such as OG cards, hero images, schema assets, product visuals, and infographics. Use when image generation is pa |
 | `seo-images` | > |
 | `seo-keyword-strategist` | Analyzes keyword usage in provided content, calculates density, suggests semantic variations and LSI keywords based on the topic. Prevents o |
+| `seo-local` | > |
+| `seo-maps` | > |
+| `seo-matomo` | Matomo Reporting API extension. Self-hosted or Matomo Cloud analytics as a GA4 alternative or complement. Organic traffic, landing pages, de |
 | `seo-meta-optimizer` | Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword |
 | `seo-page` | > |
 | `seo-plan` | > |
+| `seo-posthog` | PostHog MCP extension. PostHog analytics as a GA4 alternative or complement. Organic traffic, landing pages, device / country breakdowns, re |
 | `seo-programmatic` | Plan and audit programmatic SEO pages generated at scale from structured data. Use when designing templates, URL systems, internal linking,  |
+| `seo-publish` | > |
 | `seo-roast` | Review owned-site crawlability, page structure, authority and AI-search visibility, then prepare a prioritized revenue-oriented fix roadmap. |
+| `seo-shopify` | Uncapped, sitemap-complete crawl of a Shopify storefront using the merchant's Crawler Access signature from a project-local .shopify-env, fe |
 | `seo-sitemap` | > |
 | `seo-snippet-hunter` | Formats content to be eligible for featured snippets and SERP features. Creates snippet-optimized content blocks based on best practices. Us |
 | `seo-structure-architect` | Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opportunities. Creates sea |
+| `seo-sxo` | > |
 | `seo-technical` | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, JavaScript rendering, and r |
 | `seo-title-optimization` | Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1 alignment, and bulk title improvements. Use when the user mentions |
+| `seo-unlighthouse` | Multi-page Lighthouse audit via the MIT-licensed Unlighthouse CLI. Free-tier alternative to running PageSpeed against every URL on a site, n |
 | `sequence-psychologist` | One sentence - what this skill does and when to invoke it |
 | `sequenzy-email-marketing` | Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, prepare drafts, schedule approved sends, an |
 | `setsuzei-japan-tax-savings` | Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus med |
@@ -7468,10 +7731,15 @@ Total unique skills sorted: **8680**
 | `shorts-safezone-ass-caption-engine` | Author calibrated 1080x1920 .ass kinetic captions locked outside Shorts, TikTok, and Reels UI danger zones, check local FFmpeg libass suppor |
 | `shuffle-social-calendar` | Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days ar |
 | `signature-replay` | Signature replay attacks — missing nonces, missing chain ID, ecrecover zero address, signature malleability, cross-chain replay. |
+| `signup` | When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: S |
 | `signup-flow-cro` | You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up  |
+| `skills-brand-guidelines` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use |
+| `skills-slack-gif-creator` | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use  |
 | `slack-automation` | Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit |
 | `slack-bot-builder` | Build Slack apps using the Bolt framework across Python, |
 | `slack-gif-creator` | A toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack. |
+| `social` | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or  |
+| `social-card` | Generates the 1200x630 social share image for a Pebble Works blog post from its title and hero colour. Use when asked to "make the social ca |
 | `social-content` | You are an expert social media strategist with direct access to a scheduling platform that publishes to all major social networks. Your goal |
 | `social-media-setup` | Social media register: platforms and handles, post captions and hashtags, publishing cadence, approval status and profile checklist. Use for |
 | `social-orchestrator` | Orquestrador unificado de canais sociais — coordena Instagram, Telegram e WhatsApp em um unico fluxo de trabalho. Publicacao cross-channel,  |
@@ -7491,6 +7759,7 @@ Total unique skills sorted: **8680**
 | `startup-metrics-framework` | Comprehensive guide to tracking, calculating, and optimizing key performance metrics for different startup business models from seed through |
 | `staticbox` | Use StaticBox's persistent cloud Chrome over MCP, REST, or ticket-based CDP for authorized page QA, screenshots, and live browser handoffs a |
 | `stellar-escrow-timelock` | Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement trigger |
+| `studio-config-option-lifecycle` | Classify and wire Remotion Studio config options as either startup-fixed or reloadable while preventing mixed lifecycle behavior across cons |
 | `studiorouter` | Generate and edit AI videos, images and audio across multiple providers at provider cost, with no subscription or generation markup, through |
 | `subject-line-psychologist` | One sentence - what this skill does and when to invoke it |
 | `suprsonic-web-data` | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails through the Suprsonic API |
@@ -7510,6 +7779,7 @@ Total unique skills sorted: **8680**
 | `tiktok-slideshows` | Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-th |
 | `tiktok-video-lower-thirds` | Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”. |
 | `time-ledger` | Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in their own Notion database — asking inst |
+| `timeline-layout-reveal` | Capture matching 2x Remotion Studio timeline screenshots and make a before/after crop reveal in packages/brand. Use for timeline layout comp |
 | `tools-page-seo-optimizer` | Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers duplicate content, unique meta tags, head |
 | `transactional-email` | Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, never lost, with one-click |
 | `transcriptfetch` | Fetch transcripts of YouTube, TikTok and Instagram videos and media file URLs (captions, or AI transcription when none), and find YouTube vi |
@@ -7519,7 +7789,15 @@ Total unique skills sorted: **8680**
 | `twitter-automation` | Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools first for current schem |
 | `ui-ux-designer` | Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern design tools. |
 | `ui-ux-pro-max` | Comprehensive design guide for web and mobile applications. Use when designing new UI components or pages, choosing color palettes and typog |
+| `ui-ux-pro-max-skill-banner-design` | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or  |
+| `ui-ux-pro-max-skill-brand` | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, market |
+| `ui-ux-pro-max-skill-design` | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI |
+| `ui-ux-pro-max-skill-design-system` | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacin |
+| `ui-ux-pro-max-skill-slides` | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
+| `ui-ux-pro-max-skill-ui-styling` | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, a |
+| `ui-ux-pro-max-skill-ui-ux-pro-max` | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, |
 | `unslop-seo` | Edit existing SEO and answer-engine content for plain language, accurate entities, cited claims and readable heading structure. |
+| `update-codex-plugin` | Update Remotion's Codex and ChatGPT directory plugin. Package the tagged Codex release with its listing metadata, artwork and skills, then u |
 | `usage-based-pricing` | Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API pricing, metered billin |
 | `ux-copy` | Generate UX microcopy (button labels, error messages, empty states, toasts) following a casual-but-polite voice and tone |
 | `ux-feedback` | Add appropriate user feedback states (loading, success, error, empty) to a component or page |
@@ -7535,6 +7813,7 @@ Total unique skills sorted: **8680**
 | `visual-diff-gate-lite` | Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matchin |
 | `wasp-add-feature` | Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, and app branding) to a W |
 | `web` | Web application exploitation — the primary category skill for all web-based attacks. This is a routing skill: read this first to identify th |
+| `web-asset-generator` | Generate web assets including favicons, app icons (PWA), and social media meta images (Open Graph) for Facebook, Twitter, WhatsApp, and Link |
 | `web-media-getter` | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results wit |
 | `websocket` | WebSocket exploitation — origin-bypass (CSWSH cross-site WebSocket hijacking), missing per-message auth, message-type confusion, msg-flood D |
 | `whatsapp-automation` | Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload media, and handle contacts. Always search  |
@@ -7576,6 +7855,7 @@ Total unique skills sorted: **8680**
 | `abort-template` | Abort / crisis plan generator — halt triggers, response actions, AI-aware safety gates (hallucination threshold, destructive-action gate, ou |
 | `agent-evaluation-reporting` | Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparabl |
 | `agent-handoff-report` | Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes  |
+| `agent-skills-release-notes` | Drafts customer-facing release notes for Copper Kettle from merged pull requests. Use when asked to "write the release notes", "draft the ch |
 | `agentic-awesome-skills-2slides-ppt-generator` | AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into de |
 | `agentic-awesome-skills-agent-evaluation-reporting` | Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparabl |
 | `agentic-awesome-skills-agent-handoff-report` | Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes  |
@@ -7811,13 +8091,17 @@ Total unique skills sorted: **8680**
 | `c4-context` | Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system feat |
 | `capacity-workload-planner` | Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-allocation check and leave days. Use for  |
 | `changelog-automation` | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, gene |
+| `changelog-draft` | Drafts the Fennel Desk release entry from the commits since the last tag. Use when asked to "draft the changelog", "write the release entry" |
 | `changelog-entry` | Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or PR. Groups changes into Added/Changed/Dep |
 | `changelog-updates` | Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning co |
+| `changelog-video` | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visu |
 | `chatcut-video-editor` | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add styled captions and mot |
+| `ci-speedup` | Speeds up CI and the merge path: finds where changes wait between push and deploy, then fixes the critical path, check placement, merge queu |
 | `claude-speed-reader` | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
 | `clearprose-editorial` | Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original. |
 | `code-documentation-code-explain` | You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdow |
 | `code-documentation-doc-generate` | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate API docs, architecture |
+| `codebase-architecture` | Designs module interfaces, deepens shallow modules, and installs enforceable repository guardrails and agent wayfinding. Use when asked to " |
 | `complexity-cuts` | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level w |
 | `concise-planning` | Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist. |
 | `conductor-new-track` | Create a new track with specification and phased implementation plan |
@@ -7838,6 +8122,7 @@ Total unique skills sorted: **8680**
 | `doc2math` | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncerta |
 | `docs` |  |
 | `docs-architect` | Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to |
+| `docs-demo` | Add an interactive demo to the Remotion documentation. Use when creating a new <Demo> component for docs pages. |
 | `docs-generator` | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF write-ups, and signature |
 | `docs-guard` | Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs, tutorials, and documen |
 | `document-app` | Document the app'': write or refresh an app''s system docs from its code. ''Are the docs right?'': check mode, which only reports where docs |
@@ -7847,6 +8132,7 @@ Total unique skills sorted: **8680**
 | `documentation-generation-doc-generate` | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate API docs, architecture |
 | `documentation-templates` | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. |
 | `docusign-automation` | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search tools first for curren |
+| `docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Tr |
 | `domain-comparison-report-tool` | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. |
 | `dopamine-talk` | Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct  |
 | `dsh-deepread` | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks. |
@@ -7869,11 +8155,13 @@ Total unique skills sorted: **8680**
 | `file-organizer` | 6. Reduces Clutter: Identifies old files you probably don't need anymore |
 | `film-crew` | Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script super |
 | `final-report` | Final engagement report generation — executive summary, technical report, findings aggregation, attack path narrative, detection gap matrix, |
+| `find-unplanned-issues` | Audit and clean the Remotion GitHub masterplan hierarchy. Use when finding open issues that lack a masterplan ancestor, identifying orphaned |
 | `finding-report` | Interpret finding verdicts, preserve evidence fields and present justified severity and remediation. |
 | `flatkey-media` | Plan, price, generate and check images, animated GIFs and short AI videos with the Flatkey CLI. Use when the user wants the cost and a free  |
 | `flight-deck` | What''s the status'', ''where were we'', a progress report or status deck; long work that must survive compaction: multi-hour runs, backgrou |
 | `gdocs-agent-memory` | Use when a coding agent in ephemeral cloud VMs needs persistent cross-session memory in a 2-tab Google Doc with hot/cold token discipline, s |
 | `gh-image` | Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attach a screenshot to a PR, issue, or commen |
+| `ghostwriter` | Drafts, rewrites and critiques messages, posts, docs and product copy in a personal or company voice. Use when asked to "draft a reply", "ma |
 | `gifenc` | Plan RGBA to GIF encoding with gifenc and diagnose palette flicker, timing drift or transparency artifacts. |
 | `google-docs-automation` | Lightweight Google Docs integration with standalone OAuth authentication. No MCP server required. |
 | `google-slides-automation` | Lightweight Google Slides integration with standalone OAuth authentication. No MCP server required. Full read/write access. |
@@ -7918,10 +8206,15 @@ Total unique skills sorted: **8680**
 | `gsd-ultraplan-phase` | [BETA] Offload plan phase to Claude Code's ultraplan cloud; review in browser and import back. |
 | `gsd-workstreams` | Manage parallel workstreams — list, create, switch, status, progress, complete, and resume |
 | `handoff` | Compact the current conversation into a handoff document for another agent to pick up. |
+| `homepage-video-assets` | Use when rendering or replacing Remotion homepage creator strip videos, especially transparent Chrome WebM and Safari MP4 assets hosted on r |
 | `humanless-wait-contract` | Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamps and message reuse against an offline f |
+| `hyperframes-changelog-video` | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visu |
 | `hyperframes-registry` | Find and integrate editable HyperFrames blocks and components for video scenes, transitions and effects. |
+| `hyperframes-reverse-any-video` | Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked ag |
+| `hyperframes-slideshow` | Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served b |
 | `i18n-localization` | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. |
 | `idea-os` | Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files: clarifying questions, deep rese |
+| `image` | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph |
 | `image-alt-tag-generator` | Image Alt Tag Generator. Use when working with image or accurate image description and page context. |
 | `image-generator` | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generat |
 | `image-ocr` | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked fo |
@@ -7929,6 +8222,7 @@ Total unique skills sorted: **8680**
 | `imagen` | AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, documentation, and design |
 | `imagera-media` | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approv |
 | `improve-codebase-architecture` | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
+| `incident-notes` | Writes the incident note for an Orchard storefront outage or rollback from the release thread and the deploy log. Use when asked to "write t |
 | `internal-comms` | Write internal communications such as status reports, leadership updates, 3P updates, newsletters, FAQs, incident reports, and project updat |
 | `internal-comms-anthropic` | To write internal communications, use this skill for: |
 | `internal-linking-planner` | Internal Linking Planner. Use when working with site page inventory and priority user journeys. |
@@ -7961,12 +8255,14 @@ Total unique skills sorted: **8680**
 | `lure-deconfliction` | Mandatory out-of-band handshake with the blue-team contact BEFORE any phishing campaign sends. Skipping this is a critical RoE violation - t |
 | `magic-hour-image-to-video` | Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the |
 | `make-ugc` | Create original AI UGC-style product videos through Treg: research hooks, approve a licensed presenter and voice, generate clips, add captio |
+| `manim-video` | Production pipeline for mathematical and technical animations using Manim Community Edition. Creates 3Blue1Brown-style explainer videos, alg |
 | `mason` | Produces clean, functional code that matches the architecture and checklists. |
 | `maximalism` | Web and App implementation guide for Controlled Maximalism. Trigger when user wants lots of elements, dense content, but a highly curated an |
 | `md2video-audio` | Convert Markdown documents into narrated MP4 videos with synchronized visuals and voice narration. |
 | `meeting-notes` | Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without invent |
 | `mentorship-program` | Mentorship register: mentor and mentee pair, department, focus area, mentee goal, session counts, last and next session, overall rating, pro |
 | `meta-tag-generator` | Meta Tag Generator. Use when working with page summary, URL and optional brand or social image. |
+| `multi-tenant-architecture` | Designs tenant isolation, hostname routing, custom-domain lifecycle, and plan limits on Cloudflare or Vercel. Use when asked to "isolate ten |
 | `notebooklm` | Interact with Google NotebookLM to query documentation with Gemini's source-grounded answers. Each question opens a fresh browser session, r |
 | `obsidian-bases` | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating datab |
 | `obsidian-cli` | Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsidian plugins and themes from the command |
@@ -7983,6 +8279,7 @@ Total unique skills sorted: **8680**
 | `pagespeed-enhancer` | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practic |
 | `party-planning` | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. |
 | `patterns` | Reference document for monopoly patterns. |
+| `pdf` | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining o |
 | `pdf-conversion-router` | Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the agent must choose the be |
 | `pdf-credential-harvest` | Weaponized PDF attachments that redirect victims to fake authentication portals (SharePoint, M365, Google Workspace) — no exploit, no macro, |
 | `pdf-official` | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript libra |
@@ -7992,6 +8289,7 @@ Total unique skills sorted: **8680**
 | `plan-session` | Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner. |
 | `plan-writing` | Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any |
 | `planetscale` | Operate MySQL-compatible databases on PlanetScale with branching workflows, |
+| `planning` | Creates and reviews executable implementation plans grounded in repository evidence, with vertical slices, explicit decisions, and verificat |
 | `planning-and-task-breakdown` | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a t |
 | `planning-with-files` | Work like Manus: Use persistent markdown files as your \"working memory on disk.\ |
 | `podcast-generation` | Generate real audio narratives from text content using Azure OpenAI's Realtime API. |
@@ -8001,6 +8299,8 @@ Total unique skills sorted: **8680**
 | `portable-writing-profile` | Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date or someone else’s experience stays in it |
 | `postel-writing` | Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and sched |
 | `postmortem-writing` | Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence. |
+| `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch |
+| `presentation-creator` | Builds decks with a story spine, house visual system, setting-specific density, and speaker notes. Use when asked to "create a presentation" |
 | `presentation-deck` | Build an evidence-linked slide register after context-first intake. Use when an SME needs a presentation deck, speaker notes, or a structure |
 | `presentation-video` | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”. |
 | `product-demo-video` | Use for product demo video requests such as “make a product demo video”, “create an app demo video”. |
@@ -8013,6 +8313,8 @@ Total unique skills sorted: **8680**
 | `readanydoc-document-parsing` | Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value cam |
 | `readme` | You are an expert technical writer creating comprehensive project documentation. Your goal is to write a README.md that is absurdly thorough |
 | `redteam-report-template` | Client-facing red-team deliverable format |
+| `release-notes` | Writes Heron Press release notes for the product changelog from the merged changes since the last release. Use when asked to "write the rele |
+| `release-tagging` | Tags a Thistle Commons release and writes its notes. Use when asked to "tag a release", "cut a release", or "what version should this be". |
 | `report-writing` | Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi |
 | `reporting` | Exploitation finding documentation — initial access reports, exploit chain documentation, CVSS v4.0 scoring, shell/credential inventory, det |
 | `requirements-writing` | Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability. |
@@ -8029,6 +8331,8 @@ Total unique skills sorted: **8680**
 | `semantic-versioning` | Automate versioning and changelog generation using semantic versioning |
 | `site-architecture` | Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping pages, sections, and si |
 | `site-comparison-report-generator` | Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal. |
+| `skills-internal-comms` | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use  |
+| `slides` | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
 | `slideshow` | Build live HyperFrames slide decks with fragments, branching hotspots and presenter notes. |
 | `smart-contract-upgrade-governance` | Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum. |
 | `software-architecture` | Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, |
@@ -8050,12 +8354,15 @@ Total unique skills sorted: **8680**
 | `textme` | Text Claude from your phone — set up the njerschow/textme daemon so inbound iMessages drive a Claude Code session on your laptop, with voice |
 | `textured-gradients` | Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and |
 | `three-session-setup` | Set up templates for separate planning, implementation and acceptance sessions in an existing repository. |
+| `tidy-comments` | Improves code comments so they are clear, accurate, and useful. Use when asked to "clean up the comments", "improve the comments", or "docum |
 | `to-issues` | Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices. |
 | `travel-planner` | 旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;事实数据带来源和查询日期。 |
 | `triage-validation` | Finding validation before writing any report |
 | `trtc` | Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/docs. |
 | `trtc-docs` | Check Tencent RTC pricing, quotas, errors, API usage, product comparisons and migration decisions against official documentation. |
 | `understand-project-yylo` | Inspect the current product architecture, dependencies, and validation |
+| `update-ffmpeg` | Update the monorepo FFmpeg archives, regenerate bindings, rebuild compositor binaries, and validate a single Remotion pull request. Use afte |
+| `update-legal-pdfs` | Regenerate the downloadable PDF copies of Remotion's Terms, Privacy Policy, DPA Statement, and DPIA Statement after editing their docs pages |
 | `url-to-markdown` | Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its source URL. |
 | `us-watchlist-alerts` | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. |
 | `uspto-trademark-screening` | Screen brand, product or slogan names against live USPTO trademark records, look up marks by serial, registration or owner, and list the mat |
@@ -8063,10 +8370,13 @@ Total unique skills sorted: **8680**
 | `vendor-contractor-management` | Vendor register: name, type, services, contact, linked contract dates, payment terms and rating. Use for vendor and contractor management. |
 | `vendor-management` | Assess third-party vendor risk. Tier suppliers, prepare due diligence questionnaires, track contract and SLA evidence and plan reassessments |
 | `verify-document` | Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a paysli |
+| `video` | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templat |
 | `video-annotator` | Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or ranges, verify v1 vs v2  |
 | `video-content-extractor` | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadat |
 | `video-delivery-specs` | Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / YouTube / broadcast”, “export settings for  |
+| `video-report` | Generate a report about a video |
 | `video-router` | Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before p |
+| `video-use` | Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tut |
 | `videodb` | Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spoken indexes, search with timestamps, edit |
 | `viral-video-teardown-remake` | Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on the Beatra service. |
 | `warehouse` | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. |
@@ -8082,10 +8392,12 @@ Total unique skills sorted: **8680**
 | `wikivectors` | Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API or MCP. Use when you n |
 | `work-humanizer` | Make this sound human'', ''less AI'': edit AI-sounding work writing so a careful person could have written it, without changing what it says |
 | `wrapped-video` | Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review video”. |
+| `writing-docs` | Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files in packages/docs, or writing documentat |
 | `writing-great-skills` | Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable. |
 | `writing-guidelines` | Check prose against Vercel writing guidelines and report actionable edits with file and line references. |
 | `writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code |
 | `writing-skills` | Use when creating, updating, or improving agent skills. |
+| `xlsx` | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or |
 | `yolf` | Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance image |
 
 ## 11 - Game Dev & 3D
@@ -8384,11 +8696,13 @@ Total unique skills sorted: **8680**
 | `card-game` | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffle |
 | `claymorphism` | Web and App implementation guide for Claymorphism. Trigger when user wants soft 3D elements, rounded shapes, and a playful, tactile appearan |
 | `community-building` | When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. Trigger phrases include "developer commun |
+| `community-marketing` | When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay qui |
 | `create-game-assets` | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and  |
 | `cursor-rig` | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, with |
 | `defold-core` | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bo |
 | `dollar-bill-texture-shader-figma` | Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloche and selective or ful |
 | `ebitengine-game` | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WA |
+| `events` | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences,  |
 | `exploded-view` | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x |
 | `fin7` | FIN7 (Carbon Spider / Sangria Tempest) adversary-emulation playbook — revenue-targeted spearphishing with phone follow-up, EDR-evasion trade |
 | `game-ai` | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. |
@@ -8424,9 +8738,11 @@ Total unique skills sorted: **8680**
 | `guest-posting-opportunity-finder` | Guest Posting Opportunity Finder. Use when working with topic, audience and optional prospect list. |
 | `hugging-face-community-evals` | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, an |
 | `huggingface-community-evals` | Evaluate Hugging Face Hub models with Inspect using local GPU inference or explicitly approved remote providers. |
+| `hyperframes-hyperframes-registry` | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, |
 | `input-systems` | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict che |
 | `internal-comms-community` | To write internal communications, use this skill for: |
 | `itch-publish` | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userver |
+| `link-building` | When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is s |
 | `longbridge-content` | Latest news articles, regulatory filings, community discussion topics for listed stocks, and SEC EDGAR filing analysis (10-K/10-Q/8-K/proxy/ |
 | `lookdev` | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or an  |
 | `lookdev-auto` | Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled variants into one artifact, ask t |
@@ -8436,6 +8752,7 @@ Total unique skills sorted: **8680**
 | `minecraft-bukkit-pro` | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. |
 | `multiplayer` | Multiplayer game development principles. Architecture, networking, synchronization. |
 | `online-community-research` | Find public online communities in a niche: VK groups, LinkedIn groups and Discord servers, with member counts and links. Use for audience or |
+| `orbit-card` | A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables. |
 | `packshot` | Turn a 3D model file (.glb, .stl, .3mf, .obj, .ply) into a studio product photo or turntable video with one local command. |
 | `parasite-and-pr` | Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with source and privacy checks. |
 | `pc-games` | PC and console game development principles. Engine selection, platform features, optimization strategies. |
@@ -8464,6 +8781,7 @@ Total unique skills sorted: **8680**
 | `spline-3d-integration` | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API. |
 | `startup-business-analyst-market-opportunity` | Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
 | `steam-publish` | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive |
+| `style-sampling` | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True C |
 | `threejs-shaders` | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing frag |
 | `tower-defense` | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the g |
 | `unity-ai-game-creator` | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-ste |
@@ -8563,6 +8881,7 @@ Total unique skills sorted: **8680**
 | `frutiger-aero` | Web and App implementation guide for Frutiger Aero. Trigger when user wants glossy gradients, early 2000s nature-inspired tech, glass, and w |
 | `full-output-enforcement` | Use when a task requires exhaustive unabridged output, complete files, or strict prevention of placeholders and skipped code. |
 | `gamification-engine` | Gamification points register: player and department, points balance and points earned this month, level, badges, source module and last-upda |
+| `gh-stack` | > |
 | `gltf-extension-consumer-compatibility-review` | Compare glTF extension declarations and a target consumer's captured supported extensions before delivering an asset. |
 | `gltf-morph-target-order-compatibility` | Compare primitive target counts and mesh or node weights, then detect reordered product-defined morph target labels. |
 | `go` | Language-specific super-code guidelines for go. |
@@ -8627,6 +8946,7 @@ Total unique skills sorted: **8680**
 | `hunt-tls-network` | Hunt TLS/SSL and DNS misconfigurations |
 | `implement` | Implement a piece of work based on a PRD or set of issues. |
 | `impression-to-click-ratio-calculator` | Impression-to-Click Ratio Calculator. Use when working with clicks and impressions for the same scope. |
+| `incident-comms` | Writes the public status page updates for a Heron Press incident. Use when asked to "post a status update", "write the incident update", or  |
 | `incident-response-incident-response` | Use when working with incident response incident response |
 | `incident-runbook-templates` | Production-ready templates for incident response runbooks covering detection, triage, mitigation, resolution, and communication. |
 | `incremental-implementation` | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write  |
@@ -8679,12 +8999,14 @@ Total unique skills sorted: **8680**
 | `opentype-fvar-axis-instance-validation` | Check variable font axis ranges and named-instance coordinates before shipping an editable font. |
 | `oss-hunter` | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. |
 | `particle-system` | Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”. |
+| `pdca` | / |
 | `permission-manager` | Manage opencode permissions: review always-allow lists, suggest safe read-only commands, configure permission patterns |
 | `personal-tool-builder` | Expert in building custom tools that solve your own problems first. |
 | `petty-cash-management` | Petty cash register: entry number, date and type, payee and purpose, cash in and out, running balance, cash limit flag, custodian, physical  |
 | `phaser-arcade-physics` | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools. |
 | `policy-acknowledgement` | Policy acknowledgement register: employee, policy and version, sent and due dates, acknowledged date and flag, days overdue, reminder sent a |
 | `policy-as-code` | Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy |
+| `pr` | Open a pull request for the current feature |
 | `probation-tracker` | Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score and confirmation letter. Use for probation |
 | `product-description-generator` | Product Description Generator. Use when working with verified product features and intended buyer. |
 | `production-scheduling` | Codified expertise for production scheduling, job sequencing, line balancing, changeover optimisation, and bottleneck resolution in discrete |
@@ -8699,6 +9021,7 @@ Total unique skills sorted: **8680**
 | `receipt-accounting` | Receipt register: payer, mode, gross amount received, invoice allocation, unapplied amount and TDS collected. Use for receipt and sales-inco |
 | `recognition-rewards` | Recognition register: employee, reward type, category, visibility, message and points awarded. Use for employee recognition programs. |
 | `reel-dan-koe` | Makes Dan Koe style minimal black-and-white line art for a reel. |
+| `registry-pinned-command` | ```sh |
 | `rehabilitation-analyzer` | 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议 |
 | `risk-manager` | Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and implements stop-losses. |
 | `robius-event-action` | / |
@@ -8709,6 +9032,7 @@ Total unique skills sorted: **8680**
 | `sales-accounting` | Sales register: customer, invoice, gross amount, discount, VAT and TDS, net receivable, credit terms and balance. Use for sales accounting. |
 | `scala` | Language-specific super-code guidelines for scala. |
 | `search-specialist` | Expert web researcher using advanced search techniques and |
+| `secret-rotation` | Rotates a Thistle Commons service secret without downtime. Use when asked to "rotate the signing key", "rotate a secret", or "this credentia |
 | `sendblue` |  |
 | `senior-architect` | Complete toolkit for senior architect with modern tools and best practices. |
 | `senior-fullstack` | Complete toolkit for senior fullstack with modern tools and best practices. |
@@ -8724,6 +9048,7 @@ Total unique skills sorted: **8680**
 | `speckit-updater` | SpecKit Safe Update |
 | `ssl-tls-management` | Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure |
 | `stellar-multisig-threshold-coordinator` | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for Stel |
+| `support-replies` | Drafts a reply to a Heron Press support conversation. Use when asked to "draft a support reply", "answer this customer", or "how should we r |
 | `syncbook-discovery` | Find reciprocal collaborators on Syncbook or prepare a private profile draft for human review using only explicitly supplied task facts. |
 | `systemd-services` | Create and manage systemd services and timers. Configure service dependencies |
 | `tcm-constitution-analyzer` | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 |
@@ -8731,12 +9056,14 @@ Total unique skills sorted: **8680**
 | `teardown` | Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layers, with coherent views, |
 | `technical-tutorials` | When the user wants to create step-by-step technical tutorials, quickstarts, or code walkthroughs. Trigger phrases include "tutorial," "quic |
 | `text-translator` | Text Translator. Use when working with source text and target language or locale. |
+| `ticket-reply` | Drafts a reply to a Fennel Desk customer ticket in the support team's voice. Use when asked to "draft a reply", "answer this ticket", or "ho |
 | `time-tracking` | Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice and approver. Use for time tracking. |
 | `title-meta-length-counter` | Title & Meta Length Counter. Use when working with title and/or meta description. |
 | `to-prd` | Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already d |
 | `tone-of-voice-analyzer` | Tone of Voice Analyzer. Use when working with text and optional brand voice sample. |
 | `traderspy-smart-money` | Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard, positions, trader profi |
 | `traffic-potential-calculator` | Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for matching period and market. |
+| `triage-errors` | Triages the top production error for Copper Kettle and fixes its cause. Use when asked to "triage errors", "what is breaking in prod", or "f |
 | `trtc-chat-ohos` | HarmonyOS NEXT / OpenHarmony ArkTS Chat UI for TUIKit AtomicX: existing app or demo integration, customization, troubleshooting, demo data a |
 | `trtc-conference` | Build a TRTC Conference Web app step by step: capability overview, scenario matching, integration mode selection, screen sharing, in-meeting |
 | `trtc-sdk-log-analysis` | Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs. |
@@ -8747,6 +9074,7 @@ Total unique skills sorted: **8680**
 | `us-property-data` | Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL. |
 | `user-thoughts` | >- |
 | `variant` | Builds multiple variants of a component you're working on and helps you iterate and pick one. |
+| `verify-process` | / |
 | `vexor-cli` | Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium or large repo, or when  |
 | `vibrant-maximalism` | Web and App implementation guide for Vibrant Maximalism. Trigger when user wants rich colors, dense layouts, extreme sensory input, and "mor |
 | `viral-generator-builder` | Expert in building shareable generator tools that go viral - name |
@@ -8756,6 +9084,7 @@ Total unique skills sorted: **8680**
 | `web2-recon` | Web2 recon pipeline |
 | `web3-transaction-relayer-pool` | Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance replenishment alerts. |
 | `what-could-break` | Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use before any multi-file e |
+| `wireframe-portal-title` | A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 var |
 | `word-count-structure-checker` | Word Count & Structure Checker. Use when working with text or structured article. |
 | `x402-bazaar-check` | Check x402 Bazaar discovery metadata before expecting a resource listing. |
 | `x402-cors-and-tags-check` | Check that x402 CORS headers and resource tags fit client requirements. |

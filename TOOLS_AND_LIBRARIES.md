@@ -1,0 +1,42 @@
+# Curated Tools, Engines & Libraries
+
+These repositories are standalone frameworks, libraries, or CLIs (without `SKILL.md` packs) referenced alongside the skill vault.
+
+## 3D, Video & Audio Libraries
+
+| Repository | Description |
+|---|---|
+| [dimforge/rapier](https://github.com/dimforge/rapier) | 2D and 3D physics engines focused on performance. |
+| [theatre-js/theatre](https://github.com/theatre-js/theatre) | Motion design editor for the web. |
+| [pmndrs/postprocessing](https://github.com/pmndrs/postprocessing) | A post processing library for three.js. |
+| [tonejs/tone.js](https://github.com/tonejs/tone.js) | A Web Audio framework for making interactive music in the browser. |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript 3D Library. |
+| [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | A React renderer for Three.js. |
+| [pmndrs/drei](https://github.com/pmndrs/drei) | Useful helpers for react-three-fiber. |
+| [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) | Granular multi-language (GLSL, HLSL, Metal, WGSL, CUDA) shader library. |
+| [greensock/GSAP](https://github.com/greensock/GSAP) | GSAP (GreenSock Animation Platform) for JavaScript animation. |
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | Render After Effects animations natively on Web, Android, iOS, and React Native. |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | Complete, cross-platform solution to record, convert and stream audio and video. |
+| [Zulko/moviepy](https://github.com/Zulko/moviepy) | Video editing with Python. |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | Community-maintained Python framework for creating mathematical animations. |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community MCP plugin to control Blender 3D with any LLM. |
+
+## UI, Generative UI & Animations
+
+| Repository | Description |
+|---|---|
+| [thesysdev/openui](https://github.com/thesysdev/openui) | The Open Standard for Generative UI. |
+| [21ar/open-ui](https://github.com/21ar/open-ui) | Curated collection of real-world UI interactions, motion patterns, and design guides. |
+| [minz71/sakura-rain](https://github.com/minz71/sakura-rain) | Lightweight zero-dependency HTML5 canvas cherry blossom animation. |
+| [jhammann/sakura](https://github.com/jhammann/sakura) | Dependency-free vanilla JS cherry blossom petal animation. |
+| [j494zhu/sakura-rain-extension](https://github.com/j494zhu/sakura-rain-extension) | Chrome extension overlaying falling cherry blossoms with React 18. |
+| [realstrawhat/csakura](https://github.com/realstrawhat/csakura) | Animated cherry blossom tree with falling petals for the terminal. |
+
+## AI Coding Agents & Remote Control
+
+| Repository | Description |
+|---|---|
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Anthropic's agentic coding tool that lives in your terminal. |
+| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | Meta-prompting, context engineering, and spec-driven development system. |
+| [Josecisneros001/RemoteAgent](https://github.com/Josecisneros001/RemoteAgent) | Mobile-friendly web control panel for Claude Code and GitHub Copilot CLI. |
+
