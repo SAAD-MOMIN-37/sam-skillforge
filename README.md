@@ -15,10 +15,10 @@
 <br/>
 
 <a href="https://github.com/SAAD-MOMIN-37/sam-skillforge/raw/main/assets/sam-skillforge-launch.mp4">
-  <img src="./assets/sam-skillforge-launch.gif" width="100%" alt="sam-skillforge Launch Film — Built with Cinetic Studio (Click to watch 1080p MP4)"/>
+  <img src="./assets/sam-skillforge-poster.png" width="100%" alt="SAM SkillForge Launch Film (1920x1080 MP4 with Voiceover) — Click to watch"/>
 </a>
 
-<sub>Built with <b>Cinetic Studio (Remotion 4)</b> · <code>1920×1080</code> 30fps · Full English Voiceover &amp; Sound Design · Click above for 1080p MP4 · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
+<sub>Built with <b>Cinetic Studio (Remotion 4)</b> · <code>1920×1080</code> 30fps · <code>5.2 MB</code> H.264 MP4 with full voiceover · <a href="https://github.com/SAAD-MOMIN-37/sam-skillforge/raw/main/assets/sam-skillforge-launch.mp4">Watch / Download MP4</a> · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
 
 </div>
 

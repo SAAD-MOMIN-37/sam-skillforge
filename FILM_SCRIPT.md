@@ -3,8 +3,8 @@
 
 Built with **Cinetic Studio (Remotion 4)** using the real `sam-skillforge` repository, `catalog.json` domain counts (`11,697` unique indexed skills across **12 domains** and **32 subcategories**), Windows Directory Junctions (`link-skill.ps1` / `mklink /J`), and official brand marks.
 
-- **Master MP4:** [`assets/sam-skillforge-launch.mp4`](./assets/sam-skillforge-launch.mp4) (`H.264` · `1920×1080` · `30 fps` · `AAC` audio · `-16 LUFS`)
-- **Inline README Preview:** [`assets/sam-skillforge-launch.gif`](./assets/sam-skillforge-launch.gif)
+- **Master MP4:** [`assets/sam-skillforge-launch.mp4`](./assets/sam-skillforge-launch.mp4) (`H.264` `+faststart` · `1920×1080` · `30 fps` · `AAC` audio · `5.21 MB`)
+- **Video Poster:** [`assets/sam-skillforge-poster.png`](./assets/sam-skillforge-poster.png)
 - **Duration:** `57.1s` (exact verbatim 5-scene narration paced naturally with trimmed dead silence, no words cut or rushed)
 
 ---
