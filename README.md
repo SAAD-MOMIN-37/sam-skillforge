@@ -21,7 +21,7 @@
 https://github.com/user-attachments/assets/62e22672-bd29-4bc5-9583-2588a6269ead
 
 <div align="center">
-<sub>Built with <b>Cinetic Studio (Remotion 4)</b> · <code>1920×1080</code> 30 fps · Unmute for full voiceover &amp; score · <a href="./assets/sam-skillforge-launch.mp4">Download MP4 (5.2 MB)</a> · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
+<sub>Built with <b>Cinetic Studio (Remotion 4)</b> · <code>1920×1080</code> 30 fps · Unmute for full voiceover &amp; score</sub>
 </div>
 
 ---
