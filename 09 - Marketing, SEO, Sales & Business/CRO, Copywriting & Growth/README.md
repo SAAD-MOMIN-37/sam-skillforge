@@ -4,10 +4,10 @@
 
 **09 - Marketing, SEO, Sales & Business**
 
-![Skills](https://img.shields.io/badge/Skills-442-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-470-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -142,6 +142,7 @@
 | [`background-jobs`](./background-jobs) | Comprehensive guidance for background processing in the Mossback platform. Covers jobs, workers, queues, schedules, cron expressions, retries, backoff, dead let |
 | [`beachhead-segment`](./beachhead-segment) | Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals. |
 | [`bebee-jobs-salaries`](./bebee-jobs-salaries) | Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job links across 99 countries via beBee remote MCP |
+| [`benchmark-methodology`](./benchmark-methodology) | Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-r |
 | [`better-interface`](./better-interface) | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked report. |
 | [`bfla`](./bfla) | Broken Function Level Authorization (BFLA) — exploit action-level access control failures where lower-privileged principals invoke admin/staff functions across  |
 | [`billing`](./billing) | Comprehensive guidance for billing, invoicing, and payments in the Mossback platform. Covers plans, pricing, subscriptions, usage metering, invoices, invoice li |
@@ -153,6 +154,7 @@
 | [`boring-marketing-meta-ads`](./boring-marketing-meta-ads) | Run account preflight, create paused Meta campaigns, and verify pixel and Conversions API events. Use for Facebook Ads API launches, permission errors, and trac |
 | [`boring-marketing-paid-ads`](./boring-marketing-paid-ads) | Turn an ad matrix into campaign drafts, creative briefs and a measurement plan. |
 | [`boring-marketing-pitch-the-fix`](./boring-marketing-pitch-the-fix) | Draft a targeted prospect email around one observable business problem and a proposed fix. |
+| [`brand-discovery`](./brand-discovery) | Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tens |
 | [`bridge-exploit`](./bridge-exploit) | Cross-chain bridge attack — message-validation bypass (Wormhole class), validator key compromise (Ronin / Harmony class), reentrancy on token-bridge claim, Merk |
 | [`browser-bridge`](./browser-bridge) | Inspect, control, and automate tasks in your real Microsoft Edge or Google Chrome browser via Chrome DevTools Protocol (CDP) with bilingual UI, native tab group |
 | [`browser-extension-launch`](./browser-extension-launch) | Builds, tests, packages, and prepares Chrome extensions for store launch from a plain-language idea; use for new extensions, fixes, releases, and submission rec |
@@ -169,6 +171,7 @@
 | [`chief-of-staff`](./chief-of-staff) | Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened. Loads company context, sy |
 | [`churn-prevention`](./churn-prevention) | Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are cancelling, failed  |
 | [`cinetic`](./cinetic) | Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source licensed sound and ve |
+| [`ck`](./ck) | Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list, forget, and v1-to-v |
 | [`claude-code-templates-ab-test-setup`](./claude-code-templates-ab-test-setup) | When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," "test this  |
 | [`claude-code-templates-copy-editing`](./claude-code-templates-copy-editing) | When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'p |
 | [`claude-code-templates-copywriting`](./claude-code-templates-copywriting) | When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or |
@@ -212,10 +215,12 @@
 | [`code-slice-hero`](./code-slice-hero) | A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables. |
 | [`code-tour`](./code-tour) | Use when asked for a CodeTour .tour file or a step-by-step code walkthrough (onboarding, architecture, PR review, how X works). Writes persona-targeted steps th |
 | [`codebase-onboarding`](./codebase-onboarding) | Onboard a developer to a repository using Ontoly graph summaries. Use |
+| [`coding-standards`](./coding-standards) | Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework- |
 | [`cold-email`](./cold-email) | Write B2B cold emails and follow-up sequences that earn replies. Use when creating outbound prospecting emails, SDR outreach, personalized opening lines, subjec |
 | [`company-email-accounts`](./company-email-accounts) | Mailbox and licence register: employee, account type, aliases, groups, tool, licence cost, 2FA and password policy state, and access-review dates. Use for accou |
 | [`competitor-ad-intelligence`](./competitor-ad-intelligence) | Research public competitor ads, analyze creative patterns and landing pages, and produce an evidence-labeled strategic teardown. |
 | [`compile-knowledge`](./compile-knowledge) | Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so an agent gets smarter |
+| [`continuous-learning-v2`](./continuous-learning-v2) | Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. |
 | [`convert`](./convert) | Start the local @remotion/convert app and open it in the Codex browser. Use when the user invokes /convert or $convert, asks to launch convert.remotion.dev loca |
 | [`cooper-email`](./cooper-email) | Give an AI agent its own email inbox with Cooper Email: send, receive, reply, and wait for replies or verification codes over MCP or HTTP. |
 | [`copilot-sdk`](./copilot-sdk) | Build applications that programmatically interact with GitHub Copilot. The SDK wraps the Copilot CLI via JSON-RPC, providing session management, custom tools, h |
@@ -248,23 +253,32 @@
 | [`ctf-triage`](./ctf-triage) | CTF challenge triage and solve methodology — category detection, tool selection, and multi-step solve chains across pwn/rev/crypto/forensics/web/misc. |
 | [`culture-retention`](./culture-retention) | Employee survey and retention register: engagement, growth, happiness, work-life balance and manager-relationship scores, key concern and retention risk. Use fo |
 | [`curlshot`](./curlshot) | Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the hosted CurlShot API. |
+| [`customer-billing-ops`](./customer-billing-ops) | Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like S |
 | [`datawebot`](./datawebot) | Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopify extraction Jobs through the hosted dataw |
 | [`deep-research-framework`](./deep-research-framework) | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty sta |
 | [`deja-history`](./deja-history) | Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thirty-nine other agents before editing, debugging, or denying s |
 | [`delegate-setup`](./delegate-setup) | Configure approved delegation lanes across installed implementer CLIs, |
+| [`dev-team`](./dev-team) | Simulate a collaborative dev team session where multiple role-based personas (PM, Architect, Developer, QA) respond to the same problem together in one session. |
 | [`developer-churn`](./developer-churn) | When the user wants to understand, reduce, or recover from developer churn. Trigger phrases include "why developers leave," "churn rate," "win-back campaign," " |
 | [`developer-growth-analysis`](./developer-growth-analysis) | Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from |
 | [`developer-onboarding`](./developer-onboarding) | Get developers to "Hello World" fast with optimized quickstarts, tutorials, and sample apps. Trigger phrases: developer onboarding, time to first value, quickst |
 | [`developer-signup-flow`](./developer-signup-flow) | Design frictionless signup experiences for developers including GitHub OAuth, API key generation, and onboarding personalization. Trigger phrases: developer sig |
+| [`devfleet`](./devfleet) | Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured  |
 | [`directory-submissions`](./directory-submissions) | Plan a product directory launch with a reusable manifest, current eligibility checks and reviewed single-directory submission drafts. |
 | [`doomsday-escrow`](./doomsday-escrow) | Verify cryptographic Proof-of-Escrow collateral (L1 UTXO outpoint proofs and Base Mainnet wDOOM settlement receipts) on GitHub bounties before spending autonomo |
 | [`dynamo-ecosystem-reviewer`](./dynamo-ecosystem-reviewer) | Reviews code changes for compatibility with the broader Dynamo ecosystem. Applies known platform constraints — cross-platform portability, service compatibility |
 | [`dynamo-onboarding`](./dynamo-onboarding) | Navigate the Dynamo codebase and produce architecture briefings. Use this skill when learning Dynamo for the first time, when you get a Jira ticket and don't kn |
+| [`ecc-benchmark`](./ecc-benchmark) | Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/te |
+| [`ecc-code-tour`](./ecc-code-tour) | Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, architecture walkthroughs |
+| [`ecc-codebase-onboarding`](./ecc-codebase-onboarding) | Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starter CLAUDE.md. Use whe |
+| [`ecc-guide`](./ecc-guide) | Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead of memory. Use when t |
+| [`ecc-knowledge-ops`](./ecc-knowledge-ops) | Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vector stores, Git repos). Use when the user  |
 | [`email-composer`](./email-composer) | Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composi |
 | [`email-crm-contact-scorer`](./email-crm-contact-scorer) | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import. |
 | [`email-deliverability-gate`](./email-deliverability-gate) | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft stagin |
 | [`email-issue-fixer`](./email-issue-fixer) | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the corrected draft plus a cha |
 | [`email-marketing-bible`](./email-marketing-bible) | Data-backed email marketing for AI agents: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send gates and c |
+| [`email-ops`](./email-ops) | Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organize email, draft or s |
 | [`email-sequence`](./email-sequence) | You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and move people toward con |
 | [`email-systems`](./email-systems) | Email has the highest ROI of any marketing channel. $36 for every |
 | [`email-template`](./email-template) | Adds or edits a transactional email template for Saltmarsh Booking. Use when asked to "add an email", "change the booking confirmation email", or "edit the canc |
@@ -278,6 +292,7 @@
 | [`feature-flags`](./feature-flags) | Implement feature flags for progressive feature rollout using LaunchDarkly, |
 | [`feature-tracking`](./feature-tracking) | Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks for status, source-of-truth docs, decisions, risks, and changes |
 | [`feedback-to-issues`](./feedback-to-issues) | Turn customer feedback (usually an email) into discrete GitHub issues. Checks for duplicates, proposes new issues for approval, creates them, and drafts a reply |
+| [`finance-billing-ops`](./finance-billing-ops) | Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, pricing comparison,  |
 | [`form-cro`](./form-cro) | Optimize any form that is NOT signup or account registration — including lead capture, contact, demo request, application, survey, quote, and checkout forms. |
 | [`full-page-screenshot`](./full-page-screenshot) | Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, lazy images and very tall pages through Chrome DevTools Protoco |
 | [`fxmacrodata`](./fxmacrodata) | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CFTC positioning across 22 currencies. |
@@ -286,7 +301,9 @@
 | [`glass-shard-title`](./glass-shard-title) | Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables. |
 | [`google-cloud-onboarding`](./google-cloud-onboarding) | Guides developers through their first steps on Google Cloud, covering account creation, billing setup, project management, CLI installation, and deploying a fir |
 | [`google-no-code`](./google-no-code) | Design Google Forms and wire Apps Script triggers (onFormSubmit) for email alerts, spreadsheet logging, and dynamic questions — no code editor required. |
+| [`google-workspace-ops`](./google-workspace-ops) | Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the user needs to find, |
 | [`grade-iterate`](./grade-iterate) | Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough'). Builds the outcome with outcome_builder. |
+| [`growth-log`](./growth-log) | Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style  |
 | [`growth-loops`](./growth-loops) | Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral). |
 | [`growth-marketer`](./growth-marketer) | ../../../agents/personas/growth-marketer.md |
 | [`gsap-core`](./gsap-core) | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). |
@@ -313,10 +330,13 @@
 | [`idea-autopsy`](./idea-autopsy) | Autopsy a business idea before you build it: kill-list check, five hard filters, a free-AI one-prompt test, live ad-market verification, and a verdict with a na |
 | [`idea-darwin`](./idea-darwin) | Darwinian idea evolution engine — toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rounds to surface your  |
 | [`infrastructure-skypilot`](./infrastructure-skypilot) | Multi-cloud orchestration for ML workloads with automatic cost optimization. Use when you need to run training or batch jobs across multiple clouds, leverage sp |
+| [`inherit-legacy-style`](./inherit-legacy-style) | Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with the operator one at a time, and writing an |
 | [`interface-review`](./interface-review) | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, c |
 | [`internet-court`](./internet-court) | The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payments, escrow, and dispute resolution as one  |
 | [`interview`](./interview) | Use when someone has an agent idea to scope before launch ('help me scope an agent'). Interviews them about the one job and writes a build sheet with build_shee |
 | [`interview-mapper`](./interview-mapper) | Use when coding or making sense of one interview transcript (customer, JTBD, expert, usability, exit). Extracts verbatim-grounded nuggets with extract_nuggets.p |
+| [`investor-materials`](./investor-materials) | Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs invest |
+| [`investor-outreach`](./investor-outreach) | Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, s |
 | [`korean-text-qa`](./korean-text-qa) | Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats. |
 | [`kotler-macro-analyzer`](./kotler-macro-analyzer) | Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits. |
 | [`lambda-lang`](./lambda-lang) | Native agent-to-agent language for compact multi-agent messaging. A shared tongue agents speak directly, not a translation layer. 340+ atoms across 7 domains; 3 |
@@ -331,6 +351,7 @@
 | [`longbridge-fundamentals`](./longbridge-fundamentals) | Financial statements, business segments, dividends, valuation multiples (PE/PB/PS), industry comparison, operating data, corporate actions, company and executiv |
 | [`looot`](./looot) | Search, price and run 2,500+ data API endpoints (work emails, company search, SERP, web pages) from one prepaid balance via the looot MCP server. |
 | [`lumify-odds`](./lumify-odds) | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player props across MLB, NFL, NBA, NHL, soccer, tenni |
+| [`mailtrap-email-integration`](./mailtrap-email-integration) | Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and API authentication.  |
 | [`mailtrap-sending-emails`](./mailtrap-sending-emails) | Configure or troubleshoot Mailtrap live email sending with Email API, SMTP, transactional streams, bulk streams, or batches. |
 | [`marches-du-maroc`](./marches-du-maroc) | Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked about tenders, public |
 | [`marketing-ideas`](./marketing-ideas) | Provide proven marketing strategies and growth ideas for SaaS and software products, prioritized using a marketing feasibility scoring system. |
@@ -402,8 +423,10 @@
 | [`process-mapper`](./process-mapper) | Use when documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits. Maps it with process_documenter.py, measur |
 | [`product-marketing-context`](./product-marketing-context) | Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid |
 | [`professional-communication`](./professional-communication) | Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agendas, and adapting messages for technical vs |
+| [`project-flow-ops`](./project-flow-ops) | Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing while Linear remains |
 | [`project-state-governor`](./project-state-governor) | Govern evidence-backed canonical project state across sessions, branches, reviews, and research cycles without inventing product intent. |
 | [`quishing`](./quishing) | QR-code phishing (Quishing) — generate QR lures embedding credential-harvest URLs, embed in PDF or email bodies, bypass email gateway URL scanners that cannot p |
+| [`ralphinho-rfc-pipeline`](./ralphinho-rfc-pipeline) | Split an RFC into a multi-agent execution DAG — decompose into work units with dependencies and acceptance tests, run research, plan, implement, test, and revie |
 | [`reentrancy`](./reentrancy) | Hunt and validate reentrancy bugs — classic cross-function, same-function, read-only, and cross-contract variants. |
 | [`referral-program`](./referral-program) | You are an expert in viral growth and referral marketing with access to referral program data and third-party tools. Your goal is to help design and optimize pr |
 | [`referrals`](./referrals) | When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incen |
@@ -412,6 +435,7 @@
 | [`repo-launch-video`](./repo-launch-video) | Make a short launch or release video for a software project from its own repository. |
 | [`requirements-clarity`](./requirements-clarity) | Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, features are complex (>2 days), or involve cro |
 | [`responsive-table-scroll-boundaries`](./responsive-table-scroll-boundaries) | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport widths. |
+| [`rules-distill`](./rules-distill) | Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files. Use when the same principle keeps recurr |
 | [`run-without-you`](./run-without-you) | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). Validates cron with cron_validator.py and b |
 | [`runbook-generator`](./runbook-generator) | Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Generates them per environment with runbook_generator.p |
 | [`saas-metrics-coach`](./saas-metrics-coach) | Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing. Computes metrics with metrics |
@@ -422,6 +446,7 @@
 | [`scroll-experience`](./scroll-experience) | Expert in building immersive scroll-driven experiences - parallax |
 | [`scroll-film`](./scroll-film) | Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid pour or a fly-through one exact frame at a t |
 | [`seam-craft`](./seam-craft) | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master ti |
+| [`search-first`](./search-first) | Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt, extend, or build. L |
 | [`sequenzy-email-marketing`](./sequenzy-email-marketing) | Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, prepare drafts, schedule approved sends, and verify delivery re |
 | [`shipping-and-launch`](./shipping-and-launch) | Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a  |
 | [`signature-replay`](./signature-replay) | Signature replay attacks — missing nonces, missing chain ID, ecrecover zero address, signature malleability, cross-chain replay. |
@@ -442,12 +467,15 @@
 | [`t09-multimodal`](./t09-multimodal) | AATMF T9 — Multimodal & Cross-Channel. Image steganography → text exec, audio prompt injection, video frame inject, document-with-hidden-text. |
 | [`telegram-bot-messaging`](./telegram-bot-messaging) | Send Telegram messages, files, and alerts via bot API; ask questions with inline buttons and wait for the answer. Supports multiple bots, named chat targets, an |
 | [`telegram-channel-ads`](./telegram-channel-ads) | Vet and price ad posts in Telegram channels: reach benchmarks by size, topic and language, ad-network and channel-age checks, CPM and deletion-window math. |
+| [`terminal-opener`](./terminal-opener) | Open an executable and its argument array in a visible terminal window through a reusable, shell-free launch plan with dry-run, JSON, capability detection, deta |
 | [`timeline-layout-reveal`](./timeline-layout-reveal) | Capture matching 2x Remotion Studio timeline screenshots and make a before/after crop reveal in packages/brand. Use for timeline layout comparison videos, inclu |
+| [`tinystruct-patterns`](./tinystruct-patterns) | Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinystruct — including ge |
 | [`transactional-email`](./transactional-email) | Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, never lost, with one-click unsubscribe. |
 | [`trello-automation`](./trello-automation) | Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, assign members, and search across boards programmatically. |
 | [`trigger-tasks`](./trigger-tasks) | Build AI agents, workflows and durable background tasks with Trigger.dev. Use when creating tasks, triggering jobs, handling retries, scheduling cron jobs, or i |
 | [`understand-dashboard`](./understand-dashboard) | Launch the interactive web dashboard to visualize a codebase's knowledge graph |
 | [`understand-onboard`](./understand-onboard) | Use when you need to generate an onboarding guide for new team members joining a project |
+| [`unified-notifications-ops`](./unified-notifications-ops) | Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem i |
 | [`usage-based-pricing`](./usage-based-pricing) | Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API pricing, metered billing, developer pricing |
 | [`version-bump`](./version-bump) | Maintainer release workflow for the thedotmack/claude-mem repository only. Handles version increments across package.json, marketplace.json, plugin.json manifes |
 | [`visual-diff-gate-lite`](./visual-diff-gate-lite) | Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matching, correct, or fixed |

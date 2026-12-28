@@ -4,10 +4,10 @@
 
 **02 - Frontend, UI & Design**
 
-![Skills](https://img.shields.io/badge/Skills-346-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-354-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -128,6 +128,7 @@
 | [`agentic-awesome-skills-webgl-animation-threejs-animation`](./agentic-awesome-skills-webgl-animation-threejs-animation) | Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL background”, “animate a Three.js scene”. |
 | [`agentic-awesome-skills-whiteboard-animation`](./agentic-awesome-skills-whiteboard-animation) | Use for whiteboard animation requests such as “make a whiteboard animation”, “draw-on explainer”. |
 | [`alpha-cutout`](./alpha-cutout) | Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready animation by shooting it on a flat chroma plate and keying it wit |
+| [`angular-developer`](./angular-developer) | Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices on reactivity (signal |
 | [`animate`](./animate) | Build purposeful web animations with appropriate tools, easing, duration, interruption, exits, and reduced-motion support. |
 | [`animation-principles`](./animation-principles) | Use for animation principles requests such as “make this animation feel natural”, “fix motion that feels stiff/floaty/cheap”. |
 | [`animation-vocabulary`](./animation-vocabulary) | Name a described animation effect using a reverse-lookup motion glossary. |
@@ -178,6 +179,7 @@
 | [`diypets-creator`](./diypets-creator) | Create, rig and animate SVG desktop mascots through the DIYPets MCP server; use when a user wants a custom desktop pet. |
 | [`draw`](./draw) | Vector graphics and diagram creation, format conversion (ODG/SVG/PDF) with LibreOffice Draw. |
 | [`draw-io`](./draw-io) | draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS icon usage. |
+| [`ecc-frontend-slides`](./ecc-frontend-slides) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PP |
 | [`emil-design-eng`](./emil-design-eng) | Use when designing or reviewing polished product UI with Emil Kowalski-inspired animation, interaction, and component craft guidance. |
 | [`emotional-arc-designer`](./emotional-arc-designer) | One sentence - what this skill does and when to invoke it |
 | [`epic-design`](./epic-design) | Use for any landing page, hero section or scroll-driven web design that should feel cinematic (parallax, scrollytelling, overlapping sections, text reveals, App |
@@ -238,13 +240,16 @@
 | [`map-animation`](./map-animation) | Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”. |
 | [`material-design`](./material-design) | Web and App implementation guide for Material Design. Trigger when user wants Google's aesthetic, elevation, motion, and consistent components. |
 | [`minimalist-ui`](./minimalist-ui) | Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and flat bento layouts. |
+| [`motion-advanced`](./motion-advanced) | Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loader |
 | [`motion-animation`](./motion-animation) | Design interruptible React enter and exit transitions with Motion and diagnose missing exits. |
 | [`motion-art-direction`](./motion-art-direction) | Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”. |
 | [`motion-assets`](./motion-assets) | Plans and generates the images and video clips an animated website needs with AI image and video models, without wasting money. |
 | [`motion-background`](./motion-background) | Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”. |
 | [`motion-canvas`](./motion-canvas) | Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses. |
 | [`motion-doctrine`](./motion-doctrine) | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous came |
+| [`motion-foundations`](./motion-foundations) | Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. Foundatio |
 | [`motion-graphics`](./motion-graphics) | > |
+| [`motion-patterns`](./motion-patterns) | Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion |
 | [`neuropixels-analysis`](./neuropixels-analysis) | Neuropixels neural recording analysis. Load SpikeGLX/OpenEphys data, preprocess, motion correction, Kilosort4 spike sorting, quality metrics, Allen/IBL curation |
 | [`no-pointer`](./no-pointer) | Apply Remotion Studio's pointerless interaction styling to clickable controls. Use when adding or revising Studio buttons or links that should use the default c |
 | [`obsidian-skills-json-canvas`](./obsidian-skills-json-canvas) | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps |
@@ -271,6 +276,7 @@
 | [`page-transition-animation`](./page-transition-animation) | Use for page transition animation requests such as “animate page or route transitions”, “add a page transition or crossfade between views”. |
 | [`paper-2-web`](./paper-2-web) | This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation vid |
 | [`patentfig`](./patentfig) | Generate patent-office-compliant figures via the PatentFig AI API — patent line art from text (PNG or SVG), vectorize drawings to SVG/DXF/vector PDF, AI-upscale |
+| [`plan-canvas`](./plan-canvas) | Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page. Us |
 | [`pose-library-design`](./pose-library-design) | Design reusable 2D character pose libraries, action cycles, and expression states for data-driven animation. |
 | [`pressplot`](./pressplot) | Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the zero-dependency PressPlot CLI, MCP server, or plugin. |
 | [`pro-motion`](./pro-motion) | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片 |
@@ -314,6 +320,7 @@
 | [`remotion-to-hyperframes`](./remotion-to-hyperframes) | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits. |
 | [`remotion-upgrade`](./remotion-upgrade) | Plan a version-aligned Remotion upgrade across workspaces and identify rollback and render checks. |
 | [`remotion-video`](./remotion-video) | Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in React”. |
+| [`remotion-video-creation`](./remotion-video-creation) | Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use whe |
 | [`remove-animations`](./remove-animations) | Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior. |
 | [`review-animations`](./review-animations) | Use when reviewing animation and motion code against a strict craft, performance, accessibility, and interaction-quality bar. |
 | [`seecode`](./seecode) | Create animated, explorable editorial diagrams in 45 types (architecture, flowchart, sequence, state, ER, DB schema, UML class, swimlane, timeline, gantt, journ |
@@ -350,6 +357,7 @@
 | [`time-svg-creator`](./time-svg-creator) | Creates an SVG time card showing the current time for Dubai. Writes the SVG to agent-teams/output/dubai-time.svg and updates agent-teams/output/output.md. |
 | [`triaging-external-prs`](./triaging-external-prs) | Triage pull requests from contributors without write access to remotion-dev/remotion. Decides whether to review, merge, convert to an issue, or close. Use when  |
 | [`ui-animation`](./ui-animation) | Builds, reviews, and measures UI motion, including springs, gestures, scroll effects, curve fitting from recordings, and sparse interface sound. Use when asked  |
+| [`ui-canvas`](./ui-canvas) | Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/cu |
 | [`ui-motion`](./ui-motion) | Apply a named StyleSeed motion to a component — either one of the 5 personality seeds (Spring/Silk/Snap/Float/Pulse × entrance/exit/hover/press/layout) or a dis |
 | [`ui-styling`](./ui-styling) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visu |
 | [`update-stars`](./update-stars) | Update Remotion homepage GitHub star counts. Use when asked to refresh the displayed GitHub star count and push the change to main. |

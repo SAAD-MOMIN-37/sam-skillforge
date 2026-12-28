@@ -4,10 +4,10 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-102-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-105-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -81,6 +81,7 @@
 | [`dep`](./dep) | Handles containerization, CI/CD pipelines, and deployment setup. |
 | [`deploy`](./deploy) | Deploy code to Railway using "railway up". Use when user wants to push code, says "railway up", "deploy", "ship", or "push". For initial setup or creating servi |
 | [`deployment-engineer`](./deployment-engineer) | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. |
+| [`deployment-patterns`](./deployment-patterns) | Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applicat |
 | [`devops-deploy`](./devops-deploy) | DevOps e deploy de aplicacoes — Docker, CI/CD com GitHub Actions, AWS Lambda, SAM, Terraform, infraestrutura como codigo e monitoramento. |
 | [`devops-iac-engineer`](./devops-iac-engineer) | Implements infrastructure as code using Terraform, Kubernetes, and cloud platforms. Designs scalable architectures, CI/CD pipelines, and observability solutions |
 | [`devops-pipeline-builder`](./devops-pipeline-builder) | Design and implement CI/CD pipelines, Docker configurations, deployment |
@@ -88,6 +89,7 @@
 | [`docker-development`](./docker-development) | Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching, size and security with dockerfile_analyze |
 | [`docker-expert`](./docker-expert) | You are an advanced Docker containerization expert with comprehensive, practical knowledge of container optimization, security hardening, multi-stage builds, or |
 | [`docker-management`](./docker-management) | Build, optimize, and troubleshoot Docker containers and images. |
+| [`docker-patterns`](./docker-patterns) | Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestra |
 | [`docker-socket-mount`](./docker-socket-mount) | Docker / containerd socket mounted into a container → host RCE. Common in CI runners, GitOps controllers (ArgoCD, Flux), and 'Docker-in-Docker' setups. Single-c |
 | [`gcp-gke`](./gcp-gke) | Deploy and manage Google Kubernetes Engine clusters. Configure node pools, |
 | [`gcp-org-escalation`](./gcp-org-escalation) | GCP organization-level privilege escalation — cross-project pivoting, org policy bypass, service account impersonation chains, Terraform state secrets, and GKE  |
@@ -105,6 +107,7 @@
 | [`kubernetes-node-drain-inventory-review`](./kubernetes-node-drain-inventory-review) | Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyDir data before planned maintenance. |
 | [`kubernetes-operator`](./kubernetes-operator) | Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs with crd_val |
 | [`kubernetes-ops`](./kubernetes-ops) | Deploy, scale, and manage Kubernetes workloads. |
+| [`kubernetes-patterns`](./kubernetes-patterns) | Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. |
 | [`kubestellar-console`](./kubestellar-console) | Multi-cluster Kubernetes dashboard with AI-powered operations via MCP server and 10+ built-in agent skills |
 | [`kustomize`](./kustomize) | Customize Kubernetes manifests without templating using Kustomize. |
 | [`leiloeiro-avaliacao`](./leiloeiro-avaliacao) | Avaliacao pericial de imoveis em leilao. Valor de mercado, liquidacao forcada, ABNT NBR 14653, metodos comparativo/renda/custo, CUB e margem de seguranca. |

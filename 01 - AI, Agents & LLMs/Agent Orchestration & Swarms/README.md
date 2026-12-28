@@ -4,10 +4,10 @@
 
 **01 - AI, Agents & LLMs**
 
-![Skills](https://img.shields.io/badge/Skills-1238-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-1244-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -33,6 +33,7 @@
 | [`agent-creator`](./agent-creator) | Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills. |
 | [`agent-decision-receipts`](./agent-decision-receipts) | Use when an autonomous agent takes a side-effecting action (deploy, delete, pay, grant access) that may need proving later, or for EU AI Act Art. 12 record-keep |
 | [`agent-harness`](./agent-harness) | Use when an agent should drive a goal in one of this repo's domains to a verified close, before starting the work. Compiles the goal into a task plan with goal_ |
+| [`agent-harness-construction`](./agent-harness-construction) | Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates. Use when defining or revising an agent's t |
 | [`agent-in-the-loop`](./agent-in-the-loop) | > |
 | [`agent-management`](./agent-management) | Create, manage, and orchestrate AI agents using the AI Maestro CLI. Use when the user asks to "create agent", "list agents", "delete agent", "hibernate agent",  |
 | [`agent-manager-skill`](./agent-manager-skill) | Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling. |
@@ -41,6 +42,7 @@
 | [`agent-ready-repo`](./agent-ready-repo) | >- |
 | [`agent-ready-site`](./agent-ready-site) | >- |
 | [`agent-self-scheduling`](./agent-self-scheduling) | Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers. |
+| [`agent-sort`](./agent-sort) | Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel |
 | [`agent-squad`](./agent-squad) | Main agent orchestrator that coordinates a specialized squad of agents |
 | [`agent-tool-builder`](./agent-tool-builder) | Tools are how AI agents interact with the world. A well-designed |
 | [`agentfolio`](./agentfolio) | Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory. |
@@ -1002,6 +1004,7 @@
 | [`container-registries`](./container-registries) | Manage container registries including ECR, ACR, GCR, and Docker Hub. |
 | [`content-freshness-checker`](./content-freshness-checker) | Content Freshness Checker. Use when working with content and known publication or update date if available. |
 | [`content-strategist`](./content-strategist) | ../../../agents/personas/content-strategist.md |
+| [`continuous-learning`](./continuous-learning) | [DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-based, project-scoped, hook-reliable learni |
 | [`council`](./council) | Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-weighted votes on complex tradeoffs. |
 | [`course-upskilling-requests`](./course-upskilling-requests) | Training request register: course, provider, cost, duration, budget line, the three approval steps, service bond and completion evidence. Use for upskilling app |
 | [`cpo-review`](./cpo-review) | Challenge a roadmap, PMF claim or feature kill. Use whenever asked or /c-level-agents:cpo-review. |
@@ -1043,10 +1046,12 @@
 | [`domain-name-finder`](./domain-name-finder) | Find a name whose domain can still be registered, checked live at the registries with first-year and renewal prices. Use when naming a project, app or business, |
 | [`doordash-spend-guard`](./doordash-spend-guard) | Hard spending policy for agent-driven DoorDash ordering through the DoorDash CLI (dd-cli). Per-order ceiling, daily/weekly/monthly caps, cooldown between orders |
 | [`dos-verify-done-claims`](./dos-verify-done-claims) | Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit's own diff) using the DOS kernel's `dos ve |
+| [`ecc-logistics-exception-management`](./ecc-logistics-exception-management) | Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protocols, carrier-specific |
 | [`effect-smol-dependency-maintenance`](./effect-smol-dependency-maintenance) | Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix. |
 | [`effect-smol-vendored-assets`](./effect-smol-vendored-assets) | Refresh Effect vendored assets with pinned sources, retained notices, deterministic generation and verified consumer impact. |
 | [`elon-musk`](./elon-musk) | Agente que simula Elon Musk com profundidade psicologica e comunicacional de alta fidelidade. Ativado para: \"fale como Elon\", \"simule Elon Musk\", \"o que El |
 | [`engineering-skills`](./engineering-skills) | Find which engineering skill fits a task: architecture, frontend, backend, QA, DevOps, security, AI/ML, data, cloud. Use whenever the user is unsure which skill |
+| [`enterprise-agent-ops`](./enterprise-agent-ops) | Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces), leas |
 | [`epistemic-claim-hygiene`](./epistemic-claim-hygiene) | Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or  |
 | [`equibles`](./equibles) | Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, insider and 13F holdings, and daily prices. |
 | [`eu-ai-act-specialist`](./eu-ai-act-specialist) | Use for EU AI Act (Regulation 2024/1689) compliance work: classifying an AI system's risk tier, planning the Art. 43 conformity route and Annex IV file, or list |
@@ -1227,6 +1232,7 @@
 | [`task-intelligence`](./task-intelligence) | Protocolo de Inteligência Pré-Tarefa — ativa TODOS os agentes relevantes do ecossistema ANTES de executar qualquer tarefa solicitada pelo usuário. |
 | [`tc-tracker`](./tc-tracker) | Use when tracking technical changes as records, or handing work between AI sessions with a change record. Creates, updates and validates change records with tc_ |
 | [`teach`](./teach) | Teach the user a new skill or concept, within this workspace. |
+| [`team-agent-orchestration`](./team-agent-orchestration) | Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibility, and merge gates. |
 | [`technical-change-tracker`](./technical-change-tracker) | Track code changes with structured JSON records, state machine enforcement, and AI session handoff for bot continuity |
 | [`templates`](./templates) | Project scaffolding templates for new applications. Use when creating new projects from scratch. Contains 13 templates for various tech stacks. |
 | [`time-skill`](./time-skill) | Display the current time in Pakistan Standard Time (PKT, UTC+5). Use when the user asks for the current time, Pakistan time, or PKT. |

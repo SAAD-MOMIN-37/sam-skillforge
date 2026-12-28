@@ -4,10 +4,10 @@
 
 APIs, Python, Node, Go, Rust, Postgres, Supabase, auth, and microservices.
 
-![Skills](https://img.shields.io/badge/Skills-1198-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-1243-247BFF?style=flat-square)
 ![Subcategories](https://img.shields.io/badge/Subcategories-3-0EA5E9?style=flat-square)
 
-[Vault Root](../README.md) · [Launch Film](../FILM_SCRIPT.md) · [Tools & Libraries](../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../README.md) · [Launch Film](../FILM_SCRIPT.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -17,6 +17,6 @@ APIs, Python, Node, Go, Rust, Postgres, Supabase, auth, and microservices.
 
 | Subcategory | Skills | Browse |
 |---|---:|---|
-| **APIs, Python, Node & Systems** | **530** | [Open Catalog](./APIs%2C%20Python%2C%20Node%20%26%20Systems/README.md) |
-| **Databases, SQL & Auth** | **584** | [Open Catalog](./Databases%2C%20SQL%20%26%20Auth/README.md) |
-| **Payments & Integrations** | **84** | [Open Catalog](./Payments%20%26%20Integrations/README.md) |
+| **APIs, Python, Node & Systems** | **549** | [Open Catalog](./APIs%2C%20Python%2C%20Node%20%26%20Systems/README.md) |
+| **Databases, SQL & Auth** | **609** | [Open Catalog](./Databases%2C%20SQL%20%26%20Auth/README.md) |
+| **Payments & Integrations** | **85** | [Open Catalog](./Payments%20%26%20Integrations/README.md) |

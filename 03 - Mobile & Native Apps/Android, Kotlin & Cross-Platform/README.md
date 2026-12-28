@@ -4,10 +4,10 @@
 
 **03 - Mobile & Native Apps**
 
-![Skills](https://img.shields.io/badge/Skills-154-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-168-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -67,6 +67,7 @@
 | [`ai-chat-export-to-obsidian`](./ai-chat-export-to-obsidian) | Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib. |
 | [`android`](./android) | Android APK pentest workflow — apktool/jadx static, Frida dynamic instrumentation, SSL pinning bypass, root detection bypass, intent fuzzing, keystore extractio |
 | [`android-cicd`](./android-cicd) | Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, G |
+| [`android-clean-architecture`](./android-clean-architecture) | Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns. |
 | [`android-cli`](./android-cli) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool |
 | [`android-dev`](./android-dev) | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. |
 | [`android-jetpack-compose-expert`](./android-jetpack-compose-expert) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. |
@@ -96,6 +97,7 @@
 | [`claude-code-templates-react-native-architecture`](./claude-code-templates-react-native-architecture) | Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture. |
 | [`csv-manual-export`](./csv-manual-export) | CSV Manual Export: a UTF-8 CSV template from a confirmed field list, empty by default, with no invented columns or values. Use for an import, staging or handoff |
 | [`dart`](./dart) | Language-specific super-code guidelines for dart. |
+| [`dart-flutter-patterns`](./dart-flutter-patterns) | Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state management (BLoC, R |
 | [`data-export-engine`](./data-export-engine) | Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and status. Use for export audit trails. |
 | [`datacircle`](./datacircle) | Compare GTM API plans from a dated Datacircle export, normalizing price, units, coverage and missing fields for a specified workload. |
 | [`development`](./development) | Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application del |
@@ -122,17 +124,26 @@
 | [`expo-sqlite`](./expo-sqlite) | Persist and query local data with expo-sqlite in Expo or React Native apps. Use for SQLite setup, SQL queries, schema migrations, transactions, SQLiteProvider,  |
 | [`expo-tailwind-setup`](./expo-tailwind-setup) | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
 | [`expo-ui-jetpack-compose`](./expo-ui-jetpack-compose) | expo-ui-jetpack-compose |
+| [`flutter-dart-code-review`](./flutter-dart-code-review) | Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, GetX, MobX, Signals), D |
 | [`flutter-expert`](./flutter-expert) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. |
 | [`frontend-mobile-development-component-scaffold`](./frontend-mobile-development-component-scaffold) | You are a React component architecture expert specializing in scaffolding production-ready, accessible, and performant components. Generate complete component i |
 | [`gc-review`](./gc-review) | Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA, IP assignment or regulatory exposure before signing. |
 | [`ghost-qa`](./ghost-qa) | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bugs. |
 | [`godot-export`](./godot-export) | Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. |
+| [`homelab-wireguard-vpn`](./homelab-wireguard-vpn) | WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and lapt |
 | [`junta-leiloeiros`](./junta-leiloeiros) | Coleta e consulta dados de leiloeiros oficiais de todas as 27 Juntas Comerciais do Brasil. Scraper multi-UF, banco SQLite, API FastAPI e exportacao CSV/JSON. |
 | [`kotlin`](./kotlin) | Language-specific super-code guidelines for kotlin. |
 | [`kotlin-coroutines-expert`](./kotlin-coroutines-expert) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. |
+| [`kotlin-coroutines-flows`](./kotlin-coroutines-flows) | Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing. Use when writing corou |
+| [`kotlin-exposed-patterns`](./kotlin-exposed-patterns) | JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern. Use whe |
+| [`kotlin-ktor-patterns`](./kotlin-ktor-patterns) | Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing. Use when building  |
+| [`kotlin-patterns`](./kotlin-patterns) | Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, an |
+| [`kotlin-testing`](./kotlin-testing) | Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practic |
 | [`labarchive-integration`](./labarchive-integration) | Electronic lab notebook API integration. Access notebooks, manage entries/attachments, backup notebooks, integrate with Protocols.io/Jupyter/REDCap, for program |
+| [`latency-critical-systems`](./latency-critical-systems) | Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches — by tracking p |
 | [`lottie-bodymovin`](./lottie-bodymovin) | Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects |
 | [`lusor-phone`](./lusor-phone) | Pick the right Lusor MCP tool to read app data, search videos, run agent tasks, check a phone connection, or tap and fill on the user's iPhone or Android. |
+| [`metric-reconciliation`](./metric-reconciliation) | Reconcile two reports that disagree on the same metric before anyone acts on either number. Use when two dashboards, exports, APIs, or agent summaries show diff |
 | [`moatmri`](./moatmri) | Analyze AI disruption pressure across a business, map competitive exposure, and produce a 90-day defensive action plan. |
 | [`mobile`](./mobile) | > |
 | [`mobile-design`](./mobile-design) | (Mobile-First · Touch-First · Platform-Respectful) |
@@ -141,14 +152,17 @@
 | [`mobile-games`](./mobile-games) | Mobile game development principles. Touch input, battery, performance, app stores. |
 | [`mobile-native`](./mobile-native) | Improve mobile web behavior for touch, viewport sizing, safe areas, inputs, scrolling, and native-feeling interaction. |
 | [`movekit`](./movekit) | Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercise pickers and muted video players. |
+| [`nanoclaw-repl`](./nanoclaw-repl) | Operate and extend NanoClaw, ECC's zero-dependency session-aware REPL, with persistent markdown-backed sessions and slash commands for model switching, skill lo |
 | [`offensive-initial-access`](./offensive-initial-access) | Initial access techniques checklist: phishing (spear/smishing), credential stuffing, exposed service exploitation, supply chain attacks, watering hole, VPN/RDP  |
 | [`offensive-z-wave`](./offensive-z-wave) | Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (modern) ECDH com |
 | [`openmontage-lottie-bodymovin`](./openmontage-lottie-bodymovin) | Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects |
 | [`partspec`](./partspec) | Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, FreeCAD, and SolidC |
 | [`paywalls`](./paywalls) | When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgr |
 | [`photopea-embedded-editor`](./photopea-embedded-editor) | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and the full Photoshop-compatible API. |
+| [`product-capability`](./product-capability) | Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and un |
 | [`proxy-misconfig`](./proxy-misconfig) | Reverse proxy misconfigurations — nginx alias traversal, Apache mod_rewrite SSRF, Spring Boot Actuator exposure, Tomcat manager, IIS short-name disclosure. |
 | [`react-native-architecture`](./react-native-architecture) | Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture. |
+| [`react-native-patterns`](./react-native-patterns) | React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant list |
 | [`react-native-skills`](./react-native-skills) | Use when working with react-native-skills tasks or workflows |
 | [`redock-mobile-workflow`](./redock-mobile-workflow) | Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan. |
 | [`revit-files`](./revit-files) | Use when working with Revit files, .rvt, .rte, .rfa, .rft, templates and libraries, opening documents, save, print and export limits in guarded runs, e.g. "open |

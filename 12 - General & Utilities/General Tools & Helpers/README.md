@@ -4,10 +4,10 @@
 
 **12 - General & Utilities**
 
-![Skills](https://img.shields.io/badge/Skills-395-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-404-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [12 - General & Utilities](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [12 - General & Utilities](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -58,6 +58,7 @@
 | [`capture-edit`](./capture-edit) | >- |
 | [`capture-screenshot`](./capture-screenshot) | >- |
 | [`capture-share`](./capture-share) | >- |
+| [`change-impact`](./change-impact) | >- |
 | [`chaos-experiment`](./chaos-experiment) | ../../../commands/chaos-experiment.md |
 | [`chat-widget`](./chat-widget) | Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use when the user wants live chat, customer sup |
 | [`check-pr`](./check-pr) | > |
@@ -78,6 +79,7 @@
 | [`conductor-status`](./conductor-status) | Display project status, active tracks, and next actions |
 | [`conductor-validator`](./conductor-validator) | Validates Conductor project artifacts for completeness, |
 | [`content-gap-finder`](./content-gap-finder) | Content Gap Finder. Use when working with existing content inventory and audience goal. |
+| [`content-hash-cache-pattern`](./content-hash-cache-pattern) | Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation. Use when repeated fil |
 | [`content-length-comparator`](./content-length-comparator) | Content Length Comparator. Use when working with two or more labeled text samples. |
 | [`create-app`](./create-app) | Use when the user wants to create or scaffold a new Twenty app |
 | [`create-connector`](./create-connector) | >- |
@@ -181,6 +183,7 @@
 | [`haskell-pro`](./haskell-pro) | Expert Haskell engineer specializing in advanced type systems, pure |
 | [`heygen`](./heygen) | / |
 | [`holographic-ui`](./holographic-ui) | Web and App implementation guide for Holographic UI. Trigger when user wants light-based appearance, projected interfaces, and transparent floating elements. |
+| [`homelab-pihole-dns`](./homelab-pihole-dns) | Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home netwo |
 | [`hreflang-tag-generator`](./hreflang-tag-generator) | Hreflang Tag Generator. Use when working with equivalent page URLs mapped to language and optional region. |
 | [`humanizer`](./humanizer) | / |
 | [`hunt-ato`](./hunt-ato) | Hunt account takeover taxonomy |
@@ -241,11 +244,14 @@
 | [`media-use`](./media-use) | Resolve and prepare licensed media, voice, music, captions and sound for HyperFrames with explicit provider and cost boundaries. |
 | [`mem-search`](./mem-search) | >- |
 | [`mem-setup`](./mem-setup) | > |
+| [`messages-ops`](./messages-ops) | Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying,  |
 | [`meta-description-writer`](./meta-description-writer) | Meta Description Writer. Use when working with page content or factual summary. |
 | [`meteora-dlmm-pool-screening`](./meteora-dlmm-pool-screening) | > |
 | [`mid-engagement-ir-detection`](./mid-engagement-ir-detection) | Methodology for detecting client SOC patches, attacker activity, and |
 | [`migrate-module`](./migrate-module) | >- |
 | [`modernize`](./modernize) | Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack) |
+| [`module-governance`](./module-governance) | >- |
+| [`module-regression`](./module-regression) | >- |
 | [`molykit`](./molykit) | / |
 | [`monochromatic-ui`](./monochromatic-ui) | Web and App implementation guide for Monochromatic UI. Trigger when user wants a single-color palette, high elegance, and strict color discipline. |
 | [`monopoly`](./monopoly) | > |
@@ -254,6 +260,7 @@
 | [`music-for-robots`](./music-for-robots) | >- |
 | [`naming-analyzer`](./naming-analyzer) | Suggest better variable, function, and class names based on context and conventions. |
 | [`neo-brutalism`](./neo-brutalism) | Web and App implementation guide for Neo-Brutalism. Trigger when user wants thick borders, hard shadows, bright colors, and a playful yet structured look. |
+| [`network-bgp-diagnostics`](./network-bgp-diagnostics) | Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence collection. Use when a BG |
 | [`neumorphism`](./neumorphism) | Web and App implementation guide for Neumorphism (Soft UI). Trigger when user wants soft shadows, extruded appearance, and light source simulation. |
 | [`nexrad-product-access`](./nexrad-product-access) | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive volumes, real-time chunks, or supported Lev |
 | [`nft-standards`](./nft-standards) | Master ERC-721 and ERC-1155 NFT standards, metadata best practices, and advanced NFT features. |
@@ -323,6 +330,7 @@
 | [`rehabilitation-analyzer`](./rehabilitation-analyzer) | 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议 |
 | [`repo-recap`](./repo-recap) | Generate a comprehensive repo recap (PRs, issues, releases) for sharing with team. Pass "en" or "fr" as argument for language (default fr). |
 | [`research`](./research) | Use for any research request that doesn't clearly match a research specialist ('research X', 'look into Y'). Routes with classifier.py to pulse, grants, litrevi |
+| [`research-ops`](./research-ops) | Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation built from current pub |
 | [`retro`](./retro) | ../../../commands/retro.md |
 | [`revitlookup-winget-publishing`](./revitlookup-winget-publishing) | > |
 | [`rice`](./rice) | ../../../commands/rice.md |
@@ -357,6 +365,7 @@
 | [`speckit-updater`](./speckit-updater) | SpecKit Safe Update |
 | [`ssl-tls-management`](./ssl-tls-management) | Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure |
 | [`stellar-multisig-threshold-coordinator`](./stellar-multisig-threshold-coordinator) | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for Stellar. |
+| [`strategic-compact`](./strategic-compact) | Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. Use when a session is app |
 | [`support-replies`](./support-replies) | Drafts a reply to a Heron Press support conversation. Use when asked to "draft a support reply", "answer this customer", or "how should we respond to this ticke |
 | [`syncbook-discovery`](./syncbook-discovery) | Find reciprocal collaborators on Syncbook or prepare a private profile draft for human review using only explicitly supplied task facts. |
 | [`systemd-services`](./systemd-services) | Create and manage systemd services and timers. Configure service dependencies |

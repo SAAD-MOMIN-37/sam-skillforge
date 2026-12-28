@@ -4,10 +4,10 @@
 
 **06 - Security & Auditing**
 
-![Skills](https://img.shields.io/badge/Skills-93-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-96-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -100,11 +100,14 @@
 | [`nidooffice`](./nidooffice) | Create, read, audit, convert and edit local DOCX, XLSX, PPTX and PDF files via NidoOffice CLI and MCP without cloud uploads. |
 | [`pre-release-review`](./pre-release-review) | Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers. |
 | [`production-audit`](./production-audit) | Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe idempotency, mobile UX, and deployment health. |
+| [`quarkus-security`](./quarkus-security) | Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks, Bean Validation and custom validators, pa |
+| [`quarkus-verification`](./quarkus-verification) | Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverage, OWASP dependency and container security  |
 | [`rds-pg14-audit`](./rds-pg14-audit) | Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. Use when asked what staying on RDS PostgreSQ |
 | [`regression-hunting`](./regression-hunting) | Use when re-testing a target you've hunted before, on a retainer/continuous-scope program, or any time the question is "what changed since last time?" rather th |
 | [`secrets-management`](./secrets-management) | Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools. |
 | [`secrets-vault-manager`](./secrets-vault-manager) | Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access. Generates config wi |
 | [`security-checklist`](./security-checklist) | Review a scoped architecture against evidence-based network, identity, data, secrets, dependency and incident-response controls. |
+| [`security-review`](./security-review) | Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API endpoints, or implementing payment and sen |
 | [`senior-secops`](./senior-secops) | Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PCI-DSS, HIPAA and GDPR checks. Use whenever  |
 | [`shift-brief`](./shift-brief) | Packages a local sub-task for a collaborator (usually someone who also works with an AI coding agent) as a self-contained bundle. Traces every file the task nee |
 | [`soloknuckle`](./soloknuckle) | Run Soloknuckle hygiene checks to find leaked secrets, risky code patterns, and missing quality gates in staged changes before push. |

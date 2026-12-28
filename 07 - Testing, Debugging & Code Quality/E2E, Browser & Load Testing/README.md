@@ -4,10 +4,10 @@
 
 **07 - Testing, Debugging & Code Quality**
 
-![Skills](https://img.shields.io/badge/Skills-396-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-416-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [07 - Testing, Debugging & Code Quality](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [07 - Testing, Debugging & Code Quality](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -49,6 +49,7 @@
 | [`acp-feed-lint`](./acp-feed-lint) | Lint an ACP product feed before uploading it. |
 | [`add-webcodecs-bug`](./add-webcodecs-bug) | Add a browser WebCodecs bug to the Remotion Mediabunny WebCodecs bugs docs page. Use when given a Chromium, WebKit, or Firefox issue URL that should be tracked  |
 | [`agent-orchestration-multi-agent-optimize`](./agent-orchestration-multi-agent-optimize) | Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput,  |
+| [`agent-runtime-gateway-smoke-test`](./agent-runtime-gateway-smoke-test) | Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore the original app connection. |
 | [`agentic-awesome-skills-acp-feed-lint`](./agentic-awesome-skills-acp-feed-lint) | Lint an ACP product feed before uploading it. |
 | [`agentic-awesome-skills-agent-orchestration-multi-agent-optimize`](./agentic-awesome-skills-agent-orchestration-multi-agent-optimize) | Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput,  |
 | [`agentic-awesome-skills-ai-prompt-regression-testing`](./agentic-awesome-skills-ai-prompt-regression-testing) | Use when comparing prompt changes against a fixed evaluation set: record actual model settings, required checks, missing results, judge limitations and case-lev |
@@ -150,6 +151,7 @@
 | [`agentic-awesome-skills-xdg-mime-default-handler-resolution-testing`](./agentic-awesome-skills-xdg-mime-default-handler-resolution-testing) | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs. |
 | [`agentic-awesome-skills-zipai-optimizer`](./agentic-awesome-skills-zipai-optimizer) | Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based inspection, and minified JSON payloads. |
 | [`ai-prompt-regression-testing`](./ai-prompt-regression-testing) | Use when comparing prompt changes against a fixed evaluation set: record actual model settings, required checks, missing results, judge limitations and case-lev |
+| [`ai-regression-testing`](./ai-regression-testing) | Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns t |
 | [`api-contract-testing`](./api-contract-testing) | Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regressions and client integration failures. |
 | [`api-fuzzing-bug-bounty`](./api-fuzzing-bug-bounty) | Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during bug bounty hunting and penetration testing engagements. Covers vulnerability di |
 | [`api-test-suite-builder`](./api-test-suite-builder) | Use when asked to write API, integration or contract tests for REST endpoints. Builds the suite from the routes: happy paths, auth, validation errors and edge c |
@@ -204,7 +206,9 @@
 | [`coolify-infer-conventions`](./coolify-infer-conventions) | Use this skill to analyze how a Laravel application is actually written and record its conventions as shared rules. Trigger when the user wants to detect, infer |
 | [`coolify-livewire-development`](./coolify-livewire-development) | Use for any task or question involving Livewire. Activate if user mentions Livewire, wire: directives, or Livewire-specific concepts like wire:model, wire:click |
 | [`coolify-testing-best-practices`](./coolify-testing-best-practices) | Laravel test design and review. Use when selecting coverage, naming or structuring tests, choosing assertions or test data, isolating dependencies, testing HTTP |
+| [`cpp-testing`](./cpp-testing) | Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers. |
 | [`csharp-pro`](./csharp-pro) | Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applications, implements enterprise patterns, and en |
+| [`csharp-testing`](./csharp-testing) | C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practices. Use when writing or reviewing xUnit |
 | [`cucumber-skill`](./cucumber-skill) | Generates Cucumber BDD tests with Gherkin feature files and step definitions in Java, JavaScript, or Ruby. Use when user mentions "Cucumber", "Gherkin", "Featur |
 | [`cypress-skill`](./cypress-skill) | Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports local execution and TestMu AI cloud. Use when the user asks to  |
 | [`debug-with-playwright`](./debug-with-playwright) | Debug E2E tests by taking screenshots at key points to visually inspect application state. |
@@ -217,12 +221,15 @@
 | [`derive-tests`](./derive-tests) | What should we test'' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. |
 | [`developing-with-streamlit`](./developing-with-streamlit) | Use for ALL Streamlit tasks: creating, editing, debugging, beautifying, styling, theming, optimizing, or deploying Streamlit apps. Also custom components, st.co |
 | [`discovering-make-commands`](./discovering-make-commands) | Lists available make commands for Streamlit development. Use for build, test, lint, or format tasks. |
+| [`django-tdd`](./django-tdd) | Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs. Use when writing Django o |
 | [`dossier`](./dossier) | Use for diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due diligence on Y'). Tests the user's stated  |
 | [`dynamo-unit-testing`](./dynamo-unit-testing) | Write comprehensive NUnit tests for the Dynamo codebase following Dynamo testing patterns, conventions, and architectural constraints. Use this skill when writi |
 | [`dynamo-webview-component-scaffold`](./dynamo-webview-component-scaffold) | Scaffolds a new Dynamo package repo that hosts a view extension with a WebView2-embedded React frontend. Use when setting up a new repo following the Switchboar |
 | [`e2e-rebase`](./e2e-rebase) | Rebase E2E test snapshots based on failed tests from the PR comments. |
 | [`e2e-testing`](./e2e-testing) | End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/CD integration. |
 | [`e2e-testing-patterns`](./e2e-testing-patterns) | Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch regressions before users do. |
+| [`ecc-e2e-testing`](./ecc-e2e-testing) | Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use when writing Playwrigh |
+| [`ecc-tdd-workflow`](./ecc-tdd-workflow) | Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across uni |
 | [`effect-smol-test-development`](./effect-smol-test-development) | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. |
 | [`elf-runpath-dependency-resolution-testing`](./elf-runpath-dependency-resolution-testing) | Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper. |
 | [`executive-mentor`](./executive-mentor) | Use when a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or an honest post-mortem. Adversarial thinkin |
@@ -239,8 +246,10 @@
 | [`fixing-streamlit-ci`](./fixing-streamlit-ci) | Analyze and fix failed GitHub Actions CI jobs for the current branch/PR. Use when CI checks fail, PR checks show failures, or you need to diagnose lint/type/tes |
 | [`flash-compare`](./flash-compare) | Compare products before buying: check OEM specs against owner reports, load tests and verified reviews, then keep at most two and reject the rest with one-line  |
 | [`forecast-accuracy-review`](./forecast-accuracy-review) | Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast Value Added against a naive benchmark over a rolling-origin backtest. Use when the user men |
+| [`fsharp-testing`](./fsharp-testing) | F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organization best practices. Use when writing F# te |
 | [`generate`](./generate) | Use when asked to write Playwright or e2e tests for a page, component or feature ('write tests', 'add tests for', 'e2e test'). |
 | [`go-playwright`](./go-playwright) | Expert capability for robust, stealthy, and efficient browser automation using Playwright Go. |
+| [`golang-testing`](./golang-testing) | Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices. Use whe |
 | [`google-cloud-waf-cost-optimization`](./google-cloud-waf-cost-optimization) | Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify |
 | [`grilling`](./grilling) | Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases. |
 | [`gsd-add-tests`](./gsd-add-tests) | Generate tests for a completed phase based on UAT criteria and implementation |
@@ -270,6 +279,7 @@
 | [`k6-load-testing`](./k6-load-testing) | Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyze results, and integrate with CI/CD. |
 | [`keploy-e2e-test`](./keploy-e2e-test) | End-to-end verification of a change to keploy/keploy using keploy's own record/replay against a real sample application. Use whenever the user asks to test a ch |
 | [`lambdatest-agent-skills`](./lambdatest-agent-skills) | Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and cloud testing in 15+ languages. |
+| [`laravel-tdd`](./laravel-tdd) | Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and coverage. Use when writing Laravel test |
 | [`lazarus`](./lazarus) | Lazarus Group (Hidden Cobra, DPRK RGB) adversary-emulation playbook — financially-motivated crypto/DeFi theft and supply-chain intrusion: fake-job social engine |
 | [`ldraw-pivots-and-connections`](./ldraw-pivots-and-connections) | Inspect brick connections and test candidate pivots with fixed-camera images at several angles. |
 | [`livewire-development`](./livewire-development) | Use for any task or question involving Livewire. Activate if user mentions Livewire, wire: directives, or Livewire-specific concepts like wire:model, wire:click |
@@ -294,6 +304,8 @@
 | [`offensive-xxe`](./offensive-xxe) | XML External Entity injection testing checklist: classic XXE, blind XXE (out-of-band), XXE via file upload (SVG/docx), XXE in SOAP/REST, error-based XXE, XInclu |
 | [`openmontage-hyperframes-cli`](./openmontage-hyperframes-cli) | HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout, snapshot, preview, play, render, publis |
 | [`openmontage-playwright-recording`](./openmontage-playwright-recording) | Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include recor |
+| [`orch-change-feature`](./orch-change-feature) | Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to match, review, and ga |
+| [`orch-refine-code`](./orch-refine-code) | Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and gated commit. Use whe |
 | [`packopt`](./packopt) | Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry against the EU PPWR Article 24(1) benchmark. |
 | [`paperclip-build-responsibility-interview`](./paperclip-build-responsibility-interview) | Interview a user in plain domain language with humility to define, calibrate, visualize, and build out Paperclip Responsibilities — connecting Standards, Record |
 | [`passive-deal-screener`](./passive-deal-screener) | Use when a passive investor shares a private deal (syndication, preferred equity, bridge fund, private credit) to screen as an LP. Stress-tests it, computes fee |
@@ -302,6 +314,7 @@
 | [`performance-profiler`](./performance-profiler) | Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before optimizing. Measures before and after with  |
 | [`performance-testing-review-ai-review`](./performance-testing-review-ai-review) | You are an expert AI-powered code review specialist combining automated static analysis, intelligent pattern recognition, and modern DevOps practices. Leverage  |
 | [`performance-testing-review-multi-agent-review`](./performance-testing-review-multi-agent-review) | Use when working with performance testing review multi agent review |
+| [`perl-testing`](./perl-testing) | Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodology. Use when writing Perl tests with Test |
 | [`pkg-config-static-link-closure-testing`](./pkg-config-static-link-closure-testing) | Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure. |
 | [`playwright`](./playwright) | Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) vi |
 | [`playwright-e2e-builder`](./playwright-e2e-builder) | Plan and build comprehensive Playwright E2E test suites with Page Object Model, authentication state persistence, custom fixtures, visual regression, and CI int |
@@ -320,10 +333,13 @@
 | [`pw-init`](./pw-init) | Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init playwright'). |
 | [`pydeseq2`](./pydeseq2) | Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR correction, volcano/MA plots, for RNA-seq ana |
 | [`pytest-skill`](./pytest-skill) | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions "pytest", "conftes |
+| [`python-testing`](./python-testing) | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests — fixtures |
 | [`python-testing-patterns`](./python-testing-patterns) | Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, o |
 | [`qa-test-planner`](./qa-test-planner) | Generate comprehensive test plans, manual test cases, regression test suites, and bug reports for QA engineers. Includes Figma MCP integration for design valida |
+| [`quarkus-tdd`](./quarkus-tdd) | Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo. Use when adding features, fixing bugs, or refactori |
 | [`quinn`](./quinn) | Verifies specified behavior through appropriate tests and truthful coverage reports. |
 | [`raffle-winner-picker`](./raffle-winner-picker) | Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency. |
+| [`react-testing`](./react-testing) | React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between c |
 | [`recon-scope-triage`](./recon-scope-triage) | Triage ASM/recon output for ownership before testing |
 | [`redamon-testing`](./redamon-testing) | > |
 | [`reproduce-bug`](./reproduce-bug) | Reproduce a bug from a Linear ticket with a failing test. Expects the full ticket context (title, description, comments) to be provided as input. |
@@ -333,6 +349,7 @@
 | [`ruby-pro`](./ruby-pro) | Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing framewo |
 | [`runthere`](./runthere) | Run heavy builds, test suites, training or data jobs on another machine the user owns with the runthere CLI, and bring the results back. |
 | [`rust-c-ffi-struct-layout-testing`](./rust-c-ffi-struct-layout-testing) | Compare independently measured C and repr(C) Rust struct size, alignment and named member offsets for one exact target. |
+| [`rust-testing`](./rust-testing) | Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology. Use when w |
 | [`screen-reader-testing`](./screen-reader-testing) | Practical guide to testing web applications with screen readers for comprehensive accessibility validation. |
 | [`selenium-skill`](./selenium-skill) | Generates production-grade Selenium WebDriver automation scripts and tests in Java, Python, JavaScript, C#, Ruby, or PHP. Supports local execution and TestMu AI |
 | [`senior-qa`](./senior-qa) | Write and improve tests for React or Next.js apps: Jest, React Testing Library, MSW mocks, Playwright E2E, coverage gaps. Use whenever the user asks to add test |
@@ -345,6 +362,7 @@
 | [`spec-driven-workflow`](./spec-driven-workflow) | Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). Writes the spec with spec_generator.py, checks it with |
 | [`spec-kit-code-review`](./spec-kit-code-review) | Reviews Spec Kit code changes for consistency with applicable design documents, positive and negative test coverage, regression evidence for bug fixes, and cons |
 | [`specstream-browser-sessions`](./specstream-browser-sessions) | Open, drive and release a hosted SpecStream browser session over CDP (Playwright, Puppeteer) or one REST action at a time, with domain limits and per-second bil |
+| [`springboot-tdd`](./springboot-tdd) | Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring. |
 | [`squirrel`](./squirrel) | Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects project state and adapts its 8-phase pipelin |
 | [`sse-reconnect-replay-testing`](./sse-reconnect-replay-testing) | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally. |
 | [`statistical-analysis`](./statistical-analysis) | Statistical analysis toolkit. Hypothesis tests (t-test, ANOVA, chi-square), regression, correlation, Bayesian stats, power analysis, assumption checks, APA repo |
@@ -371,6 +389,7 @@
 | [`tdd-workflows-tdd-refactor`](./tdd-workflows-tdd-refactor) | Use when working with tdd workflows tdd refactor |
 | [`temporal-python-testing`](./temporal-python-testing) | Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific testing scenarios. |
 | [`test-automator`](./test-automator) | Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with adva |
+| [`test-collaboration`](./test-collaboration) | Inventory and govern a project's test assets. Connect requirements, business rules, risks, bugs, and cross-boundary contracts to stable TEST-IDs and executable  |
 | [`test-detect`](./test-detect) | Auto-detect testing framework and run relevant tests. Identifies Jest, Vitest, Playwright, Cypress, pytest, Go test, and others. Can run all tests, specific fil |
 | [`test-driven-development`](./test-driven-development) | Use when implementing any feature or bugfix, before writing implementation code |
 | [`test-feature`](./test-feature) | End-to-end feature testing — browser QA, API verification, eval tests, or any combination. Covers browser interactions (via agent-browser CLI), Google Workspace |
@@ -414,4 +433,5 @@
 | [`xdg-desktop-id-precedence-testing`](./xdg-desktop-id-precedence-testing) | Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases. |
 | [`xdg-icon-theme-fallback-testing`](./xdg-icon-theme-fallback-testing) | Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon. |
 | [`xdg-mime-default-handler-resolution-testing`](./xdg-mime-default-handler-resolution-testing) | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs. |
+| [`yoruba-localization-testing`](./yoruba-localization-testing) | Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility. |
 | [`zipai-optimizer`](./zipai-optimizer) | Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based inspection, and minified JSON payloads. |

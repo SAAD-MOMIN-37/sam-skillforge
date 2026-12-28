@@ -4,10 +4,10 @@
 
 **10 - Docs, Content & Productivity**
 
-![Skills](https://img.shields.io/badge/Skills-326-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-338-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -106,6 +106,7 @@
 | [`architecture-review`](./architecture-review) | Review repository architecture using Ontoly Software Graph and MCP capabilities. |
 | [`ask-the-docs`](./ask-the-docs) | >- |
 | [`audio-transcriber`](./audio-transcriber) | Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration |
+| [`autonomous-loops`](./autonomous-loops) | Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems. Retained for compatibility |
 | [`blockvectra-docs`](./blockvectra-docs) | Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for source guidance, not blockchain execution. |
 | [`bounty-report`](./bounty-report) | Bug bounty report presentation, reproduction evidence and destination field conventions for HackerOne, Bugcrowd, Immunefi and GitHub Security Advisories. |
 | [`brain-to-docs`](./brain-to-docs) | Interview the user to turn project vision and decisions into README and ADR documentation. |
@@ -168,6 +169,7 @@
 | [`docs-architect`](./docs-architect) | Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce long-form t |
 | [`docs-demo`](./docs-demo) | Add an interactive demo to the Remotion documentation. Use when creating a new <Demo> component for docs pages. |
 | [`docs-generator`](./docs-generator) | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF write-ups, and signature-analysis documentat |
+| [`docs-governance`](./docs-governance) | Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes, and e |
 | [`docs-guard`](./docs-guard) | Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs, tutorials, and documentation sites. |
 | [`docs-search`](./docs-search) | Search auto-generated codebase documentation for function signatures, API docs, class definitions, and code comments. Use when the user asks to "search docs", " |
 | [`document-app`](./document-app) | Document the app'': write or refresh an app''s system docs from its code. ''Are the docs right?'': check mode, which only reports where docs and code disagree. |
@@ -177,6 +179,7 @@
 | [`documentation`](./documentation) | Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing. |
 | [`documentation-and-adrs`](./documentation-and-adrs) | Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that f |
 | [`documentation-generation-doc-generate`](./documentation-generation-doc-generate) | You are a documentation expert specializing in creating comprehensive, maintainable documentation from code. Generate API docs, architecture diagrams, user guid |
+| [`documentation-lookup`](./documentation-lookup) | Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the u |
 | [`documentation-templates`](./documentation-templates) | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. |
 | [`docusign-automation`](./docusign-automation) | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search tools first for current schemas. |
 | [`docx`](./docx) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any  |
@@ -184,6 +187,9 @@
 | [`dsh-deepread`](./dsh-deepread) | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks. |
 | [`dynamo-codebase-patterns`](./dynamo-codebase-patterns) | Discovers and documents non-obvious structural and architectural patterns unique to this codebase. Reviews incoming changes for consistency with established pat |
 | [`dynamo-release-notes`](./dynamo-release-notes) | Curate, sweep, draft, cross-check, and publish the "### {version}" section of the Dynamo GitHub wiki Release-Notes page, starting from the raw ReleaseNotes_{X.Y |
+| [`ecc-architecture-decision-records`](./ecc-architecture-decision-records) | Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README. Use when t |
+| [`ecc-inventory-demand-planning`](./ecc-inventory-demand-planning) | Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point optim |
+| [`ecc-manim-video`](./ecc-manim-video) | Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. |
 | [`edit-the-docs`](./edit-the-docs) | >- |
 | [`editorial-academic-slides`](./editorial-academic-slides) | Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for papers, lab meetings, and course talks. |
 | [`effect-smol-ai-docs`](./effect-smol-ai-docs) | Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage. |
@@ -224,6 +230,7 @@
 | [`langchain-architecture`](./langchain-architecture) | Master the LangChain framework for building sophisticated LLM applications with agents, chains, memory, and tool integration. |
 | [`lightning-architecture-review`](./lightning-architecture-review) | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs. Covers trust models, on-chain foot |
 | [`lightning-channel-factories`](./lightning-channel-factories) | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Deck |
+| [`living-docs-governance`](./living-docs-governance) | Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, status, and history roles, then wiring the ac |
 | [`llm-wiki`](./llm-wiki) | Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when ingesting a paper, article or book into it. Ingests with ingest_ |
 | [`make-pdf`](./make-pdf) | Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack) |
 | [`manim-video`](./manim-video) | Production pipeline for mathematical and technical animations using Manim Community Edition. Creates 3Blue1Brown-style explainer videos, algorithm visualization |
@@ -243,6 +250,7 @@
 | [`n8n-docs-assistant`](./n8n-docs-assistant) | >- |
 | [`named-persona-adversarial-review`](./named-persona-adversarial-review) | Use when a PR has architectural or UX impact, or automated review feels generic, and you want it reviewed through named engineers' documented views (Torvalds, T |
 | [`notebooklm`](./notebooklm) | Interact with Google NotebookLM to query documentation with Gemini's source-grounded answers. Each question opens a fresh browser session, retrieves the answer  |
+| [`nutrient-document-processing`](./nutrient-document-processing) | Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images. Use when conve |
 | [`obsidian-markdown`](./obsidian-markdown) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in  |
 | [`obsidian-skills-obsidian-markdown`](./obsidian-skills-obsidian-markdown) | Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in  |
 | [`offensive-reporting`](./offensive-reporting) | Penetration test and red team report writing methodology. Covers executive summary structuring (risk-led narrative for non-technical readers), technical finding |
@@ -264,6 +272,7 @@
 | [`perplexity`](./perplexity) | Web search and research using Perplexity AI. Use when user says "search", "find", "look up", "ask", "research", or "what's the latest" for generic queries. NOT  |
 | [`photo-slideshow`](./photo-slideshow) | Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”. |
 | [`plan-eng-review`](./plan-eng-review) | Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack) |
+| [`plan-orchestrate`](./plan-orchestrate) | Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the step identifier and |
 | [`planner`](./planner) | Read-only planning and architecture analysis — produce a structured implementation plan with task breakdown, acceptance criteria, sizing, and verification. Alwa |
 | [`planning`](./planning) | Creates and reviews executable implementation plans grounded in repository evidence, with vertical slices, explicit decisions, and verification criteria. Use wh |
 | [`planning-with-files`](./planning-with-files) | Work like Manus: Use persistent markdown files as your \"working memory on disk.\ |
@@ -278,6 +287,7 @@
 | [`presentation-styling`](./presentation-styling) | Knowledge about CSS classes, component patterns, and syntax highlighting in the presentation |
 | [`presentation-video`](./presentation-video) | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”. |
 | [`publish-app`](./publish-app) | Use when the user wants to prepare or verify a Twenty app for npm or marketplace publication, including README/About copy, package metadata, defineApplication m |
+| [`pytorch-patterns`](./pytorch-patterns) | PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading. Us |
 | [`qrx`](./qrx) | Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand f |
 | [`quality-documentation-manager`](./quality-documentation-manager) | Use for QMS document control: numbering, versioning, change control or 21 CFR Part 11 e-signatures. Validates documents with document_validator.py and tracks ve |
 | [`railway-docs`](./railway-docs) | Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how Railway works, or shares a docs.railway.co |
@@ -306,6 +316,7 @@
 | [`source-document-filing`](./source-document-filing) | Source document register: document type and number, party, amount, index key, storage location, retention period and verification. Use for document filing. |
 | [`syllabus`](./syllabus) | Use when the user shares a course syllabus or outline and wants supplementary readings. Groups topics with topic_grouper.py, finds recent peer-reviewed papers a |
 | [`tabretake`](./tabretake) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings. |
+| [`team-builder`](./team-builder) | Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domains, has the user sele |
 | [`tech-matrix`](./tech-matrix) | Reference document for monopoly tech-matrix. |
 | [`tech-writing-proofread`](./tech-writing-proofread) | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized Original → Suggestion  |
 | [`template-library`](./template-library) | Template register: name, type, owning module and department, owner, last updated and content link. Use for document template governance. |
@@ -326,6 +337,7 @@
 | [`verify-document`](./verify-document) | Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a payslip, invoice, bank sta |
 | [`video-content-extractor`](./video-content-extractor) | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped te |
 | [`video-director`](./video-director) | Use whenever the user asks you to make, plan or produce a whole video - a launch teaser, promo, explainer, trailer, social clip or short film - from an idea, a  |
+| [`visa-doc-translate`](./visa-doc-translate) | Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and produce a bilingual P |
 | [`web-to-markdown`](./web-to-markdown) | Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Converts webpage URLs to clean Markdown by c |
 | [`wiki-architect`](./wiki-architect) | You are a documentation architect that produces structured wiki catalogues and onboarding guides from codebases. |
 | [`wiki-builder`](./wiki-builder) | Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs. |

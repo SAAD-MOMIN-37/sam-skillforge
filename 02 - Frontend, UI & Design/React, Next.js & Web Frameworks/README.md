@@ -4,10 +4,10 @@
 
 **02 - Frontend, UI & Design**
 
-![Skills](https://img.shields.io/badge/Skills-181-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-189-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -119,14 +119,18 @@
 | [`design-philosophy`](./design-philosophy) | Visual philosophy and art-direction for frontend. Use when creating high-concept work, campaigns, or when the user asks for a visual philosophy, manifesto, or u |
 | [`design-thinking`](./design-thinking) | Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cross-domain lens from cine |
 | [`design-to-code`](./design-to-code) | Pixel-perfect Figma to React conversion using coderio. Generates production-ready code (TypeScript, Vite, TailwindCSS V4) with high visual fidelity. Features ro |
+| [`ecc-react-patterns`](./ecc-react-patterns) | React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management  |
+| [`frontend-a11y`](./frontend-a11y) | Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support.  |
 | [`frontend-api-integration-patterns`](./frontend-api-integration-patterns) | Production-ready patterns for integrating frontend applications with backend APIs, including race condition handling, request cancellation, retry strategies, er |
 | [`frontend-components`](./frontend-components) | Comprehensive guidance for building user interface components in the Mossback web client. Covers React components, props, state, hooks, context, forms, inputs,  |
 | [`frontend-design`](./frontend-design) | You are a frontend designer-engineer, not a layout generator. |
+| [`frontend-design-direction`](./frontend-design-direction) | Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pag |
 | [`frontend-dev-guidelines`](./frontend-dev-guidelines) | You are a senior frontend engineer operating under strict architectural and performance standards. Use when creating components or pages, adding new features, o |
 | [`frontend-developer`](./frontend-developer) | Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js 15, and modern frontend architecture. |
 | [`frontend-lighthouse`](./frontend-lighthouse) | Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, category floors, median runs, and CI artifacts. |
 | [`frontend-observability`](./frontend-observability) | A portable, framework-agnostic field-side observability system for any React or React Native app. Establishes one typed event taxonomy (canonical event-name con |
 | [`frontend-optimistic-mutations`](./frontend-optimistic-mutations) | A portable, framework-agnostic discipline for the write path of any React or React Native app using a query/cache layer. Codifies the optimistic-update lifecycl |
+| [`frontend-patterns`](./frontend-patterns) | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or reviewing React or Nex |
 | [`frontend-to-backend-requirements`](./frontend-to-backend-requirements) | Document frontend data needs for backend developers. Use when frontend needs to communicate API requirements to backend, or user says 'backend requirements', 'w |
 | [`frontend-ui-engineering`](./frontend-ui-engineering) | Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or whe |
 | [`ghost-record`](./ghost-record) | Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user explicitly invokes ghost-record. |
@@ -152,6 +156,8 @@
 | [`nextjs-app-router-patterns`](./nextjs-app-router-patterns) | Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-stack React development. |
 | [`nextjs-best-practices`](./nextjs-best-practices) | Next.js App Router principles. Server Components, data fetching, routing patterns. |
 | [`nextjs-supabase-auth`](./nextjs-supabase-auth) | Expert integration of Supabase Auth with Next.js App Router |
+| [`nextjs-turbopack`](./nextjs-turbopack) | Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middlew |
+| [`nuxt4-patterns`](./nuxt4-patterns) | Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. Use when building o |
 | [`openmontage-tailwind-design-system`](./openmontage-tailwind-design-system) | Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implemen |
 | [`openmontage-vercel-react-best-practices`](./openmontage-vercel-react-best-practices) | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js c |
 | [`papermark-frontend-design`](./papermark-frontend-design) | Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts,  |
@@ -197,6 +203,8 @@
 | [`trtc-chat`](./trtc-chat) | Chat (IM) integration domain skill for Vue 3 Web: full/direct chat integration (Path A/B/C/D), customization and troubleshooting. Entered via the root trtc disp |
 | [`ui-components`](./ui-components) | UI component and styling guidelines using Shadcn UI, Radix UI, and Tailwind |
 | [`ui-shadcn`](./ui-shadcn) | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, c |
+| [`ui-to-vue`](./ui-to-vue) | Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus, or Ant Design Vue. |
 | [`vercel-react-best-practices`](./vercel-react-best-practices) | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js c |
+| [`vue-patterns`](./vue-patterns) | Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nuxt SSR patterns. Acti |
 | [`weaviate-cookbooks`](./weaviate-cookbooks) | Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF search, async clients, and frontends. |
 | [`web-artifacts-builder`](./web-artifacts-builder) | To build powerful frontend claude.ai artifacts, follow these steps: |

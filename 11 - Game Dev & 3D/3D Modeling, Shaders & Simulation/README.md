@@ -4,10 +4,10 @@
 
 **11 - Game Dev & 3D**
 
-![Skills](https://img.shields.io/badge/Skills-343-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-346-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -260,6 +260,7 @@
 | [`blender-meshy-3d`](./blender-meshy-3d) | Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image |
 | [`blender-minimalist-style`](./blender-minimalist-style) | Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space. |
 | [`blender-modeler`](./blender-modeler) | Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, clea |
+| [`blender-motion-state-inspection`](./blender-motion-state-inspection) | Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not  |
 | [`blender-neon-retrofuturism`](./blender-neon-retrofuturism) | Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes. |
 | [`blender-noir-style`](./blender-noir-style) | Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading. |
 | [`blender-painterly-style`](./blender-painterly-style) | Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting. |
@@ -353,6 +354,8 @@
 | [`spline-3d-integration`](./spline-3d-integration) | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API. |
 | [`steam-publish`](./steam-publish) | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and C |
 | [`style-sampling`](./style-sampling) | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person |
+| [`taste-application`](./taste-application) | Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on fal, grade with the |
+| [`taste-distillation`](./taste-distillation) | Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend ove |
 | [`teardown-teardown`](./teardown-teardown) | Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one offline HTML page peop |
 | [`threejs-shaders`](./threejs-shaders) | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or ext |
 | [`tower-defense`](./tower-defense) | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a  |

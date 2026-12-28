@@ -4,10 +4,10 @@
 
 **01 - AI, Agents & LLMs**
 
-![Skills](https://img.shields.io/badge/Skills-345-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-349-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -265,6 +265,8 @@
 | [`container-scanning`](./container-scanning) | Scan container images for vulnerabilities using Trivy, Grype, and cloud-native |
 | [`content-humanizer`](./content-humanizer) | Make a draft sound less like AI: fix generic, robotic text with rhythm, specifics, personality and brand voice. Use whenever the user says copy sounds like Chat |
 | [`earllm-build`](./earllm-build) | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pipeline. |
+| [`ecc-council`](./ecc-council) | Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement be |
+| [`ecc-ecc-council`](./ecc-ecc-council) | Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need structured disagreement be |
 | [`effect-smol-ci-maintenance`](./effect-smol-ci-maintenance) | Review or update Effect GitHub Actions with a job-by-job trigger, revision, permission and artifact trust inventory. |
 | [`effective-agent-skills`](./effective-agent-skills) | Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes. |
 | [`elevenlabs`](./elevenlabs) | Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generat |
@@ -283,6 +285,7 @@
 | [`gsd-settings`](./gsd-settings) | Configure GSD workflow toggles and model profile |
 | [`gsd-thing`](./gsd-thing) | The same workflow, registered as a skill. |
 | [`gstack-codex`](./gstack-codex) | OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack) |
+| [`hermes-imports`](./hermes-imports) | Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Hermes workflow for public ECC reuse without  |
 | [`hosted-agents-v2-py`](./hosted-agents-v2-py) | Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefinition. Use when creating container-based agents in Azure AI Foundry. |
 | [`hugging-face-vision-trainer`](./hugging-face-vision-trainer) | Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet,  |
 | [`huggingface-best`](./huggingface-best) | Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to use, or wants to compare models by benchmark |
@@ -340,6 +343,7 @@
 | [`skeleton-first`](./skeleton-first) | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget. |
 | [`skill-development`](./skill-development) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e |
 | [`skill-issue`](./skill-issue) | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one sile |
+| [`skill-scout`](./skill-scout) | Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants to create, build, fork, or find a skill f |
 | [`skill-skill`](./skill-skill) | Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 he |
 | [`skills-skill-creator`](./skills-skill-creator) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e |
 | [`skyvern-browser-automation`](./skyvern-browser-automation) | AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials, and build reusable workflows. |

@@ -4,10 +4,10 @@
 
 **01 - AI, Agents & LLMs**
 
-![Skills](https://img.shields.io/badge/Skills-496-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-515-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -24,11 +24,13 @@
 | [`add-runner-eval`](./add-runner-eval) | Add or extend a Paperclip Runner protocol evaluation definition, roster, assertion, or report fixture with provenance and narrow validation. |
 | [`advanced-evaluation`](./advanced-evaluation) | This skill should be used when the user asks to "implement LLM-as-judge", "compare model outputs", "create evaluation rubrics", "mitigate evaluation bias", or m |
 | [`aegisops-ai`](./aegisops-ai) | Autonomous DevSecOps & FinOps Guardrails. Orchestrates Gemini 3 Flash to audit Linux Kernel patches, Terraform cost drifts, and K8s compliance. |
+| [`agent-eval`](./agent-eval) | Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics. Use when choosin |
 | [`agent-evals`](./agent-evals) | Build automated evaluation suites for AI agents using golden datasets, |
 | [`agent-evaluation`](./agent-evaluation) | Testing and benchmarking LLM agents including behavioral testing, |
 | [`agent-instructions`](./agent-instructions) | Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it appl |
 | [`agent-orchestration-improve-agent`](./agent-orchestration-improve-agent) | Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration. |
 | [`agent-regression-evals`](./agent-regression-evals) | Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs repeated trials, gates candidate vs baseline with pa |
+| [`agent-self-evaluation`](./agent-self-evaluation) | Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, actionability, conciseness — with concre |
 | [`agent-skills-agents-md`](./agent-skills-agents-md) | Audits and edits agent instruction files, verifies repository commands, and migrates repositories to AGENTS.md as the single shared source. Use when asked to "i |
 | [`agent-sources`](./agent-sources) | Guides ccusage agent source formats. Use when checking where an agent stores its logs, how raw records map to tokens and models, how precomputed costs interact  |
 | [`agentflow`](./agentflow) | Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, determini |
@@ -206,9 +208,11 @@
 | [`agentic-awesome-skills-weather-model-run-discovery`](./agentic-awesome-skills-weather-model-run-discovery) | Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads. |
 | [`agentic-awesome-skills-yann-lecun-debate`](./agentic-awesome-skills-yann-lecun-debate) | Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detalhadas aos LLMs, rivalidades intelectuais (LeCun vs Hinton, Sutskever, Russell, Yudko |
 | [`agentic-awesome-skills-yann-lecun-tecnico`](./agentic-awesome-skills-yann-lecun-tecnico) | Sub-skill técnica de Yann LeCun. Cobre CNNs, LeNet, backpropagation, JEPA (I-JEPA, V-JEPA, MC-JEPA), AMI (Advanced Machinery of Intelligence), Self-Supervised L |
+| [`agentic-engineering`](./agentic-engineering) | Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when planning or executing engineering work that age |
 | [`agents-md`](./agents-md) | This skill should be used when the user asks to "create AGENTS.md", "update AGENTS.md", "maintain agent docs", "set up CLAUDE.md", or needs to keep agent instru |
 | [`agentsvc`](./agentsvc) | Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) paid per call in USDC via x402 or a prepaid c |
 | [`ai-agent-evaluation-benchmarking`](./ai-agent-evaluation-benchmarking) | Autonomous AI agent benchmark evaluation register: task completion rates, planning accuracy, tool invocation precision, and cost benchmarks. |
+| [`ai-first-engineering`](./ai-first-engineering) | Engineering operating model for teams where AI agents generate a large share of implementation output. Use when setting team process, review gates, or ownership |
 | [`ai-md`](./ai-md) | Convert human-written CLAUDE.md into AI-native structured-label format. Battle-tested across 4 models. Same rules, fewer tokens, higher compliance. |
 | [`ai-pipeline-orchestration`](./ai-pipeline-orchestration) | Orchestrate AI/ML pipelines for data ingestion, model training, batch |
 | [`ai-release-hunter`](./ai-release-hunter) | Daily digest of AI releases from Anthropic, Meta, Vercel Labs, OpenAI and Google GitHub repos, the Claude Cowork changelog, the claude.dev blog and Hacker News, |
@@ -357,6 +361,10 @@
 | [`cocomem`](./cocomem) | Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on this machine with the cocomem CLI: earlier instructions, fixes, |
 | [`collab-proof`](./collab-proof) | Use for /collab-proof or a session retrospective on what Claude contributed versus what the user drove. Builds an evidence-backed split of the session's decisio |
 | [`compare-ai-chats`](./compare-ai-chats) | Compare the same prompt and files across signed-in AI web chats with OpenCLI, or check saved answers offline. Use for browser-level comparisons, not direct mode |
+| [`configure-ecc`](./configure-ecc) | Run the conversational ECC setup wizard inside the current harness: inventory the install, collect scope (user/project/local) and hook mode (off/minimal/standar |
+| [`continuous-agent-loop`](./continuous-agent-loop) | Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls. Use when running an agent loop that must self-check, gate on ev |
+| [`cost-aware-llm-pipeline`](./cost-aware-llm-pipeline) | Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching. Use when LLM spend needs to c |
+| [`council-multi-model`](./council-multi-model) | Add one optional external Codex critique after the existing council has produced a decision draft. Use when an ambiguous, high-consequence decision would benefi |
 | [`create-agent-builder-eval`](./create-agent-builder-eval) | >- |
 | [`create-agent-runtime-eval`](./create-agent-runtime-eval) | >- |
 | [`create-instance-ai-eval`](./create-instance-ai-eval) | >- |
@@ -379,15 +387,18 @@
 | [`energy-procurement`](./energy-procurement) | Codified expertise for electricity and gas procurement, tariff optimisation, demand charge management, renewable PPA evaluation, and multi-facility energy cost  |
 | [`eval`](./eval) | Rank finished AgentHub agents by metric or judge. Use when asked which agent won. |
 | [`eval-genius`](./eval-genius) | >- |
+| [`eval-harness`](./eval-harness) | Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based, model-based, rule, |
 | [`evaluation-bigcode-evaluation-harness`](./evaluation-bigcode-evaluation-harness) | Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when benchmarking code models, comparing coding  |
 | [`evaluation-lm-evaluation-harness`](./evaluation-lm-evaluation-harness) | Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting  |
 | [`evaluation-nemo-evaluator`](./evaluation-nemo-evaluator) | Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval, GSM8K, safety, VLM) with multi-backend execution. Use when needing scalable evaluatio |
+| [`evm-token-decimals`](./evm-token-decimals) | Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-token precision drift, and safe normalizatio |
 | [`feedback-mastery`](./feedback-mastery) | Navigate difficult conversations and deliver constructive feedback using structured frameworks. Covers the Preparation-Delivery-Follow-up model and Situation-Be |
 | [`fine-tuning-axolotl`](./fine-tuning-axolotl) | Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA, DPO/KTO/ORPO/GRPO, multimodal support |
 | [`fine-tuning-llama-factory`](./fine-tuning-llama-factory) | Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+ models, 2/3/4/5/6/8-bit QLoRA, multimodal support |
 | [`finetune-llm`](./finetune-llm) | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutr |
 | [`folder-specific-claude-and-agents-md`](./folder-specific-claude-and-agents-md) | Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working in that area. |
 | [`forecast-models`](./forecast-models) | Guidance for the demand forecasting models that predict parcel volume per depot for the Mossback capacity planner. Covers model training, model features, featur |
+| [`foundation-models-on-device`](./foundation-models-on-device) | Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+. Use wh |
 | [`gemini-agents`](./gemini-agents) | Ask Gemini'', ''have Gemini build or review this'': Google''s Antigravity CLI as a partner. It may break Google''s terms on a consumer plan, so the user agrees  |
 | [`gemini-deep-research`](./gemini-deep-research) | Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report for market analysis or  |
 | [`gemini-omni`](./gemini-omni) | / |
@@ -415,6 +426,7 @@
 | [`idea-evaluator-pro`](./idea-evaluator-pro) | The Pro Agent persona for idea evaluation. Logically supports an idea, arguing for its market fit, feasibility, and potential. |
 | [`inference-serving-tensorrt-llm`](./inference-serving-tensorrt-llm) | Optimizes LLM inference with NVIDIA TensorRT for maximum throughput and lowest latency. Use for production deployment on NVIDIA GPUs (A100/H100), when you need  |
 | [`inspect-ai-regression-check`](./inspect-ai-regression-check) | Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally  |
+| [`ito-training`](./ito-training) | Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed t |
 | [`job-description-analyzer`](./job-description-analyzer) | Analyze job postings, calculate match scores, identify gaps, and create an application strategy. Use when the user shares a job description or asks to evaluate  |
 | [`jwt`](./jwt) | JSON Web Token attacks — algorithm confusion (alg=none, HS256↔RS256), kid header injection, JWKS spoofing, weak HMAC secret cracking, signature stripping. |
 | [`kernel-prompt`](./kernel-prompt) | Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, then returns only the prompt; never performs the task. |
@@ -458,8 +470,10 @@
 | [`post-training-simpo`](./post-training-simpo) | Simple Preference Optimization for LLM alignment. Reference-free alternative to DPO with better performance (+6.4 points on AlpacaEval 2.0). No reference model  |
 | [`post-training-trl-fine-tuning`](./post-training-trl-fine-tuning) | Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward optimization, and reward mo |
 | [`post-training-verl`](./post-training-verl) | Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing RLHF, GRPO, PPO, or other RL algorithms fo |
+| [`prediction-market-oracle-research`](./prediction-market-oracle-research) | Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision intelligence. Use for source-grounded ana |
 | [`product-engineering-retro`](./product-engineering-retro) | Build a session''s learnings into the setup: its friction, what went wrong and why, then an improved instruction, route, hook or script, verified, or ''no setup |
 | [`prompt-caching`](./prompt-caching) | Caching strategies for LLM prompts including Anthropic prompt |
+| [`prompt-caching-strategy`](./prompt-caching-strategy) | >- |
 | [`prompt-engineer`](./prompt-engineer) | Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Density, RACE, RISE, STAR, SOAP, CLEAR, GROW) |
 | [`prompt-engineer-toolkit`](./prompt-engineer-toolkit) | Use when a marketing team's AI prompts need testing, versioning or governance, before shipping a prompt. A/B tests prompts against cases with prompt_tester.py a |
 | [`prompt-engineering`](./prompt-engineering) | Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or |
@@ -482,13 +496,16 @@
 | [`self-eval`](./self-eval) | Grade finished work honestly on two axes with a devil's-advocate pass against inflation. Use whenever the user asks how well a task went, to rate the work or fo |
 | [`sendblue-notify`](./sendblue-notify) | Text the user's phone when a long-running task, agent turn, or scheduled job finishes — via @sendblue/cli for outbound, optionally wired to a Claude Code Stop h |
 | [`skill-check`](./skill-check) | Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues before users do. |
+| [`skill-comply`](./skill-comply) | Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies b |
 | [`skill-creator`](./skill-creator) | To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming, template application, |
 | [`skill-developer`](./skill-developer) | Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, following Anthropic's official best practices including the 500 |
+| [`skill-host-compat`](./skill-host-compat) | Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR. |
 | [`skill-improver`](./skill-improver) | Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standards. Use when improving a skill with multiple quality issues |
 | [`skill-judge`](./skill-judge) | Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing, or improving SKILL.md files and skill pack |
 | [`skill-scanner`](./skill-scanner) | Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permissions, secret exposure, and supply chain risks. |
 | [`skill-seekers`](./skill-seekers) | -Automatically convert documentation websites, GitHub repositories, and PDFs into Claude AI skills in minutes. |
 | [`skill-share`](./skill-share) | A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery. |
+| [`skill-stocktake`](./skill-stocktake) | Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch eval |
 | [`skill-suggester`](./skill-suggester) | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates |
 | [`skills-web-artifacts-builder`](./skills-web-artifacts-builder) | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for |
 | [`soroban-liquidity-pool`](./soroban-liquidity-pool) | Automated market maker liquidity pool register: constant-product invariant curves, swap fee tiers, and LP token shares for Soroban DeFi. |
@@ -507,6 +524,8 @@
 | [`template`](./template) | Replace with description of the skill and when Claude should use it. |
 | [`template-skill`](./template-skill) | Replace with description of the skill and when Claude should use it. |
 | [`the-ai-panel`](./the-ai-panel) | Review a prose draft with several AI models through the local `theaipanel` CLI: isolated reviewers, one merged plan, and the author accepts or rejects each item |
+| [`token-budget-advisor`](./token-budget-advisor) | Offer a choice of response depth (25%/50%/75%/100%) with token estimates before answering, then answer at that level. Use when the user asks to control response |
+| [`token-card`](./token-card) | Render a token-usage stat card from local Claude Code, Codex, Gemini CLI, and OpenCode session logs and commit it into the repository as a file. Use when someon |
 | [`tokenization-huggingface-tokenizers`](./tokenization-huggingface-tokenizers) | Fast tokenizers optimized for research and production. Rust-based implementation tokenizes 1GB in <20 seconds. Supports BPE, WordPiece, and Unigram algorithms.  |
 | [`tokenwise`](./tokenwise) | Measurement-driven model router for Claude Code. Routes Haiku/Sonnet/Opus per task class, logs every routed task with real $ numbers, and A/B tests cheaper tier |
 | [`trl-training`](./trl-training) | Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training vi |

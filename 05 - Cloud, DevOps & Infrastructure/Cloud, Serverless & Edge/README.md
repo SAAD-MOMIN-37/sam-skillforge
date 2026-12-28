@@ -4,10 +4,10 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-280-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-282-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -236,6 +236,7 @@
 | [`monorepo-navigator`](./monorepo-navigator) | Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move. Maps packages and the dependency gr |
 | [`move-my-stack-to-cloudflare`](./move-my-stack-to-cloudflare) | Audit a project's hosting, databases, storage and third-party services, write a migration plan to Cloudflare (Workers, D1, R2, KV, Durable Objects, Queues, Hype |
 | [`netlify-deploy`](./netlify-deploy) | Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including |
+| [`netmiko-ssh-automation`](./netmiko-ssh-automation) | Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handli |
 | [`noaa-radar-satellite-fetching`](./noaa-radar-satellite-fetching) | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection. |
 | [`offensive-basic-exploitation`](./offensive-basic-exploitation) | Week 5 exploit development curriculum. Foundational exploitation techniques: controlling EIP/RIP, ROP chain construction, ret2libc, shellcode injection, heap sp |
 | [`offensive-shellcode`](./offensive-shellcode) |  |
@@ -293,6 +294,7 @@
 | [`waf-setup`](./waf-setup) | Deploy and tune Web Application Firewalls. Configure rules for OWASP |
 | [`webly`](./webly) | Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts the |
 | [`windows-ad`](./windows-ad) | Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis, NTLM relay, and domain privilege-escalatio |
+| [`windows-desktop-e2e`](./windows-desktop-e2e) | E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. Use when writing E2E tests for a Windows n |
 | [`windows-internals`](./windows-internals) | Defensive Windows internals and driver exposure assessment for owner-authorized systems and disposable research VMs. |
 | [`windows-server`](./windows-server) | Administer Windows Server systems. Manage IIS, Active Directory, and |
 | [`windows-shell-reliability`](./windows-shell-reliability) | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. |

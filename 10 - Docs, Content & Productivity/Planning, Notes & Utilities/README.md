@@ -4,10 +4,10 @@
 
 **10 - Docs, Content & Productivity**
 
-![Skills](https://img.shields.io/badge/Skills-463-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-477-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -153,6 +153,7 @@
 | [`app-lifecycle`](./app-lifecycle) | Planning a SaaS stage, ''what''s next'', ''where are we'', calling a stage done: the detailed path from an idea to production, each stage with its done-when. |
 | [`apple-notes-search`](./apple-notes-search) | Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-notes MCP server. Use when the user wants to find, recall, or |
 | [`ar-resume`](./ar-resume) | Use for /ar-resume, or to continue a paused autoresearch experiment from its branch and results history. |
+| [`article-writing`](./article-writing) | Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand gui |
 | [`assay`](./assay) | Run an explicitly requested QA pass on a local web page with a preprovisioned assay CLI: a real browser drives the controls and reports contradictions. Output i |
 | [`assembly-instructions`](./assembly-instructions) | Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connections into a numbered sequence with inventory checks and exp |
 | [`astra-video-rough-cut-budget-guard`](./astra-video-rough-cut-budget-guard) | Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing  |
@@ -202,13 +203,16 @@
 | [`claude-speed-reader`](./claude-speed-reader) | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting |
 | [`clearprose-editorial`](./clearprose-editorial) | Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original. |
 | [`code-comments`](./code-comments) | Applies the ccusage comment rule when writing, reviewing, or deleting code comments in any repository language, including source files, configuration, workflows |
+| [`competitive-report-structure`](./competitive-report-structure) | Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with landscape map, competitor tiers, benchmarkin |
 | [`complexity-cuts`](./complexity-cuts) | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to math |
 | [`complexity-killer`](./complexity-killer) | / |
 | [`concise-planning`](./concise-planning) | Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist. |
 | [`conductor-new-track`](./conductor-new-track) | Create a new track with specification and phased implementation plan |
 | [`content-calendar`](./content-calendar) | Plan a weekly editorial calendar by mapping company goals to publishable topics, owners, status, and verification notes. |
+| [`contract-first`](./contract-first) | Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI, AsyncAPI, Protocol Buffers, or JSON Schema |
 | [`contract-probe`](./contract-probe) | >- |
 | [`contracts`](./contracts) | Smart contract audit lane — Solidity/EVM pattern scanner, Slither ingestion, Foundry PoC generation, DeFi attack playbooks. |
+| [`cost-tracking`](./cost-tracking) | Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when the user asks about costs, spending, usage |
 | [`countdown-video`](./countdown-video) | Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat. |
 | [`court`](./court) | Put an idea on trial: a prosecutor and a defense Claude argue, 12 juror sub-agents vote independently, and a judge reads the verdict and the changes that would  |
 | [`cover-letter-generator`](./cover-letter-generator) | Create personalized, compelling cover letters from a resume and job description. Use when the user asks for a cover letter, application letter, or motivation le |
@@ -227,6 +231,7 @@
 | [`diary`](./diary) | Unified Diary System: A context-preserving automated logger for multi-project development. |
 | [`distributed-training-deepspeed`](./distributed-training-deepspeed) | Expert guidance for distributed training with DeepSpeed - ZeRO optimization stages, pipeline parallelism, FP16/BF16/FP8, 1-bit Adam, sparse attention |
 | [`domain-comparison-report-tool`](./domain-comparison-report-tool) | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. |
+| [`ecc-videodb`](./ecc-videodb) | Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes wi |
 | [`ecommerce-listing-image-set`](./ecommerce-listing-image-set) | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`eval-plan`](./eval-plan) | Run a private experiment within its approved budget, or check an eval before publishing numbers. Use for: plan an eval, preregister an eval. (gstack) |
 | [`events-activities`](./events-activities) | Event register: type, date and time, venue, organizer, audience, budget against actual cost, RSVP and attendance counts and feedback score. Use for event tracki |
@@ -283,12 +288,14 @@
 | [`gsd-ultraplan-phase`](./gsd-ultraplan-phase) | [BETA] Offload plan phase to Claude Code's ultraplan cloud; review in browser and import back. |
 | [`gsd-workstreams`](./gsd-workstreams) | Manage parallel workstreams — list, create, switch, status, progress, complete, and resume |
 | [`gstack-openclaw-ceo-review`](./gstack-openclaw-ceo-review) | Use when asked to review a plan, challenge a proposal, run a CEO review, poke holes in an approach, think bigger about scope, or decide whether to expand or red |
+| [`homelab-network-setup`](./homelab-network-setup) | Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. Use |
 | [`homepage-video-assets`](./homepage-video-assets) | Use when rendering or replacing Remotion homepage creator strip videos, especially transparent Chrome WebM and Safari MP4 assets hosted on remotion.media. |
 | [`humanless-wait-contract`](./humanless-wait-contract) | Diagnose intermittent Humanless email test timeouts by checking wait ordering, millisecond timestamps and message reuse against an offline fixture. |
 | [`hyperframes-registry`](./hyperframes-registry) | Find and integrate editable HyperFrames blocks and components for video scenes, transitions and effects. |
 | [`hyperframes-reverse-any-video`](./hyperframes-reverse-any-video) | Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original f |
 | [`i18n`](./i18n) | How UI strings are translated with Lingui in apps/web - wrapping strings in Client and Server Components, the locale cookie, catalogs, and adding a language. Us |
 | [`i18n-localization`](./i18n-localization) | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. |
+| [`i18n-sync`](./i18n-sync) | Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages,  |
 | [`idea-os`](./idea-os) | Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non |
 | [`image`](./image) | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, soci |
 | [`image-alt-tag-generator`](./image-alt-tag-generator) | Image Alt Tag Generator. Use when working with image or accurate image description and page context. |
@@ -344,6 +351,7 @@
 | [`multimodal-llava`](./multimodal-llava) | Large Language and Vision Assistant. Enables visual instruction tuning and image-based conversations. Combines CLIP vision encoder with Vicuna/LLaMA language mo |
 | [`multimodal-segment-anything`](./multimodal-segment-anything) | Foundation model for image segmentation with zero-shot transfer. Use when you need to segment any object in images using points, boxes, or masks as prompts, or  |
 | [`multimodal-whisper`](./multimodal-whisper) | OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and language identification. Six model sizes fr |
+| [`nasiko-control-plane`](./nasiko-control-plane) | Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinned qualified version with dry-run preview,  |
 | [`obsidian-bases`](./obsidian-bases) | Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of no |
 | [`obsidian-cli`](./obsidian-cli) | Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsidian plugins and themes from the command line. |
 | [`obsidian-clipper-template-creator`](./obsidian-clipper-template-creator) | Guide for creating templates for the Obsidian Web Clipper. Use when you want to create a new clipping template, understand available variables, or format clippe |
@@ -367,9 +375,11 @@
 | [`openmontage-video-edit`](./openmontage-video-edit) | / |
 | [`openmontage-video-translate`](./openmontage-video-translate) | / |
 | [`openmontage-video-understand`](./openmontage-video-understand) | / |
+| [`operator-approval-loop`](./operator-approval-loop) | Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed decisions, durable delivery claims and r |
 | [`pagespeed-enhancer`](./pagespeed-enhancer) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in str |
 | [`paperclip-converting-plans-to-tasks`](./paperclip-converting-plans-to-tasks) | > |
 | [`party-planning`](./party-planning) | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. |
+| [`perl-patterns`](./perl-patterns) | Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use when writing or reviewing modern Perl 5.36+ c |
 | [`perplexity-search`](./perplexity-search) | Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skill should be used when conducting web sea |
 | [`pika-h3-flex`](./pika-h3-flex) | / |
 | [`pitstop-queue-review`](./pitstop-queue-review) | Check progress on a local Pitstop task queue, distinguish failed work from a waiting handoff, and report what needs attention without advancing the queue. |
@@ -381,6 +391,7 @@
 | [`plan-tune`](./plan-tune) | Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, stop asking me that. (gstack) |
 | [`plan-writing`](./plan-writing) | Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work. |
 | [`planetscale`](./planetscale) | Operate MySQL-compatible databases on PlanetScale with branching workflows, |
+| [`plankton-code-quality`](./plankton-code-quality) | Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks. Use when setting up write- |
 | [`planning-and-task-breakdown`](./planning-and-task-breakdown) | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large  |
 | [`podcast-generation`](./podcast-generation) | Generate real audio narratives from text content using Azure OpenAI's Realtime API. |
 | [`podcast-local-notes`](./podcast-local-notes) | Transcribe podcasts locally with zero-HF_TOKEN diarization, synthesize bilingual structured notes in 8 languages, and export to Obsidian, Notion, Readwise, Anki |
@@ -416,6 +427,7 @@
 | [`seek-and-analyze-video`](./seek-and-analyze-video) | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence |
 | [`senior-pm`](./senior-pm) | Project and portfolio management for multi-workstream programs: plans, status reports, risk registers, capacity, executive reporting. Use whenever the user asks |
 | [`set-mode`](./set-mode) | Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to "set mode", "change mode for this project", "use gs |
+| [`short-video-distribution`](./short-video-distribution) | Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles |
 | [`site-comparison-report-generator`](./site-comparison-report-generator) | Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal. |
 | [`skills-internal-comms`](./skills-internal-comms) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever  |
 | [`smart-contract-upgrade-governance`](./smart-contract-upgrade-governance) | Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum. |
@@ -432,6 +444,7 @@
 | [`talking-avatar-video`](./talking-avatar-video) | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`talking-head`](./talking-head) | Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded video by extracting face frames and speech. |
 | [`task-planning`](./task-planning) | Write or revise a useful Paperclip plan with a clear outcome and verification. Use when a plan is requested or uncertainty needs resolving before execution. |
+| [`tasteforge-video`](./tasteforge-video) | Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML ex |
 | [`team-collaboration-standup-notes`](./team-collaboration-standup-notes) | You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote  |
 | [`textme`](./textme) | Text Claude from your phone — set up the njerschow/textme daemon so inbound iMessages drive a Claude Code session on your laptop, with voice notes, image input, |
 | [`textured-gradients`](./textured-gradients) | Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and legibility checks. |
@@ -457,6 +470,7 @@
 | [`video-download`](./video-download) | / |
 | [`video-downloader`](./video-downloader) | Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats and quality options. |
 | [`video-edit`](./video-edit) | / |
+| [`video-editing`](./video-editing) | AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, E |
 | [`video-report`](./video-report) | Generate a report about a video |
 | [`video-router`](./video-router) | Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins. |
 | [`video-toolkit`](./video-toolkit) | Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, talking heads, and Remotion rendering. |

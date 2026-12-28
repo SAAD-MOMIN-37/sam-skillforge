@@ -4,10 +4,10 @@
 
 **09 - Marketing, SEO, Sales & Business**
 
-![Skills](https://img.shields.io/badge/Skills-271-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-275-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -180,6 +180,7 @@
 | [`docs-as-marketing`](./docs-as-marketing) | Transform documentation into a powerful marketing channel that attracts, converts, and retains developers. This skill covers creating documentation that ranks i |
 | [`doordash-group-orders`](./doordash-group-orders) | Group food ordering through the DoorDash CLI (dd-cli) from a persistent team roster. One request (\"lunch for the team\") fans out into a single merged cart wit |
 | [`dynamo-jira-ticket`](./dynamo-jira-ticket) | Create structured Jira tickets for Dynamo from bug reports, failing tests, or feature requests. Use this skill whenever writing a Jira ticket, triaging a bug, t |
+| [`ecc-market-research`](./ecc-market-research) | Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use wh |
 | [`eli5`](./eli5) | Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on ASD-STE100, a diagram, an interactive HTM |
 | [`etsy-review-research`](./etsy-review-research) | Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product feedback or competitor review analysis. |
 | [`excessive-agency`](./excessive-agency) | Hunt LLM excessive agency (OWASP LLM06:2025) — agentic systems granted too many tools, too broad permissions per tool, or unsupervised authority to act on the u |
@@ -199,6 +200,7 @@
 | [`jira`](./jira) | Use when the user mentions Jira issues (e.g., "PROJ-123"), asks about tickets, wants to create/view/update issues, check sprint status, or manage their Jira wor |
 | [`jira-automation`](./jira-automation) | Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas. |
 | [`jira-expert`](./jira-expert) | Jira setup and queries: JQL, workflows, custom fields, automation, dashboards. Use whenever the user needs a Jira search, filter, dashboard or rule set up, or a |
+| [`jira-integration`](./jira-integration) | Retrieves Jira tickets, analyzes requirements, updates ticket status, adds comments, or transitions issues via MCP or direct REST API patterns. |
 | [`keyword-difficulty-estimator`](./keyword-difficulty-estimator) | Keyword Difficulty Estimator. Use when working with keyword plus supplied SERP or competitor evidence. |
 | [`keyword-gap-finder`](./keyword-gap-finder) | Keyword Gap Finder. Use when working with your keyword set and competitor keyword sets. |
 | [`keyword-share-estimator`](./keyword-share-estimator) | Keyword Share Estimator. Use when working with comparable visibility values for your domain and selected competitors. |
@@ -231,6 +233,7 @@
 | [`offer-appointment`](./offer-appointment) | Offer register: candidate, position, department, employment type, offered salary and currency, offer date and expiry, joining date, probation, approver and sign |
 | [`offer-comparison-analyzer`](./offer-comparison-analyzer) | Compare multiple job offers side-by-side with total compensation analysis. Use when the user has multiple offers and wants to compare salary, equity, benefits,  |
 | [`offers`](./offers) | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarci |
+| [`orch-add-feature`](./orch-add-feature) | Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit — by delegating each phase to the matching EC |
 | [`outdated-advice-check`](./outdated-advice-check) | Check a marketing, design, product or engineering plan for advice that has gone out of date, using dated specialist sources. Use before acting on a plan or publ |
 | [`paperclip-capsules`](./paperclip-capsules) | Generate, implement, or review Paperclip capsule visuals. Use for capsule art, agent capsules, heartbeat status capsules, identicons, capsule banks, or brand-us |
 | [`patcher`](./patcher) | Stage 4 patch generation playbook. Minimal diffs for validated findings with mandatory patch_verify. Load at patcher-agent startup. |
@@ -275,6 +278,7 @@
 | [`startup-financial-modeling`](./startup-financial-modeling) | Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups. |
 | [`startup-it-troubleshooting`](./startup-it-troubleshooting) | Practical IT troubleshooting playbooks for small teams without dedicated |
 | [`startup-metrics-framework`](./startup-metrics-framework) | Comprehensive guide to tracking, calculating, and optimizing key performance metrics for different startup business models from seed through Series A. |
+| [`story-lifecycle`](./story-lifecycle) | Manage a file-based epic → story → sprint development loop without requiring an external project management tool. Creates and tracks epics, breaks them into use |
 | [`subject-line-psychologist`](./subject-line-psychologist) | One sentence - what this skill does and when to invoke it |
 | [`team-composition-analysis`](./team-composition-analysis) | Design optimal team structures, hiring plans, compensation strategies, and equity allocation for early-stage startups from pre-seed through Series A. |
 | [`telegram`](./telegram) | Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhooks, inline keyboards, grupos, canais. Boilerplates Node.js e Python. |

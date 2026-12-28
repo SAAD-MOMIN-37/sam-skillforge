@@ -4,10 +4,10 @@
 
 **08 - Data Science, ML & Research**
 
-![Skills](https://img.shields.io/badge/Skills-237-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-252-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [08 - Data Science, ML & Research](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [08 - Data Science, ML & Research](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -120,11 +120,14 @@
 | [`claude-seo-seo-schema`](./claude-seo-seo-schema) | > |
 | [`claude-skills-medical-device-software`](./claude-skills-medical-device-software) | Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much process  |
 | [`claude-skills-schema-markup`](./claude-skills-schema-markup) | Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup. Validates the markup with schema_validator.py against Google's r |
+| [`clickhouse-io`](./clickhouse-io) | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. Use when writing Cli |
 | [`clinical-decision-support`](./clinical-decision-support) | Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, including patient cohort analyses (biomarker- |
 | [`clinical-reports`](./clinical-reports) | Write comprehensive clinical reports including case reports (CARE guidelines), diagnostic reports (radiology/pathology/lab), clinical trial reports (ICH-E3, SAE |
 | [`clinical-research`](./clinical-research) | Use when designing a prospective clinical study: choosing primary and secondary endpoints, estimating sample size and power, or scoring feasibility before submi |
 | [`clinicaltrials-database`](./clinicaltrials-database) | Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial details by NCT ID, export data, for clinical r |
 | [`cobrapy`](./cobrapy) | Constraint-based metabolic modeling (COBRA). FBA, FVA, gene knockouts, flux sampling, SBML models, for systems biology and metabolic engineering analysis. |
+| [`codehealth-mcp`](./codehealth-mcp) | Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs. Use when reviewing code quali |
+| [`config-health`](./config-health) | Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gaps at startup, with an optional per-tool mod |
 | [`content-research-writer`](./content-research-writer) | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on ea |
 | [`convex`](./convex) | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment. |
 | [`culture-architect`](./culture-architect) | Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats culture as operating behavior, not posters. |
@@ -137,6 +140,7 @@
 | [`dnanexus-integration`](./dnanexus-integration) | DNAnexus cloud genomics platform. Build apps/applets, manage data (upload/download), dxpy Python SDK, run workflows, FASTQ/BAM/VCF, for genomics pipeline develo |
 | [`doordash-allergy-shield`](./doordash-allergy-shield) | Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores a personal/household dietary profile (allergens with severity tiers, diets, dislikes) |
 | [`eas-update-insights`](./eas-update-insights) | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per chan |
+| [`ecc-deep-research`](./ecc-deep-research) | Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize f |
 | [`esm`](./esm) | Comprehensive toolkit for protein language models including ESM3 (generative multimodal protein design across sequence, structure, and function) and ESM C (effi |
 | [`etetoolkit`](./etetoolkit) | Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for p |
 | [`exploratory-data-analysis`](./exploratory-data-analysis) | Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. This skill should be used when analyzing any scientific data  |
@@ -150,6 +154,7 @@
 | [`financial-health`](./financial-health) | ../../../commands/financial-health.md |
 | [`finding-protocol`](./finding-protocol) | Canonical finding schema, evidence references, verification semantics, and report quality. |
 | [`frame-capture`](./frame-capture) | Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP4 by running the page on a virtual clock |
+| [`gateguard`](./gateguard) | PreToolUse fact-forcing gate that denies the first Edit/Write/Bash (including MultiEdit and NotebookEdit) attempt until the agent presents concrete facts (impor |
 | [`general-review-kernel`](./general-review-kernel) | Reconcile calculations, citations and conflicting claims across documents with source locations, evidence checks and a revision-aware review ledger. |
 | [`geniml`](./geniml) | This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspa |
 | [`geo-schema`](./geo-schema) | Schema.org structured data audit and generation optimized for AI discoverability |
@@ -162,6 +167,9 @@
 | [`health`](./health) | Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use for: code health check. (gstack) |
 | [`health-trend-analyzer`](./health-trend-analyzer) | 分析一段时间内健康数据的趋势和模式。关联药物、症状、生命体征、化验结果和其他健康指标的变化。识别令人担忧的趋势、改善情况，并提供数据驱动的洞察。当用户询问健康趋势、模式、随时间的变化或"我的健康状况有什么变化？"时使用。支持多维度分析（体重/BMI、症状、药物依从性、化验结果、情绪睡眠），相关性分析，变化检测，以及交互 |
 | [`health-wellness`](./health-wellness) | Wellbeing check-in register: anonymous flag, department, check-in date, wellbeing score, stress and energy levels, support and resource flags, confidentiality a |
+| [`healthcare-cdss-patterns`](./healthcare-cdss-patterns) | Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), alert severity classi |
+| [`healthcare-emr-patterns`](./healthcare-emr-patterns) | EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation, clinical decision support integration,  |
+| [`healthcare-eval-harness`](./healthcare-eval-harness) | Patient safety evaluation harness for healthcare application deployments. Automated test suites for CDSS accuracy, PHI exposure, clinical workflow integrity, an |
 | [`healthcare-job-search`](./healthcare-job-search) | Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians) and the hourly pay employers post, via CareJobs.Now's free MC |
 | [`hypogenic`](./hypogenic) | Automated hypothesis generation and testing using large language models. Use this skill when generating scientific hypotheses from datasets, combining literatur |
 | [`hypothesis-generation`](./hypothesis-generation) | Generate testable hypotheses. Formulate from observations, design experiments, explore competing explanations, develop predictions, propose mechanisms, for scie |
@@ -187,6 +195,7 @@
 | [`monte-carlo-asset-health`](./monte-carlo-asset-health) | Check the health of a data table/asset using Monte Carlo. Activates on "how is table X", "check health of X", "is X healthy", "status of X", "check on X table", |
 | [`monte-carlo-prevent`](./monte-carlo-prevent) | Surfaces Monte Carlo data observability context (table health, alerts, lineage, blast radius) before SQL/dbt edits. |
 | [`n8n-data-tables-official`](./n8n-data-tables-official) | Use when working with n8n's built-in Data Tables, designing schemas, inserting/updating/upserting rows, deduping, or querying. Triggers on "Data Table", "data t |
+| [`network-interface-health`](./network-interface-health) | Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. Use whe |
 | [`occupational-health-analyzer`](./occupational-health-analyzer) | 分析职业健康数据、识别工作相关健康风险、评估职业健康状况、提供个性化职业健康建议。支持与睡眠、运动、心理健康等其他健康数据的关联分析。 |
 | [`offensive-bluetooth-ble`](./offensive-bluetooth-ble) | Bluetooth Low Energy (BLE) attack methodology — GATT enumeration, characteristic read/write without auth, pairing downgrade (Just Works forced), LE Secure Conne |
 | [`offensive-bluetooth-classic`](./offensive-bluetooth-classic) | Bluetooth Classic (BR/EDR) attack methodology — device discovery, service enumeration via SDP, LMP/L2CAP layer attacks, legacy PIN cracking (BlueBorne / KNOB),  |
@@ -228,8 +237,14 @@
 | [`schema-markup-generator`](./schema-markup-generator) | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, an |
 | [`scientific-brainstorming`](./scientific-brainstorming) | Research ideation partner. Generate hypotheses, explore interdisciplinary connections, challenge assumptions, develop methodologies, identify research gaps, for |
 | [`scientific-critical-thinking`](./scientific-critical-thinking) | Evaluate research rigor. Assess methodology, experimental design, statistical validity, biases, confounding, evidence quality (GRADE, Cochrane ROB), for critica |
+| [`scientific-db-openalex-database`](./scientific-db-openalex-database) | OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs. Use whe |
+| [`scientific-db-pubmed-database`](./scientific-db-pubmed-database) | Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed literature monitori |
+| [`scientific-db-uspto-database`](./scientific-db-uspto-database) | USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs. Use  |
+| [`scientific-pkg-gget`](./scientific-pkg-gget) | gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible bioinformatics evide |
 | [`scientific-schematics`](./scientific-schematics) | Create publication-quality scientific diagrams using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 Pro for quality review. Only regenerates  |
 | [`scientific-slides`](./scientific-slides) | Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations, seminar talks, research presentations,  |
+| [`scientific-thinking-literature-review`](./scientific-thinking-literature-review) | Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citati |
+| [`scientific-thinking-scholar-evaluation`](./scientific-thinking-scholar-evaluation) | Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedb |
 | [`scientific-visualization`](./scientific-visualization) | Create publication figures with matplotlib/seaborn/plotly. Multi-panel layouts, error bars, significance markers, colorblind-safe, export PDF/EPS/TIFF, for jour |
 | [`scientific-writing`](./scientific-writing) | This is the core skill for the deep research and writing tool—combining AI-driven deep research with well-formatted written outputs. Every document produced is  |
 | [`scikit-bio`](./scikit-bio) | Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick  |

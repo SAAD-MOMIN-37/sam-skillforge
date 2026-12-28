@@ -4,10 +4,10 @@
 
 **11 - Game Dev & 3D**
 
-![Skills](https://img.shields.io/badge/Skills-166-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-168-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -139,10 +139,12 @@
 | [`godot-gdscript-patterns`](./godot-gdscript-patterns) | Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learn |
 | [`godot-multiplayer`](./godot-multiplayer) | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test. |
 | [`godot-nodes-scenes`](./godot-nodes-scenes) | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids. |
+| [`godot-patterns`](./godot-patterns) | Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety. Use when writing or revi |
 | [`godot-physics`](./godot-physics) | Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D defa |
 | [`godot-resources`](./godot-resources) | Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading |
 | [`godot-shaders`](./godot-shaders) | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x po |
 | [`godot-signals-groups`](./godot-signals-groups) | Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts. |
+| [`godot-testing`](./godot-testing) | Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands. Use  |
 | [`godot-tilemap`](./godot-tilemap) | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. |
 | [`godot-ui-control`](./godot-ui-control) | Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check. |
 | [`graphify`](./graphify) | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph |

@@ -4,21 +4,22 @@
 
 **04 - Backend, APIs & Databases**
 
-![Skills](https://img.shields.io/badge/Skills-84-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-85-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
 ---
 
 ```powershell
-.\link-skill.ps1 agentic-awesome-skills-api-integration
+.\link-skill.ps1 agent-payment-x402
 ```
 
 | Skill | Description |
 |---|---|
+| [`agent-payment-x402`](./agent-payment-x402) | Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports Base through agentwallet-sdk, X Layer thro |
 | [`agentic-awesome-skills-api-integration`](./agentic-awesome-skills-api-integration) | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. |
 | [`agentic-awesome-skills-carbium-solana-api`](./agentic-awesome-skills-carbium-solana-api) | Use Carbium's Solana mainnet API: JSON-RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and swap quotes that return unsigned transactions. Use when an app reads  |
 | [`agentic-awesome-skills-codebase-to-wordpress-converter`](./agentic-awesome-skills-codebase-to-wordpress-converter) | Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme. |

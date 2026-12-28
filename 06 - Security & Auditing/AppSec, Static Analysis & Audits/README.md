@@ -4,10 +4,10 @@
 
 **06 - Security & Auditing**
 
-![Skills](https://img.shields.io/badge/Skills-637-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-662-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -32,6 +32,7 @@
 | [`ad`](./ad) | Active Directory attack lane — BloodHound ingestion, Kerberoasting, ADCS ESC scanning, DCSync, LAPS extraction. |
 | [`add-partial-recon`](./add-partial-recon) | > |
 | [`admin-access-register`](./admin-access-register) | Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CSV, SQL, JSON Schema or Notion on request. U |
+| [`agent-architecture-audit`](./agent-architecture-audit) | Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipline failures, hidden |
 | [`agentic-actions-auditor`](./agentic-actions-auditor) | > |
 | [`agentic-awesome-skills-accessibility-compliance-accessibility-audit`](./agentic-awesome-skills-accessibility-compliance-accessibility-audit) | Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified reme |
 | [`agentic-awesome-skills-accesslint-audit`](./agentic-awesome-skills-accesslint-audit) | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→ve |
@@ -255,6 +256,7 @@
 | [`audit-log`](./audit-log) | Audit trail register: timestamp, user, module, record, action, field changed, old and new value, and the reason for the change. Use for change history and contr |
 | [`audit-logging`](./audit-logging) | Plan centralized audit logging and SIEM ingestion across hosts and applications. Choose events, structure JSON logs, configure forwarding and review retention. |
 | [`audit-preparation`](./audit-preparation) | Audit preparation register: required document, period covered, request and receipt dates, preparer and reviewer, auditor queries and adjustments. Use for assemb |
+| [`automation-audit-ops`](./automation-audit-ops) | Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers  |
 | [`avro-schema-evolution-audit`](./avro-schema-evolution-audit) | Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and dire |
 | [`axiom`](./axiom) | First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility × impact, and rebuilds |
 | [`backend-security-coder`](./backend-security-coder) | Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementatio |
@@ -269,6 +271,8 @@
 | [`boring-marketing-site-audit`](./boring-marketing-site-audit) | Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken links, metadata, page speed, and AI crawler |
 | [`brand`](./brand) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand co |
 | [`brooks-audit`](./brooks-audit) | Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on twelve classic engineering |
+| [`brownfield-retrospective`](./brownfield-retrospective) | Run the ECC engineering process retroactively against an existing project slice. Audit current state, reconstruct past decisions, produce a four-axis gap regist |
+| [`browser-qa`](./browser-qa) | Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke ch |
 | [`build-audit-logs`](./build-audit-logs) | >- |
 | [`busabase`](./busabase) | Use when managing Busabase workspace records, knowledge, apps, or skills through permission-aware ChangeRequests with auditable history. |
 | [`case-review`](./case-review) | Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-to-Finding-to-Path traceability, work-item coverage, timeline |
@@ -294,11 +298,13 @@
 | [`claude-seo-seo-audit`](./claude-seo-seo-audit) | Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical for a technical-only |
 | [`claude-settings-audit`](./claude-settings-audit) | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determinin |
 | [`claude-skills-seo-audit`](./claude-skills-seo-audit) | Find why a site is not ranking: technical SEO, on-page issues, meta tags, site health. Use whenever the user asks why a page is not on Google, why traffic dropp |
+| [`click-path-audit`](./click-path-audit) | Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel each other out, produ |
 | [`code-to-prd`](./code-to-prd) | Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields, routes and endpoints). Maps the  |
 | [`codebase-audit-pre-push`](./codebase-audit-pre-push) | Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every file line-by-line for production readiness. |
 | [`codebase-cleanup-deps-audit`](./codebase-cleanup-deps-audit) | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for kno |
 | [`compliance-os`](./compliance-os) | Use when running several compliance frameworks at once: which apply, where controls overlap, a mock audit or one evidence checklist. Runs framework_selector.py, |
 | [`compliance-readiness`](./compliance-readiness) | Use for /compliance-os:compliance-readiness, or before adding a framework or planning the annual audit calendar. |
+| [`config-gc`](./config-gc) | Garbage collection for your Claude Code configuration. Periodically scans ~/.claude (skills, memory, hooks, permissions, MCP servers, caches) for redundant, sta |
 | [`confluence-expert`](./confluence-expert) | Use when building or restructuring a Confluence space: page hierarchy, permissions, templates, Jira macros or a content audit. Generates structure with space_st |
 | [`constant-time-analysis`](./constant-time-analysis) | Analyze cryptographic code to detect operations that leak secret data through execution timing variations. |
 | [`conversion-tracking`](./conversion-tracking) | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: |
@@ -317,6 +323,8 @@
 | [`database-security`](./database-security) | Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposure, authorization gaps, UDF/command execution paths, and misc |
 | [`dcsync`](./dcsync) | Abuse replication rights (DS-Replication-Get-Changes + GetChangesAll) to dump krbtgt and arbitrary user NT hashes from a DC. |
 | [`deal-with-security-advisory`](./deal-with-security-advisory) | > |
+| [`defi-amm-security`](./defi-amm-security) | Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donation or inflation attacks, oracle manipulat |
+| [`delivery-gate`](./delivery-gate) | Stop hook that blocks Claude from finishing until quality checks pass. Detects rationalization patterns (surface text heuristics), stale learning logs (filesyst |
 | [`dependency-auditor`](./dependency-auditor) | Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their packages are safe, before a release or major versio |
 | [`dependency-management-deps-audit`](./dependency-management-deps-audit) | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for kno |
 | [`dependency-scanning`](./dependency-scanning) | Scan package dependencies for known vulnerabilities using Snyk, Dependabot, |
@@ -332,6 +340,11 @@
 | [`dotnet-malware`](./dotnet-malware) | .NET malware analysis — dnSpy/ILSpy decompilation, de-obfuscation (ConfuserEx, .NET Reactor, Babel, Crypto Obfuscator), behavioral analysis of managed assemblie |
 | [`doubt-driven-development`](./doubt-driven-development) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfami |
 | [`dx-audit`](./dx-audit) | Audits libraries, CLIs, and SDKs using 38 rules for public contracts, package exports, piped output, errors, and configuration. Use when asked to "audit my CLI" |
+| [`ecc-accessibility`](./ecc-accessibility) | Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, f |
+| [`ecc-contribution-review`](./ecc-contribution-review) | Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a loca |
+| [`ecc-hipaa-compliance`](./ecc-hipaa-compliance) | HIPAA-specific entrypoint for healthcare privacy and security work. Use when a task is explicitly framed around HIPAA, PHI handling, covered entities, BAAs, bre |
+| [`ecc-production-audit`](./ecc-production-audit) | Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and "what breaks in prod?" questions without sending repo dat |
+| [`ecc-tools-cost-audit`](./ecc-tools-cost-audit) | Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model leakage, duplicate jobs, or Gi |
 | [`ecl-harness-engineer`](./ecl-harness-engineer) | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff docs. |
 | [`effect-smol-changesets`](./effect-smol-changesets) | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. |
 | [`embedded-iot-mentor`](./embedded-iot-mentor) | Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home Assistant, sensor dashboards), before buying parts. Picks t |
@@ -400,6 +413,7 @@
 | [`gstack-test-audit`](./gstack-test-audit) | Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use for: audit the test suite. (gstack) |
 | [`gxp-validation-csa`](./gxp-validation-csa) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requir |
 | [`hardware-security`](./hardware-security) | Authorized hardware and embedded interface security research: UART/JTAG discovery, debug-pad triage, secure-boot overview, and offline firmware analysis. |
+| [`healthcare-phi-compliance`](./healthcare-phi-compliance) | Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-level access control, tamper-proof audit tr |
 | [`hipaa-compliance`](./hipaa-compliance) | Organize a HIPAA safeguard review for protected health information (PHI). Map administrative, physical and technical controls to evidence, track agreements and  |
 | [`hls-subtitle-rendition-group-audit`](./hls-subtitle-rendition-group-audit) | Inspect a bounded HLS master playlist for missing subtitle rendition attributes, default conflicts and dangling SUBTITLES groups. |
 | [`http-cache-age-calculation-audit`](./http-cache-age-calculation-audit) | Recompute a cache's current age from bounded Date, Age, transit, and residency evidence for the RFC 9111 conservative profile. |
@@ -418,6 +432,7 @@
 | [`indexing-issue-auditor`](./indexing-issue-auditor) | High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl budget, and structural errors. |
 | [`information-security-manager-iso27001`](./information-security-manager-iso27001) | Use when designing or running an ISO 27001 ISMS in HealthTech or MedTech: risk assessment, control implementation, certification or security incidents. Assesses |
 | [`intended-vs-implemented`](./intended-vs-implemented) | Auditing AI-built code against its docs: where it does what the docs or permissions don''t say, access control against documented roles, cited both sides. |
+| [`intent-driven-development`](./intent-driven-development) | Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alongside implementation. Use when a user as |
 | [`internal-linking`](./internal-linking) | Audit contextual inbound links, find underlinked commercial pages and verify targeted internal-link edits with a static route graph. |
 | [`iot`](./iot) | > |
 | [`iot-security`](./iot-security) | IoT device security reconnaissance — firmware extraction, embedded analysis, protocol identification, default credential checking, vulnerability scanning, devic |
@@ -426,6 +441,7 @@
 | [`iso27001-audit-prep`](./iso27001-audit-prep) | Use for /compliance-os:iso27001-audit-prep, or before an ISO 27001 internal, surveillance or stage 1 audit. |
 | [`iso27001-compliance`](./iso27001-compliance) | Implement ISO 27001 Information Security Management System. Configure |
 | [`iso42001-specialist`](./iso42001-specialist) | Use for ISO/IEC 42001 AI management system work: gap analysis against Clauses 4-10, the AI risk register and Annex A controls, or the internal audit plan. Runs  |
+| [`jpa-patterns`](./jpa-patterns) | JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot. Use when  |
 | [`kerberoasting`](./kerberoasting) | Request Kerberos TGS tickets for SPN-bound service accounts and crack offline with hashcat — classic AD priv-esc primitive. |
 | [`kimsuky`](./kimsuky) | Adversary-emulation profile for Kimsuky (G0094 / Velvet Chollima / Emerald Sleet / THALLIUM / Black Banshee / APT43 / TA427), North Korea's RGB 63rd Research Ce |
 | [`kubernetes-endpointslice-readiness-audit`](./kubernetes-endpointslice-readiness-audit) | Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddresses explicitly. |
@@ -439,6 +455,7 @@
 | [`linux-hardening`](./linux-hardening) | Apply CIS benchmarks and secure Linux servers. |
 | [`llm-app-security`](./llm-app-security) | Secure LLM-powered applications with input validation, output controls, |
 | [`llm-security`](./llm-security) | Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG exposure, memory poisoning, system-prompt extraction, and ag |
+| [`llm-trading-agent-security`](./llm-trading-agent-security) | Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend limits, pre-send simulation, circuit breake |
 | [`local-legal-seo-audit`](./local-legal-seo-audit) | Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories,  |
 | [`local-seo-audit-checklist`](./local-seo-audit-checklist) | Local SEO Audit Checklist. Use when working with business type, location and profile or site details. |
 | [`logic-lens`](./logic-lens) | AI-powered Claude Code skill that performs deep code review using formal logic and reasoning frameworks to detect bugs, anti-patterns, and security risks beyond |
@@ -458,6 +475,7 @@
 | [`mcp-server-security`](./mcp-server-security) | Secure Model Context Protocol (MCP) servers with transport encryption, |
 | [`meme-coin-audit`](./meme-coin-audit) | Meme coin and token security audit |
 | [`memory-audit`](./memory-audit) | >- |
+| [`mle-workflow`](./mle-workflow) | Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when bui |
 | [`mobile-security`](./mobile-security) | Mobile application security reconnaissance — APK/IPA analysis, permission enumeration, certificate validation, hardcoded secret detection, insecure storage iden |
 | [`mobile-security-coder`](./mobile-security-coder) | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. |
 | [`mock-hunter`](./mock-hunter) | Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoi |
@@ -471,6 +489,7 @@
 | [`navigator`](./navigator) | > |
 | [`netcdf-cf-time-audit`](./netcdf-cf-time-audit) | Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, a |
 | [`network-101`](./network-101) | Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable hands-on practice with service enumeration, |
+| [`network-config-validation`](./network-config-validation) | Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plan |
 | [`nis2-readiness`](./nis2-readiness) | Use when a cyberattack, ransomware or outage hits a hospital, utility, transport, digital-infrastructure or other EU company and it must report under NIS2 (Dire |
 | [`npm-package-exports-audit`](./npm-package-exports-audit) | Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and dec |
 | [`nullclear-firewall`](./nullclear-firewall) | Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transactions pre-sign via NullClear. |
@@ -523,8 +542,10 @@
 | [`ponytail-ponytail-audit`](./ponytail-ponytail-audit) | > |
 | [`post-quantum-crypto-audit`](./post-quantum-crypto-audit) | Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify NIST-aligned replacements, compatibility, and performance. |
 | [`pqc-radar`](./pqc-radar) | Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT, cert expiry, and CI gates via CLI, Docker MCP, or zero-key  |
+| [`prediction-market-risk-review`](./prediction-market-risk-review) | Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use before any workflow |
 | [`pretext-engineering`](./pretext-engineering) | > |
 | [`priority-board-triage`](./priority-board-triage) | > |
+| [`product-lens`](./product-lens) | Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, |
 | [`production-code-audit`](./production-code-audit) | Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transform it to production-grade, corporate-level |
 | [`project-settings-cascade`](./project-settings-cascade) | > |
 | [`project-skill-audit`](./project-skill-audit) | Audit a project and recommend the highest-value skills to add or update. |
@@ -555,6 +576,7 @@
 | [`saascity-launch-audit`](./saascity-launch-audit) | Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlin |
 | [`safety-stock-review`](./safety-stock-review) | Size or audit safety stock with assumption checks - the z*sigma*sqrt(LT) formula plus an empirical stress test of what it actually delivers (cycle service vs fi |
 | [`saml`](./saml) | SAML 2.0 attacks — XSW (XML Signature Wrapping) variants 1-8, comment injection, signature stripping, assertion forgery, IdP metadata abuse. |
+| [`santa-method`](./santa-method) | Multi-agent adversarial verification: two independent reviewers with the same rubric must both pass before output ships, with a fix-and-re-review convergence lo |
 | [`sast-configuration`](./sast-configuration) | Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming l |
 | [`sast-scanning`](./sast-scanning) | Perform static application security testing with tools like Semgrep, |
 | [`scanning-tools`](./scanning-tools) | Master essential security scanning tools for network discovery, vulnerability assessment, web application testing, wireless security, and compliance validation. |
@@ -570,6 +592,7 @@
 | [`security-guardian`](./security-guardian) | CLI security expert for RTK - command injection, shell escaping, hook security |
 | [`security-ownership-map`](./security-ownership-map) | Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph |
 | [`security-requirement-extraction`](./security-requirement-extraction) | Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, |
+| [`security-scan`](./security-scan) | Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield. Checks CLAUDE.m |
 | [`security-scanning-security-dependencies`](./security-scanning-security-dependencies) | You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain security. Scan project dependencies across multip |
 | [`security-scanning-security-hardening`](./security-scanning-security-hardening) | Coordinate multi-layer security scanning and hardening across application, infrastructure, and compliance controls. |
 | [`security-scanning-security-sast`](./security-scanning-security-sast) | Static Application Security Testing (SAST) for code vulnerability |
@@ -625,6 +648,7 @@
 | [`ux-audit`](./ux-audit) | Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices |
 | [`variant-analysis`](./variant-analysis) | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, building CodeQL/Semgrep queries, analyzing s |
 | [`varlock`](./varlock) | Secure-by-default environment variable management for Claude Code sessions. |
+| [`verification-loop`](./verification-loop) | Verify coding changes with project-pinned build, type, lint, test, security, and diff checks. Use when verifying work after completing a feature or refactor, be |
 | [`verify-proxy-key-transport`](./verify-proxy-key-transport) | Verify per-run proxy credentials through actual loopback HTTP and SSE without external providers or customer data. |
 | [`verify-security`](./verify-security) | / |
 | [`vibe-security-guard`](./vibe-security-guard) | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment. |
@@ -645,6 +669,7 @@
 | [`wireshark-analysis`](./wireshark-analysis) | Execute comprehensive network traffic analysis using Wireshark to capture, filter, and examine network packets for security investigations, performance optimiza |
 | [`wordlist-catalog`](./wordlist-catalog) | > |
 | [`wordpress-penetration-testing`](./wordpress-penetration-testing) | Assess WordPress installations for common vulnerabilities and WordPress 7.0 attack surfaces. |
+| [`workspace-surface-audit`](./workspace-surface-audit) | Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-value ECC-native skills, hooks, agents, and |
 | [`wp-guard`](./wp-guard) | Review generated or changed WordPress plugins, themes, and blocks for security, internationalization, performance, and API correctness. |
 | [`wp-site-health-auditor`](./wp-site-health-auditor) | Turns a WordPress Site Health report into a risk-tiered, backup-first fix plan with exact WP-CLI/PHP snippets. Use for site health, recommended improvements, or |
 | [`wpa-enterprise-eap`](./wpa-enterprise-eap) | WPA/WPA2/WPA3-Enterprise (802.1X/EAP) rogue-RADIUS evil-twin for MSCHAPv2 capture, GTC downgrade, and PEAP relay. MSCHAPv2 capture equals a NetNTLM hash — the p |

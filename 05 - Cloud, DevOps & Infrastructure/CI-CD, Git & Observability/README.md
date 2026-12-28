@@ -4,10 +4,10 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-376-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-381-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -195,6 +195,7 @@
 | [`comprehensive-review-pr-enhance`](./comprehensive-review-pr-enhance) | > |
 | [`conductor-revert`](./conductor-revert) | Git-aware undo by logical work unit (track, phase, or task) |
 | [`contact-template`](./contact-template) | Contact / communications plan generator — primary operator, escalation chain, abort signal recipient, external SOC endpoint, blackout windows. |
+| [`conventional-commit-review`](./conventional-commit-review) | Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. Use before committing, or when the use |
 | [`copilot-delegate`](./copilot-delegate) | Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only when |
 | [`create-branch`](./create-branch) | Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new branch", "start a branch", "make a branch", "switch to a new  |
 | [`create-commit`](./create-commit) | Stage, review, and commit files following the project's commit conventions. |
@@ -222,6 +223,7 @@
 | [`dora-metrics`](./dora-metrics) | Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and explain each change failure. Use for delive |
 | [`dynamo-pr-description`](./dynamo-pr-description) | Generate PR descriptions for Dynamo that align with the team template section names and order. Use this skill whenever writing a pull request description, clean |
 | [`ebpf-observability`](./ebpf-observability) | Use eBPF for deep kernel-level observability — trace syscalls, network |
+| [`ecc-git-workflow`](./ecc-git-workflow) | Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before merging, merge vs reb |
 | [`elk-stack`](./elk-stack) | Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for |
 | [`emergency-card`](./emergency-card) | 生成紧急情况下快速访问的医疗信息摘要卡片。当用户需要旅行、就诊准备、紧急情况或询问"紧急信息"、"医疗卡片"、"急救信息"时使用此技能。提取关键信息（过敏、用药、急症、植入物），支持多格式输出（JSON、文本、二维码），用于急救或快速就医。 |
 | [`fast-anything`](./fast-anything) | Diagnose a slow command, application or local HTTP scenario with Fast Anything. Use to profile a real workload, trace a Git regression or compare likely fixes b |
@@ -263,6 +265,7 @@
 | [`github-actions-templates`](./github-actions-templates) | Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications. |
 | [`github-automation`](./github-automation) | Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). Manage code workflows, review PRs, search code, a |
 | [`github-issue-creator`](./github-issue-creator) | Turn error logs, screenshots, voice notes, and rough bug reports into crisp, developer-ready GitHub issues with repro steps, impact, and evidence. |
+| [`github-ops`](./github-ops) | GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security monitoring using the g |
 | [`github-pr-workflow`](./github-pr-workflow) | Prepare a GitHub pull request from a feature branch — branch hygiene, commit shape, title/body, verification notes, screenshots for UI work, and replies to revi |
 | [`github-presence`](./github-presence) | When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include "GitHub README," "README optimization," "GitHu |
 | [`github-profile-alive`](./github-profile-alive) | Turn a plain GitHub profile README into a living, dark-themed page - animated panels, a 3D city of the last 12 months of contributions with real stats, and a fi |
@@ -308,6 +311,7 @@
 | [`land-and-deploy`](./land-and-deploy) | Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack) |
 | [`loki-logging`](./loki-logging) | Configure Grafana Loki for log aggregation and analysis. |
 | [`manage-app`](./manage-app) | Use when the user wants to manage or troubleshoot tooling, remotes, sync, build, deploy, logs, CI/CD, or operational workflows for an existing Twenty app. |
+| [`mcp-server-patterns`](./mcp-server-patterns) | Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest A |
 | [`mdpr-skill`](./mdpr-skill) | Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic renderer boundaries. |
 | [`merge`](./merge) | Wait for a Remotion pull request to become mergeable, handle merge conflicts, distinguish genuine CI failures from flakes, rerun flaky checks through the flake  |
 | [`merge-queue`](./merge-queue) | Rank pull requests by what can land and who can unblock the rest. (gstack) |
@@ -385,6 +389,7 @@
 | [`superpowers-using-git-worktrees`](./superpowers-using-git-worktrees) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via n |
 | [`swarm-pr-review`](./swarm-pr-review) | Team-based PR review using Claude Code swarm. Spawns three specialized teammates (correctness expert, code health expert, UX wizard) who review the PR diff, dis |
 | [`turborepo-caching`](./turborepo-caching) | Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing dist |
+| [`uncloud`](./uncloud) | Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scal |
 | [`understand-diff`](./understand-diff) | Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks |
 | [`uptime-monitoring`](./uptime-monitoring) | Publishing an app, adding /health or a cron job, ''set up monitoring'', ''is it down'': content checks, a second location, heartbeats, a tested alert route; Sta |
 | [`using-git-worktrees`](./using-git-worktrees) | Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching. |

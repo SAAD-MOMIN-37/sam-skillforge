@@ -4,10 +4,10 @@
 
 **09 - Marketing, SEO, Sales & Business**
 
-![Skills](https://img.shields.io/badge/Skills-633-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-650-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -231,6 +231,7 @@
 | [`astra-edl-to-resolve-premiere`](./astra-edl-to-resolve-premiere) | Convert GPT-6.3 Astra JSON rough-cut EDLs into Resolve, Premiere Pro, and Final Cut Pro timelines (CMX 3600 EDL, FCPXML v1.10, YouTube chapters) via video-edl-n |
 | [`ax-extract-workflow`](./ax-extract-workflow) | Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when asked how X was built. |
 | [`bdistill-behavioral-xray`](./bdistill-behavioral-xray) | X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning style, formatting defaults. No API key needed. |
+| [`bengali-nlp`](./bengali-nlp) | Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best pract |
 | [`blitz-copy`](./blitz-copy) | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant payoff. |
 | [`blitz-seo`](./blitz-seo) | Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change tracking. |
 | [`blog-drafts`](./blog-drafts) | Drafts a Heron Press blog post from an outline or a set of notes, in the house voice. Use when asked to "draft the blog post", "turn these notes into a post", o |
@@ -245,6 +246,7 @@
 | [`brand-growth-system-builder`](./brand-growth-system-builder) | Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, content, or cloud-planning workflows. |
 | [`brand-guidelines`](./brand-guidelines) | Write copy following Sentry brand guidelines. Use when writing UI text, error messages, empty states, onboarding flows, 404 pages, documentation, marketing copy |
 | [`brand-templates`](./brand-templates) | Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the templat |
+| [`brand-voice`](./brand-voice) | Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and so |
 | [`break-ai-fix-loops`](./break-ai-fix-loops) | Stop ineffective AI coding repair loops with stable failure fingerprints, a three-attempt budget, real-path proof, negative controls, and tested rollback. |
 | [`building-blog`](./building-blog) | Use when adding a blog to a Next.js + Sanity site, building a blog section from scratch, integrating Sanity CMS for editorial content, or setting up an SEO-opti |
 | [`business-website-setup`](./business-website-setup) | Website page register: URL, title, meta description, search intent, NAP block, schema type, canonical, indexability and Core Web Vitals target. Use for site bui |
@@ -310,11 +312,13 @@
 | [`competitive-teardown`](./competitive-teardown) | Deep competitor teardown: pricing, reviews, hiring, SEO, UX, scored across 12 dimensions with SWOT and positioning maps. Use whenever the user asks how they com |
 | [`competitor-tracking`](./competitor-tracking) | Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for direct and indirect comp |
 | [`content-creator`](./content-creator) | Professional-grade brand voice analysis, SEO optimization, and platform-specific content frameworks. |
+| [`content-engine`](./content-engine) | Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social po |
 | [`content-production`](./content-production) | Write a blog post, article or guide end to end: research, outline, draft, SEO pass and quality gates. Use whenever the user asks to write a blog post, draft an  |
 | [`convex-backend`](./convex-backend) | Build reactive backends with Convex functions, schema validation, auth |
 | [`coolify-fortify-development`](./coolify-fortify-development) | ACTIVATE when the user works on authentication in Laravel. This includes login, registration, password reset, email verification, two-factor authentication (2FA |
 | [`cors`](./cors) | CORS misconfiguration exploitation — reflected origin, null origin, trusted-subdomain abuse, regex-validation bypass, and credentialed cross-origin data theft. |
 | [`creative-psychology-hooks`](./creative-psychology-hooks) | Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid social ideas need a clear mechanism instead of generic brai |
+| [`crosspost`](./crosspost) | Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical c |
 | [`cs-aeo`](./cs-aeo) | ../../../agents/marketing/cs-aeo.md |
 | [`cs-content-creator`](./cs-content-creator) | ../../../agents/marketing/cs-content-creator.md |
 | [`cs-ux-researcher`](./cs-ux-researcher) | ../../../agents/product/cs-ux-researcher.md |
@@ -334,12 +338,15 @@
 | [`devex-review`](./devex-review) | Live developer experience audit. Use for: live dx audit, test developer experience. (gstack) |
 | [`diagnose-why-work-stopped`](./diagnose-why-work-stopped) | Compatibility entry point for failed, stalled, looping, or over-recovered Paperclip work. Use fix-failed-paperclip-run for the full diagnosis, regression, repai |
 | [`diff-marketing`](./diff-marketing) | Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social posts and documentation. |
+| [`dmux-workflows`](./dmux-workflows) | Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other har |
 | [`docx-official`](./docx-official) | A user may ask you to create, edit, or analyze the contents of a .docx file. A .docx file is essentially a ZIP archive containing XML files and other resources  |
 | [`dox-init`](./dox-init) | Initialize a DOX AGENTS.md tree in a project: fetch the DOX contract, scan the real structure, then write nested AGENTS.md files with purpose, ownership and chi |
 | [`draft-my-comments`](./draft-my-comments) | Write a LinkedIn comment that adds something the post did not have, not agreement. Use when someone asks what to comment, wants to engage with creators, or says |
 | [`dropbox-automation`](./dropbox-automation) | Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rube MCP (Composio). Always search tools first for current sche |
 | [`dx-optimizer`](./dx-optimizer) | Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects, after team feedback, or when development  |
 | [`dynamo-ux-designer`](./dynamo-ux-designer) | Plans UX flows, maps product needs to Weave Design System components, and generates structured Figma mockups using Autodesk Weave libraries. Use when the user r |
+| [`ecc-recsys-pipeline-architect`](./ecc-recsys-pipeline-architect) | Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI |
+| [`ecc-seo`](./ecc-seo) | Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy. Use when the use |
 | [`eol-resistor-calculator`](./eol-resistor-calculator) | Calculates and validates end-of-line (EOL, SEOL, DEOL, TEOL) resistor loops for intrusion alarm panels (Honeywell, DSC, Paradox, Bosch) with wire gauge drop and |
 | [`executing-marketing-campaigns`](./executing-marketing-campaigns) | Plans, creates, and optimizes marketing campaigns including content strategy, social media, email, and analytics. Helps develop go-to-market strategies, campaig |
 | [`fact-check-x-complete`](./fact-check-x-complete) | Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-check report without inst |
@@ -353,6 +360,7 @@
 | [`fix-root-cause`](./fix-root-cause) | Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legi |
 | [`fix-slow-queries`](./fix-slow-queries) | >- |
 | [`flatpak-sandbox-permission-delta-review`](./flatpak-sandbox-permission-delta-review) | Compare redacted effective Flatpak permission snapshots and surface new grants for review before a desktop release. |
+| [`flox-environments`](./flox-environments) | Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environment manager. Use when setting up project t |
 | [`flux-best-practices`](./flux-best-practices) | Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typography, multi-reference editing, and mode |
 | [`fortify-development`](./fortify-development) | ACTIVATE when the user works on authentication in Laravel. This includes login, registration, password reset, email verification, two-factor authentication (2FA |
 | [`free-tools`](./free-tools) | When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generat |
@@ -411,6 +419,7 @@
 | [`latex-posters`](./latex-posters) | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presentations, academic posters, and scientifi |
 | [`ldraw-cli-contracts`](./ldraw-cli-contracts) | CLI and output contracts: setup, review artifacts and failure behaviour, construction manuals (manual prepare/export), reviewed real-set submodels, mechanism st |
 | [`ldraw-fix-build-errors`](./ldraw-fix-build-errors) | Reads and acts on build, review and validate diagnostics: checks_passed, errors with their placement paths, warnings by code, next. |
+| [`lead-intelligence`](./lead-intelligence) | AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, warm path discovery, s |
 | [`lead-magnets`](./lead-magnets) | Plan and optimize lead magnets for email capture and lead generation. Use when designing gated content, checklists, templates, downloadable resources, or other  |
 | [`li-carousel`](./li-carousel) | >- |
 | [`li-comment`](./li-comment) | >- |
@@ -445,6 +454,7 @@
 | [`m365-mailbox-compromise`](./m365-mailbox-compromise) | Microsoft 365 mailbox compromise chain — OAuth consent phishing, delegate access abuse, mail rule persistence, and token theft via device code phishing. Full ki |
 | [`maintain-codex-wiki`](./maintain-codex-wiki) | Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture and promotion, and deterministic checks. |
 | [`market-validator`](./market-validator) | Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube, then score demand, competition gap and re |
+| [`marketing-campaign`](./marketing-campaign) | End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, email sequences, soci |
 | [`marketing-demand-acquisition`](./marketing-demand-acquisition) | Use when planning demand generation, paid acquisition across Google, LinkedIn and Meta, or a marketing budget, before allocating spend. Computes blended and per |
 | [`marketing-loops`](./marketing-loops) | When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and  |
 | [`marketing-ops`](./marketing-ops) | Use when a marketing request spans several skills (a campaign across content, SEO, CRO and channels) or it is unclear which skill fits. Routes and sequences the |
@@ -475,6 +485,9 @@
 | [`openalex-database`](./openalex-database) | Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for academic papers, analyzing research trends, fin |
 | [`openmontage-flux-best-practices`](./openmontage-flux-best-practices) | Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typography, multi-reference editing, and mode |
 | [`openmontage-ltx2`](./openmontage-ltx2) | AI video generation with LTX-2.3 22B — text-to-video, image-to-video clips for video production. Use when generating video clips, animating images, creating b-r |
+| [`orch-fix-defect`](./orch-fix-defect) | Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delegating each phase to the matching ECC agen |
+| [`orch-pipeline`](./orch-pipeline) | Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and command map, and two |
+| [`osint-investigation`](./osint-investigation) | Sparse-clue OSINT investigation methodology for extracting overlooked leads, connecting fragmented evidence, and testing explanations across sources. Use for mu |
 | [`outlier-research`](./outlier-research) | Find posts that beat their creator's own median, explain what the standouts share, and map those patterns to the user's business. Use for content research or cr |
 | [`people-data`](./people-data) | Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channel business-email discov |
 | [`perp-dex-costs`](./perp-dex-costs) | Before a perpetual futures trade, find which perp DEX is cheapest now for the size (fees plus slippage on the live book) and compare funding across 25+ venues. |
@@ -497,6 +510,7 @@
 | [`reddit-automation`](./reddit-automation) | Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top content. Always search tools first for current s |
 | [`reddit-rules-first`](./reddit-rules-first) | Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclose affiliation, check what stayed up. |
 | [`reddit-serp`](./reddit-serp) | Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user review. |
+| [`regex-vs-llm-structured-text`](./regex-vs-llm-structured-text) | Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ c |
 | [`remote-cli-code-review`](./remote-cli-code-review) | / |
 | [`remote-cli-manage-skills`](./remote-cli-manage-skills) | / |
 | [`repo-index-trace`](./repo-index-trace) | >- |
@@ -586,12 +600,14 @@
 | [`social`](./social) | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account:  |
 | [`social-card`](./social-card) | Generates the 1200x630 social share image for a Pebble Works blog post from its title and hero colour. Use when asked to "make the social card", "generate the o |
 | [`social-content`](./social-content) | You are an expert social media strategist with direct access to a scheduling platform that publishes to all major social networks. Your goal is to help create e |
+| [`social-graph-ranker`](./social-graph-ranker) | Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wants the reusable gra |
 | [`social-media-analyzer`](./social-media-analyzer) | Score social performance: engagement rate, reach, ROI per platform, benchmarks. Load whenever the user asks which platform performs best, if posts are working,  |
 | [`social-media-manager`](./social-media-manager) | Plan social media: strategy, content calendar, community management, follower growth. Use whenever the user asks what to post and when, or how to grow followers |
 | [`social-media-setup`](./social-media-setup) | Social media register: platforms and handles, post captions and hashtags, publishing cadence, approval status and profile checklist. Use for social account setu |
 | [`social-orchestrator`](./social-orchestrator) | Orquestrador unificado de canais sociais — coordena Instagram, Telegram e WhatsApp em um unico fluxo de trabalho. Publicacao cross-channel, metricas unificadas, |
 | [`social-post-writer-seo`](./social-post-writer-seo) | Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram, LinkedIn, and Facebook. |
 | [`social-proof-architect`](./social-proof-architect) | One sentence - what this skill does and when to invoke it |
+| [`social-publisher`](./social-publisher) | Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, LinkedIn, Instagram, F |
 | [`socialclaw`](./socialclaw) | Agent-first social media publishing skill — schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, Y |
 | [`sqlx-sqlite-transactions`](./sqlx-sqlite-transactions) | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together. |
 | [`swedish-mentor`](./swedish-mentor) | Use when someone learning Swedish wants a learning path or YouTube clips and podcasts matched to their CEFR level and skill (SFI, Lätt Svenska, Radio Sweden på  |
@@ -635,6 +651,7 @@
 | [`why-did-this-post-flop`](./why-did-this-post-flop) | Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored. Use when someone asks why a post did badly or got no  |
 | [`wordpress-centric-high-seo-optimized-blogwriting-skill`](./wordpress-centric-high-seo-optimized-blogwriting-skill) | Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular |
 | [`write-in-my-voice`](./write-in-my-voice) | Draft a Twitter or LinkedIn post that sounds like the person asking, from posts they already wrote. Use when someone asks for a post or rewrite in their voice,  |
+| [`x-api`](./x-api) | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native co |
 | [`x-apikey`](./x-apikey) | Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image generation, embeddings, and XVoice Studio TTS via curl or Pyt |
 | [`x-article-publisher-skill`](./x-article-publisher-skill) | Publish articles to X/Twitter |
 | [`x-phoenix-native-video-packager`](./x-phoenix-native-video-packager) | Package a local video with FFmpeg for X native upload: H.264 High 4.1, yuv420p, 30 fps, Lanczos downscale, -14 LUFS, +faststart, ffprobe 512 MB check, and -n wr |

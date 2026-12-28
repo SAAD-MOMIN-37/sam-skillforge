@@ -4,10 +4,10 @@
 
 **03 - Mobile & Native Apps**
 
-![Skills](https://img.shields.io/badge/Skills-132-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-139-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -68,6 +68,7 @@
 | [`bumblebee`](./bumblebee) | Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs. |
 | [`carrier-relationship-management`](./carrier-relationship-management) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carri |
 | [`cirq`](./cirq) | Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators. |
+| [`cisco-ios-patterns`](./cisco-ios-patterns) | Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification. |
 | [`claude-code-templates-app-store-optimization`](./claude-code-templates-app-store-optimization) | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store |
 | [`claude-code-templates-mobile-design`](./claude-code-templates-mobile-design) | Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Teaches principles, no |
 | [`claude-code-templates-swift-concurrency-expert`](./claude-code-templates-swift-concurrency-expert) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |
@@ -81,6 +82,7 @@
 | [`e2e`](./e2e) | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions, replaying cached agent steps without mode |
 | [`eas-app-stores`](./eas-app-stores) | Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and submission checks. |
 | [`eas-simulator`](./eas-simulator) | Run and interact with a remote iOS simulator or Android emulator on EAS infrastructure when local devices are unavailable. |
+| [`ecc-carrier-relationship-management`](./ecc-carrier-relationship-management) | Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and routing guides, carr |
 | [`edge-device-exploitation`](./edge-device-exploitation) | Edge device exploitation — routers, firewalls, VPN appliances (Cisco IOS XE, Fortinet, Ivanti, Palo Alto). Covers CVE exploitation chains, post-exploitation on  |
 | [`expo-app-intents`](./expo-app-intents) | Add or maintain Apple App Intents in existing Expo apps using expo-app-intents. Use for Siri and Shortcuts actions, Swift intent declarations, JavaScript invoca |
 | [`expo-brownfield`](./expo-brownfield) | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/X |
@@ -101,6 +103,7 @@
 | [`ios-developer`](./ios-developer) | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. |
 | [`ios-fix`](./ios-fix) | Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) |
 | [`ios-flows`](./ios-flows) | Plan an iPhone app flow from how real apps handle it: onboarding, sign-up, paywalls, permissions, cancellation, account deletion and settings. |
+| [`ios-icon-gen`](./ios-icon-gen) | Generate iOS app icons as PNG imagesets for Xcode asset catalogs from SF Symbols (5000+ Apple-native) or Iconify API (275k+ open source icons from 200+ collecti |
 | [`ios-qa`](./ios-qa) | Live-device iOS QA for SwiftUI apps. Use for: ios qa, test the iphone app, test the ipad app. (gstack) |
 | [`ios-redteam-pipeline`](./ios-redteam-pipeline) | End-to-end iOS red-team pipeline |
 | [`ios-review`](./ios-review) | Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, touch targets, accessibility, states and App Store issues. |
@@ -138,9 +141,13 @@
 | [`streamlit-developing-with-streamlit`](./streamlit-developing-with-streamlit) | Use this skill before working on Streamlit apps (st., streamlit_app.py, .streamlit/config.toml) or Streamlit custom components — creating, editing, debugging, s |
 | [`studio-mode`](./studio-mode) | Understand the capabilities and restrictions of each Remotion Studio mode. Use when implementing or reviewing Studio actions, permissions, availability, or UI a |
 | [`swift`](./swift) | Language-specific super-code guidelines for swift. |
+| [`swift-actor-persistence`](./swift-actor-persistence) | Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design. Use when persisting data in Swi |
+| [`swift-concurrency-6-2`](./swift-concurrency-6-2) | Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types. Use |
 | [`swift-concurrency-expert`](./swift-concurrency-expert) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |
+| [`swift-protocol-di-testing`](./swift-protocol-di-testing) | Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing. Use when S |
 | [`swiftui-expert-skill`](./swiftui-expert-skill) | Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state management and `@Observable` data flow, view composition and invalida |
 | [`swiftui-liquid-glass`](./swiftui-liquid-glass) | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. |
+| [`swiftui-patterns`](./swiftui-patterns) | SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices |
 | [`swiftui-ui-patterns`](./swiftui-ui-patterns) | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. |
 | [`swiftui-view-refactor`](./swiftui-view-refactor) | Refactor SwiftUI views into smaller components with stable, explicit data flow. |
 | [`time-machine-recovery`](./time-machine-recovery) | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion. |

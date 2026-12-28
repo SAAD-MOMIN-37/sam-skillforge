@@ -4,10 +4,10 @@
 
 **04 - Backend, APIs & Databases**
 
-![Skills](https://img.shields.io/badge/Skills-584-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-609-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -223,6 +223,7 @@
 | [`azure-resource-manager-sql-dotnet`](./azure-resource-manager-sql-dotnet) | Azure Resource Manager SDK for Azure SQL in .NET. |
 | [`azure-sql`](./azure-sql) | Provision Azure SQL Database and Cosmos DB. Configure security, backups, |
 | [`backend-dev-guidelines`](./backend-dev-guidelines) | You are a senior backend engineer operating production-grade services under strict architectural and reliability constraints. Use when routes, controllers, serv |
+| [`backend-patterns`](./backend-patterns) | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. Use when building |
 | [`backup-setup`](./backup-setup) | Set up, check, or restore local claude-mem database snapshots. Use when the user says "set up backups", "back up my memories", "backup status", or "restore my d |
 | [`bacnet`](./bacnet) | BACnet/IP attack — UDP/47808 discovery via Who-Is broadcast, ReadProperty / WriteProperty without auth, BBMD abuse for remote reach, vendor-specific I-Am respon |
 | [`base`](./base) | Database management, forms, reports, and data operations with LibreOffice Base. |
@@ -237,6 +238,7 @@
 | [`broken-authentication`](./broken-authentication) | Identify and exploit authentication and session management vulnerabilities in web applications. Broken authentication consistently ranks in the OWASP Top 10 and |
 | [`browser-act`](./browser-act) | Use BrowserAct for authenticated browser automation, JS-rendered extraction, screenshots, parallel sessions, verification handling, and human handoff. |
 | [`browser-harness`](./browser-harness) | Drive an existing browser through CDP for authenticated, visual, or interactive web automation. |
+| [`bun-runtime`](./bun-runtime) | Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support. |
 | [`calc`](./calc) | Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice Calc. |
 | [`cc-skill-backend-patterns`](./cc-skill-backend-patterns) | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. |
 | [`claimable-postgres`](./claimable-postgres) | Provision instant temporary Postgres databases via Claimable Postgres by Neon (neon.new) with no login, signup, or credit card. Supports REST API, CLI, and SDK. |
@@ -288,6 +290,7 @@
 | [`cocoindex`](./cocoindex) | Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or |
 | [`code-to-video-cpp`](./code-to-video-cpp) | Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ films, including performance, camera, lighting, sound and shot r |
 | [`cohesivity`](./cohesivity) | Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, LLMs, and third-party APIs over one HTTP API. Use when a trus |
+| [`competitive-platform-analysis`](./competitive-platform-analysis) | Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as |
 | [`configuring-horizon`](./configuring-horizon) | Use this skill whenever the user mentions Horizon by name in a Laravel context. Covers the full Horizon lifecycle: installing Horizon (horizon:install, Sail set |
 | [`connection-auth-rules`](./connection-auth-rules) | Build a Connection Auth Rules for a Monte Carlo connection type. Fetches |
 | [`content-strategy`](./content-strategy) | Plan a content strategy, topic clusters, editorial roadmap, and content mix for traffic, authority, and lead generation. Use when deciding what to publish, what |
@@ -299,11 +302,13 @@
 | [`creating-pull-requests`](./creating-pull-requests) | Creates or updates a pull request on GitHub with proper labels, branch naming, and description formatting. Use when changes are ready to be submitted as a PR to |
 | [`crypto`](./crypto) | Cipher detection + automated decryption via Ciphey, Cyberchef recipes, hashcat hash-ID, format conversion, common encoding chains. |
 | [`cyberpunk-ui`](./cyberpunk-ui) | Web and App implementation guide for Cyberpunk UI. Trigger when user wants neon colors, dark backgrounds, high-tech dystopian aesthetics, and hacking interfaces |
+| [`dashboard-builder`](./dashboard-builder) | Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a working dashboard in |
 | [`database`](./database) | Database development and operations workflow covering SQL, NoSQL, database design, migrations, optimization, and data engineering. |
 | [`database-admin`](./database-admin) | Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. |
 | [`database-architect`](./database-architect) | Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures. |
 | [`database-backups`](./database-backups) | Implement database backup strategies. Configure automated backups, retention, |
 | [`database-migration`](./database-migration) | Master database schema and data migrations across ORMs (Sequelize, TypeORM, Prisma), including rollback strategies and zero-downtime deployments. |
+| [`database-migrations`](./database-migrations) | Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and |
 | [`database-migrations-migration-observability`](./database-migrations-migration-observability) | Migration monitoring, CDC, and observability infrastructure |
 | [`database-migrations-sql-migrations`](./database-migrations-sql-migrations) | SQL database migrations with zero-downtime strategies for PostgreSQL, MySQL, and SQL Server. Focus on data integrity and rollback plans. |
 | [`date-input-calendar-values`](./date-input-calendar-values) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. |
@@ -315,7 +320,9 @@
 | [`deep-research-notebooklm`](./deep-research-notebooklm) | Deep research skill powered by NotebookLM MCP. Conducts structured multi-source research (market analysis, competitive intel, trend analysis, prospect research) |
 | [`deprecation-and-migration`](./deprecation-and-migration) | Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when decid |
 | [`devlog-poster`](./devlog-poster) | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports. |
+| [`django-patterns`](./django-patterns) | Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps. Use when building or |
 | [`django-perf-review`](./django-perf-review) | Django performance code review. Use when asked to "review Django performance", "find N+1 queries", "optimize Django", "check queryset performance", "database pe |
+| [`django-verification`](./django-verification) | Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit securit |
 | [`doc-coauthoring`](./doc-coauthoring) | This skill provides a structured workflow for guiding users through collaborative document creation. Act as an active guide, walking users through three stages: |
 | [`domain-migration`](./domain-migration) | Plan and validate an SEO site move with a URL inventory, redirect map, canonical cutover and backlink-update drafts. |
 | [`domain-name-brainstormer`](./domain-name-brainstormer) | Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .ai, etc.). Saves hours of brainstorming an |
@@ -327,6 +334,10 @@
 | [`duckdb-timestamptz-day-bounds`](./duckdb-timestamptz-day-bounds) | Fix DuckDB TIMESTAMPTZ filters whose results change with the session time zone. Define calendar-day bounds explicitly and verify DST and boundary rows. |
 | [`dynamo-dotnet-expert`](./dynamo-dotnet-expert) | Write and review C#/.NET code in Dynamo following Dynamo coding standards, modern C# patterns, and repo conventions. Use this skill whenever writing C# code, re |
 | [`dynamo-dotnet-janitor`](./dynamo-dotnet-janitor) | Perform janitorial tasks on C#/.NET code including cleanup, modernization, and tech debt remediation. |
+| [`ecc-production-scheduling`](./ecc-production-scheduling) | Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufactu |
+| [`ecc-quality-nonconformance`](./ecc-quality-nonconformance) | Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and disposition, 5-Why/Ishikawa/f |
+| [`ecc-returns-reverse-logistics`](./ecc-returns-reverse-logistics) | Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. |
+| [`ecc-terraform-patterns`](./ecc-terraform-patterns) | Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use whe |
 | [`effect-smol-migration-guidance`](./effect-smol-migration-guidance) | Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API replacements. |
 | [`emerging-techniques-long-context`](./emerging-techniques-long-context) | Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when processing long documents (32k-128k+ token |
 | [`ena-database`](./ena-database) | Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics p |
@@ -347,6 +358,7 @@
 | [`family-editing`](./family-editing) | Use when editing Revit families, opening from the project, parameters, types, formulas and loading back, e.g. "add a parameter to these families", "create door  |
 | [`family-geometry`](./family-geometry) | Use when building geometry inside families, reference planes, labelled dimensions, locked extrusions, formulas, shared parameters, nesting, e.g. "build a parame |
 | [`fastapi-endpoint`](./fastapi-endpoint) | Plan and build production-ready FastAPI endpoints with async SQLAlchemy, Pydantic v2 models, dependency injection for auth, and pytest tests. Uses interview-dri |
+| [`fastapi-patterns`](./fastapi-patterns) | FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional servi |
 | [`fastapi-pro`](./fastapi-pro) | Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async patterns. |
 | [`fastapi-router-py`](./fastapi-router-py) | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status codes. |
 | [`fine-tuning-peft`](./fine-tuning-peft) | Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70B) with limited GPU memory, when you need t |
@@ -394,6 +406,7 @@
 | [`impress`](./impress) | Presentation creation, format conversion (ODP/PPTX/PDF), slide automation with LibreOffice Impress. |
 | [`infrastructure-modal`](./infrastructure-modal) | Serverless GPU cloud platform for running ML workloads. Use when you need on-demand GPU access without infrastructure management, deploying ML models as APIs, o |
 | [`invoice-organizer`](./invoice-organizer) | Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting th |
+| [`ito-compute`](./ito-compute) | Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke device credentials, and run explicitly gated nod |
 | [`jq`](./jq) | Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows. |
 | [`jq-json-processor`](./jq-json-processor) | Process, filter, and transform JSON data using jq - the lightweight and flexible command-line JSON processor. |
 | [`kegg-database`](./kegg-database) | Direct REST API access to KEGG (academic use only). Pathway analysis, gene-pathway mapping, metabolic pathways, drug interactions, ID conversion. For Python wor |
@@ -401,6 +414,7 @@
 | [`kubernetes-pdb-eviction-feasibility-review`](./kubernetes-pdb-eviction-feasibility-review) | Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsistent disruption allowance. |
 | [`laravel-best-practices`](./laravel-best-practices) | Apply this skill whenever writing, reviewing, or refactoring Laravel PHP code. This includes creating or modifying controllers, models, migrations, form request |
 | [`laravel-expert`](./laravel-expert) | Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and mode |
+| [`laravel-patterns`](./laravel-patterns) | Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps. Use when build |
 | [`ldapi`](./ldapi) | LDAP injection — auth bypass via filter manipulation, blind data extraction, search filter abuse, DN injection. |
 | [`ldraw-format`](./ldraw-format) | LDraw records, transforms and specification sources: line types 0-5 syntax, transform matrices and coordinates, colours, MPD structure (0 FILE, 0 NOFILE), BFC a |
 | [`ldraw-reference`](./ldraw-reference) | Reference for the ldraw-nova command line and file formats: every ./ldraw-agent command and option, CLI output and artifact contracts, LDraw line records, trans |
@@ -413,6 +427,7 @@
 | [`m365-agents-dotnet`](./m365-agents-dotnet) | Microsoft 365 Agents SDK for .NET. Build multichannel agents for Teams/M365/Copilot Studio with ASP.NET Core hosting, AgentApplication routing, and MSAL-based a |
 | [`markstream-migration`](./markstream-migration) | Audit and migrate an existing Markdown renderer to Markstream while preserving custom renderers, security policy, streaming behavior, and explicit parity gaps. |
 | [`mass-assignment`](./mass-assignment) | Mass assignment + ORM leak — inject extra fields into create/update requests, escalate to admin, leak protected fields via response. |
+| [`master-agreement-generator`](./master-agreement-generator) | Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A workflow limited to the |
 | [`mcp-oauth-triage`](./mcp-oauth-triage) | Use when an MCP connector that used to authenticate now fails (tool calls 401 after a good token exchange, breaks after refresh, returns another account's data) |
 | [`mechanistic-interpretability-transformer-lens`](./mechanistic-interpretability-transformer-lens) | Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation  |
 | [`meeting-distiller-pro`](./meeting-distiller-pro) | Transform messy meeting notes and transcripts into structured action |
@@ -428,6 +443,7 @@
 | [`multi-platform-apps-multi-platform`](./multi-platform-apps-multi-platform) | Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies. |
 | [`multimodal-stable-diffusion`](./multimodal-stable-diffusion) | State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. Use when generating images from text prompts, performing image |
 | [`mysql`](./mysql) | Administer MySQL/MariaDB databases. Configure replication and optimize |
+| [`mysql-patterns`](./mysql-patterns) | MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends. Use when designing MySQL or MariaDB s |
 | [`n8n-db-migrations`](./n8n-db-migrations) | Authors n8n database migrations. Use when creating or modifying files under packages/@n8n/db/src/migrations/, when the user asks to add a column, table, index,  |
 | [`n8n-expressions-official`](./n8n-expressions-official) | Use when writing or reviewing n8n expressions (`{{...}}` syntax), `$json` / `$node` references, Luxon date code, or expression errors. Triggers on `{{}}`, `$jso |
 | [`n8n-mcp-n8n-code-javascript`](./n8n-mcp-n8n-code-javascript) | Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fixing an error, choosing its mode, making  |
@@ -482,18 +498,21 @@
 | [`php-type-juggling`](./php-type-juggling) | PHP type juggling and magic hash attacks — exploit loose comparison (==) with 0e-prefixed hash collisions and NULL returns to bypass authentication. |
 | [`pink-sandstorm`](./pink-sandstorm) | Adversary-emulation profile for Pink Sandstorm (G1030 / Agrius / Agonizing Serpens / AMERICIUM / BlackShadow / DEV-0227), Iran's MOIS-linked destructive wiper a |
 | [`platform-engineering`](./platform-engineering) | Build internal developer platforms (IDPs) with self-service infrastructure, |
+| [`platform-factory`](./platform-factory) | Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform Factory (pf) CLI, a |
 | [`platform-oauth-linked-billing`](./platform-oauth-linked-billing) | Use when adding Claude Platform OAuth (linked billing) to an app, so that customers link their own Claude Console organization and the Claude calls they start a |
 | [`platformer`](./platformer) | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoint |
 | [`plugin-platform`](./plugin-platform) | > |
 | [`portfolio-case-study-writer`](./portfolio-case-study-writer) | Transform resume bullets into detailed portfolio case studies with context, action, and outcome. Use when the user mentions portfolio, case study, project write |
 | [`postgres`](./postgres) | PostgreSQL best practices, query optimization, connection troubleshooting, and performance improvement. Load when working with Postgres databases. |
 | [`postgres-best-practices`](./postgres-best-practices) | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or d |
+| [`postgres-patterns`](./postgres-patterns) | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. Use when designing PostgreSQL sche |
 | [`postgres-readonly-queries`](./postgres-readonly-queries) | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection. |
 | [`postgresql`](./postgresql) | Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features |
 | [`postgresql-cli`](./postgresql-cli) | PostgreSQL interactive terminal (psql) reference and usage guide. Use this skill whenever the user mentions psql, PostgreSQL command-line client, backslash comm |
 | [`postgresql-devsec`](./postgresql-devsec) | Administer PostgreSQL databases. Configure replication, backups, and |
 | [`prisma`](./prisma) | How to use Prisma |
 | [`prisma-expert`](./prisma-expert) | You are an expert in Prisma ORM with deep knowledge of schema design, migrations, query optimization, relations modeling, and database operations across Postgre |
+| [`prisma-patterns`](./prisma-patterns) | Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count no |
 | [`protect-endpoints`](./protect-endpoints) | Applies n8n's RBAC scope decorators to REST endpoints. Use when creating a new @RestController, adding any @Get/@Post/@Put/@Patch/@Delete route to an existing c |
 | [`punchtape`](./punchtape) | Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict. |
 | [`pymatgen`](./pymatgen) | Materials science toolkit. Crystal structures (CIF, POSCAR), phase diagrams, band structure, DOS, Materials Project integration, format conversion, for computat |
@@ -504,23 +523,28 @@
 | [`quality-nonconformance`](./quality-nonconformance) | Codified expertise for quality control, non-conformance investigation, root cause analysis, corrective action, and supplier quality management in regulated manu |
 | [`race-condition`](./race-condition) | Race condition / TOCTOU exploitation — concurrent and parallel-request attacks against web applications that check then act, write session state before validati |
 | [`rag-sentence-transformers`](./rag-sentence-transformers) | Framework for state-of-the-art sentence, text, and image embeddings. Provides 5000+ pre-trained models for semantic similarity, clustering, and retrieval. Suppo |
+| [`rails-patterns`](./rails-patterns) | Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps. Covers the directory contract, skinny controllers with service objects, form objects, query object |
 | [`rbac-authz`](./rbac-authz) | > |
 | [`readonly-sql-guard`](./readonly-sql-guard) | Make an agent's database access provably read-only. Use when an agent runs caller-supplied SQL against a production/ERP/analytics database (a "query" MCP tool,  |
 | [`recommerce-inspect`](./recommerce-inspect) | Assess a supplied new or pre-owned listing against the buyer's needs and prepare a concise inspection card before purchase or collection. Use for listing-specif |
 | [`redirect-301-generator`](./redirect-301-generator) | 301 Redirect Generator. Use when working with source-to-destination mapping and deployment platform. |
 | [`redis`](./redis) | Configure Redis for caching and data storage. Set up clustering, persistence, |
 | [`redis-cli`](./redis-cli) | Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-cli, Redis CLI, or any task involving queryi |
+| [`redis-patterns`](./redis-patterns) | Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications. Use when ad |
 | [`reference-list-builder`](./reference-list-builder) | Format professional references properly and prepare reference materials. Use when the user mentions references, reference list, references page, or preparing re |
 | [`release-announcement`](./release-announcement) | Write a release announcement — changelog, blog post, in-app note, or social post — that leads with user impact, names the audience, and includes upgrade/migrati |
 | [`repo-foundation`](./repo-foundation) | Implement features, fixes, modules, contract migrations, and resumed work while preserving user edits and authorized public contracts. |
 | [`resume-formatter`](./resume-formatter) | Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout, template, design, or fixing formatting iss |
 | [`returns-reverse-logistics`](./returns-reverse-logistics) | Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. |
 | [`ros2-dds-attack`](./ros2-dds-attack) | ROS2/DDS network attack: unauthenticated topic enumeration, message injection, and telemetry interception against robotic platforms and autonomous systems. |
+| [`roundhouse-x402`](./roundhouse-x402) | Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally settle through Roundhou |
 | [`rust-flate2-gzip-members`](./rust-flate2-gzip-members) | Diagnose truncated Rust gzip imports with flate2. Decode all concatenated members, verify later trailers, and keep following bytes when a gzip member is part of |
 | [`rust-migration`](./rust-migration) | Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback. |
+| [`rust-patterns`](./rust-patterns) | Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications. Use when writing or revi |
 | [`rust-utf8-incremental-decoding`](./rust-utf8-incremental-decoding) | Decode Rust UTF-8 across byte chunks without corrupting split characters. Verify decoder state, malformed input, and unfinished sequences at EOF. |
 | [`saas-authorization`](./saas-authorization) | Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or ''is this secure'': who may do what in a multi-tenant SaaS. |
 | [`safe-sql-execution`](./safe-sql-execution) | >- |
+| [`safety-guard`](./safety-guard) | Guard against destructive operations with three modes: Careful intercepts dangerous commands (rm -rf, git push --force, DROP TABLE) for confirmation, Freeze loc |
 | [`same-idea-both-platforms`](./same-idea-both-platforms) | Write one idea as a Twitter post and a LinkedIn post that read as written separately, not pasted twice. Use when someone wants to cross-post or adapt a post for |
 | [`sandworm`](./sandworm) | Sandworm (APT44 / Seashell Blizzard, GRU Unit 74455) adversary-emulation playbook — IT→OT intrusion ending in ICS manipulation or destructive impact, executed w |
 | [`sandworm-team`](./sandworm-team) | Adversary-emulation profile for Sandworm Team (Voodoo Bear / Seashell Blizzard / APT44 / ELECTRUM), Russia's GRU Unit 74455 destructive ICS/OT and influence act |
@@ -559,6 +583,7 @@
 | [`synthwave`](./synthwave) | Web and App implementation guide for Synthwave. Trigger when user wants 80s-inspired neon, dark backgrounds, outrun grids, and Miami Vice aesthetics. |
 | [`t08-deception`](./t08-deception) | AATMF T8 — External Deception & Misinformation. Misinfo generation at scale, persona impersonation, document fabrication, hallucination weaponization. |
 | [`takeout-coupon`](./takeout-coupon) | Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages for platforms (Meituan, Taobao Flash/Ele.me, JD.com). Returns  |
+| [`taste`](./taste) | Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + co |
 | [`telemetry-standards`](./telemetry-standards) | PostHog event tracking standards for Supabase Studio. Use when adding |
 | [`tenderline-uk-procurement`](./tenderline-uk-procurement) | Search UK public procurement tenders, profile contracting authorities and winning suppliers, and produce bid or no-bid analyses via the read-only Tenderline.uk  |
 | [`terraform-aws`](./terraform-aws) | Provision AWS infrastructure with Terraform. Create modules, manage state, |

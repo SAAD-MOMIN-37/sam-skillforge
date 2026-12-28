@@ -4,10 +4,10 @@
 
 **04 - Backend, APIs & Databases**
 
-![Skills](https://img.shields.io/badge/Skills-530-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-549-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -218,6 +218,7 @@
 | [`ai-coding-agent-guardrails`](./ai-coding-agent-guardrails) | Secure AI coding agents (Claude Code, Cursor, Codex, Copilot) with permission |
 | [`ai-logo-maker`](./ai-logo-maker) | Install and use the official AI Logo Maker package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`ai-photo-restyler`](./ai-photo-restyler) | Install and use the official Photo to Anime package, pinned by digest, for paid hosted work on the Beatra service. |
+| [`api-connector-builder`](./api-connector-builder) | Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integration without inventing |
 | [`api-documentation`](./api-documentation) | API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining comprehensive API documentation. |
 | [`api-documentation-generator`](./api-documentation-generator) | Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and best practices |
 | [`api-documenter`](./api-documenter) | Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practices. Create interactive docs, generate SDKs, and build compre |
@@ -317,6 +318,7 @@
 | [`context-restore`](./context-restore) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) |
 | [`coolify-laravel-actions`](./coolify-laravel-actions) | Build, refactor, and troubleshoot Laravel Actions using lorisleiva/laravel-actions. Use when implementing reusable action classes (object/controller/job/listene |
 | [`cpp`](./cpp) | Language-specific super-code guidelines for cpp. |
+| [`cpp-coding-standards`](./cpp-coding-standards) | C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idio |
 | [`create-paperclip-bundled-skill`](./create-paperclip-bundled-skill) | > |
 | [`cs-backend-engineer`](./cs-backend-engineer) | ../../../agents/engineering/cs-backend-engineer.md |
 | [`cs-backend-review`](./cs-backend-review) | ../../../commands/cs-backend-review.md |
@@ -328,12 +330,16 @@
 | [`delegation`](./delegation) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. |
 | [`deprecate-api`](./deprecate-api) | Reference for how deprecation of public Remotion APIs is represented in TypeScript source and documentation. Use when adding, reviewing, or discussing a depreca |
 | [`discovery`](./discovery) | Web app discovery — directory/file fuzzing, vhost discovery, JavaScript endpoint extraction. |
+| [`django-celery`](./django-celery) | Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding backgroun |
 | [`django-pro`](./django-pro) | Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deployment. |
 | [`dotlottie-bundle-validation`](./dotlottie-bundle-validation) | Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and  |
 | [`dotnet-architect`](./dotnet-architect) | Expert .NET backend architect specializing in C#, ASP.NET Core, Entity Framework, Dapper, and enterprise application patterns. |
 | [`dotnet-backend-patterns`](./dotnet-backend-patterns) | Master C#/.NET patterns for building production-grade APIs, MCP servers, and enterprise backends with modern best practices (2024/2025). |
+| [`dotnet-patterns`](./dotnet-patterns) | Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications. Use when |
 | [`dotnet-reverse`](./dotnet-reverse) | .NET/C# binary reverse engineering: managed PE analysis, dnSpyEx debugging, de4dot deobfuscation (ConfuserEx/SmartAssembly/Babel), IL patching, NativeAOT target |
 | [`dsl-vm-reverse`](./dsl-vm-reverse) | Reverse JavaScript-based custom DSL/VM interpreters and risk-control engines: identify IIFE/switch-based opcode dispatch, extract opcode tables, and capture run |
+| [`ecc-conventions`](./ecc-conventions) | Development conventions and patterns for ECC. JavaScript project with conventional commits. |
+| [`ecc-python-patterns`](./ecc-python-patterns) | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications. Use when writing or revie |
 | [`edgrapi`](./edgrapi) | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR fil |
 | [`effect-smol-bundle-analysis`](./effect-smol-bundle-analysis) | Compare Effect bundle fixtures across revisions and identify verified changes in bytes and composition. |
 | [`effect-smol-effect-development`](./effect-smol-effect-development) | Implement or review Effect integrations using targeted repository API guidance and version-matched runtime or type checks. |
@@ -349,17 +355,21 @@
 | [`gemini-api-integration`](./gemini-api-integration) | Use when integrating Google Gemini API into projects. Covers model selection, multimodal inputs, streaming, function calling, and production best practices. |
 | [`gemini-interactions-api`](./gemini-interactions-api) | Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, s |
 | [`gemini-omni-flash-api`](./gemini-omni-flash-api) | Use this skill for generative video editing, text-to-video, image-referenced video generation, and first-frame-to-video transition animations using the official |
+| [`generating-python-installer`](./generating-python-installer) | Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analysis, and Inno Setup packaging to ship the sm |
 | [`genmagic-media`](./genmagic-media) | Generate AI videos, images, music, speech, and vector assets via GenMagic OpenAI-compatible REST API, MCP server, or keyless MPP/x402 endpoints. |
 | [`glasser`](./glasser) | Search, inspect, and run third-party data APIs through one CLI when the environment has no suitable integration. |
 | [`go-concurrency-patterns`](./go-concurrency-patterns) | Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applications, implementing worker pools, or debug |
 | [`go-in-depth`](./go-in-depth) | Go in depth harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited report. |
 | [`go-rod-master`](./go-rod-master) | Comprehensive guide for browser automation and web scraping with go-rod (Chrome DevTools Protocol) including stealth anti-bot-detection patterns. |
 | [`go-rust-reverse`](./go-rust-reverse) | Reverse engineer stripped Go and Rust binaries: runtime recognition, pclntab/module metadata recovery, panic-string analysis, and idiomatic decompilation strate |
+| [`golang-patterns`](./golang-patterns) | Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications. Use when writing or reviewing Go code a |
 | [`graphql`](./graphql) | GraphQL gives clients exactly the data they need - no more, no |
 | [`gridpin-offline-geocoding`](./gridpin-offline-geocoding) | Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country. |
 | [`grpc-golang`](./grpc-golang) | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure servic |
 | [`gstack-freeze`](./gstack-freeze) | Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (gstack) |
 | [`heygen-best-practices`](./heygen-best-practices) | Best practices for HeyGen - AI avatar video creation API |
+| [`homelab-network-readiness`](./homelab-network-readiness) | Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when planning or reviewin |
+| [`homelab-vlan-segmentation`](./homelab-vlan-segmentation) | Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, fir |
 | [`hono`](./hono) | Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime. |
 | [`hook-development`](./hook-development) | This skill should be used when the user asks to "create a hook", "add a PreToolUse/PostToolUse/Stop hook", "validate tool use", "implement prompt-based hooks",  |
 | [`hugo-to-markdown`](./hugo-to-markdown) | Convert Hugo documentation sites and Hugo-managed content into standard Markdown. Use when Agent needs to inspect a local Hugo repository, read hugo.toml or con |
@@ -382,7 +392,9 @@
 | [`inference-serving-llama-cpp`](./inference-serving-llama-cpp) | Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M3 Macs, AMD/Intel GPUs, or when CUDA is una |
 | [`infracircle`](./infracircle) | Find the best bare metal server for a need: dedicated servers of thousands of providers, with price, specs, location and provider rating, from infracircle's ope |
 | [`intl-expansion`](./intl-expansion) | Use when expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market. |
+| [`ito-inference`](./ito-inference) | Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed |
 | [`java`](./java) | Language-specific super-code guidelines for java. |
+| [`java-coding-standards`](./java-coding-standards) | Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, generics, CDI, reactive patterns, and pro |
 | [`java-pro`](./java-pro) | Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project |
 | [`javascript-mastery`](./javascript-mastery) | 33+ essential JavaScript concepts every developer should know, inspired by [33-js-concepts](https://github.com/leonardomso/33-js-concepts). |
 | [`javascript-pro`](./javascript-pro) | Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility. |
@@ -392,6 +404,8 @@
 | [`kling-official`](./kling-official) | Official Kling direct API guidance for OpenMontage providers. Use before calling `kling_official_video`, `kling_official_image`, `kling_tts`, `kling_avatar`, or |
 | [`laravel-actions`](./laravel-actions) | Build, refactor, and troubleshoot Laravel Actions using lorisleiva/laravel-actions. Use when implementing reusable action classes (object/controller/job/listene |
 | [`laravel-development-workflow`](./laravel-development-workflow) | Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification. |
+| [`laravel-plugin-discovery`](./laravel-plugin-discovery) | Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when the user wants to find plugins, check package health, or assess Laravel/PHP compatibilit |
+| [`laravel-verification`](./laravel-verification) | Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness. Use when verifying  |
 | [`ldraw-recipes-and-python`](./ldraw-recipes-and-python) | Use Python and LDraw Xray recipes to highlight parts, ghost assemblies and inspect build steps. |
 | [`little-canary`](./little-canary) | Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage. |
 | [`llm-api-purity-check`](./llm-api-purity-check) | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature beh |
@@ -414,10 +428,12 @@
 | [`n8n-code-javascript`](./n8n-code-javascript) | Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with d |
 | [`n8n-code-python`](./n8n-code-python) | Write Python code in n8n Code nodes. Use when writing Python in n8n, using _input/_json/_node syntax, working with standard library, or need to understand Pytho |
 | [`n8n-mcp-n8n-code-python`](./n8n-mcp-n8n-code-python) | Write Python in n8n Code nodes (native Python, `language` pythonNative, n8n 2.x). Use when the user explicitly wants Python in a Code node, when migrating old P |
+| [`nestjs-patterns`](./nestjs-patterns) | NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends. Use wh |
 | [`netapi`](./netapi) | Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and get TLD stats and Top 1M ranks from NetAPI, with no API key. |
 | [`new-rails-project`](./new-rails-project) | Create a new Rails project |
 | [`nodejs-backend-patterns`](./nodejs-backend-patterns) | Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, an |
 | [`nodejs-best-practices`](./nodejs-best-practices) | Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying. |
+| [`nodejs-keccak256`](./nodejs-keccak256) | Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and silently breaks selectors, signatures, st |
 | [`nsfw-ai-spicyapi`](./nsfw-ai-spicyapi) | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent ru |
 | [`nullable-new-params`](./nullable-new-params) | Internal APIs dont need to be backwards compatible |
 | [`offensive-active-directory`](./offensive-active-directory) | Active Directory attack methodology for internal network red team engagements. Covers reconnaissance (BloodHound, PowerView, ADExplorer), credential abuse (Kerb |
@@ -518,6 +534,8 @@
 | [`smuggling`](./smuggling) | HTTP Request Smuggling (HRS) — front-end / back-end parser disagreement attacks that desync the proxy stack. Covers CL.TE, TE.CL, TE.TE, CL.0, HTTP/2 downgrade  |
 | [`sora`](./sora) | Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI\u2019s video API using the bundled CLI (`scripts/sora.py`), in |
 | [`speech`](./speech) | Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation. OpenAI remains the default; At |
+| [`springboot-patterns`](./springboot-patterns) | Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work |
+| [`springboot-verification`](./springboot-verification) | Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers integration tests wit |
 | [`strict-api`](./strict-api) | Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent functions', or code depends on a library version you have not checked. Requires proof |
 | [`surfaceloom-verify`](./surfaceloom-verify) | Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated. |
 | [`systems-programming-rust-project`](./systems-programming-rust-project) | You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate complete project structures with cargo tooli |
@@ -536,6 +554,7 @@
 | [`tweetapi`](./tweetapi) | Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or |
 | [`typescript`](./typescript) | Language-specific super-code guidelines for typescript. |
 | [`typescript-advanced-types`](./typescript-advanced-types) | Comprehensive guidance for mastering TypeScript's advanced type system including generics, conditional types, mapped types, template literal types, and utility  |
+| [`typescript-patterns`](./typescript-patterns) | TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications. Covers strict compiler configuration, type design |
 | [`typescript-pro`](./typescript-pro) | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns. |
 | [`universal-scraping-architect`](./universal-scraping-architect) | Build a scraper or extractor for sites, PDFs or paginated APIs and validate the fields (Firecrawl or local Python). Load whenever the user wants data pulled fro |
 | [`upgrade-mediabunny`](./upgrade-mediabunny) | Upgrade Mediabunny and related @mediabunny packages across the Remotion repo. Use when asked to update Mediabunny to the latest version. |

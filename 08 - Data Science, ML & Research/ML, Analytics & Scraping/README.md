@@ -4,10 +4,10 @@
 
 **08 - Data Science, ML & Research**
 
-![Skills](https://img.shields.io/badge/Skills-337-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-346-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
-[Vault Root](../../README.md) · [08 - Data Science, ML & Research](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+[Vault Root](../../README.md) · [08 - Data Science, ML & Research](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 </div>
 
@@ -211,14 +211,17 @@
 | [`data-processing-ray-data`](./data-processing-ray-data) | Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch, TensorFlow. |
 | [`data-quality-frameworks`](./data-quality-frameworks) | Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data quality pipelines, implementing validation rule |
 | [`data-scientist`](./data-scientist) | Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analysis, predictive modeling, and business intel |
+| [`data-scraper-agent`](./data-scraper-agent) | Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on a schedule, enriche |
 | [`data-storytelling`](./data-storytelling) | Transform raw data into compelling narratives that drive decisions and inspire action. |
 | [`data-structure-protocol`](./data-structure-protocol) | Give agents persistent structural memory of a codebase — navigate dependencies, track public APIs, and understand why connections exist without re-reading the w |
 | [`data-table-manager`](./data-table-manager) | >- |
+| [`data-throughput-accelerator`](./data-throughput-accelerator) | Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating t |
 | [`dbt-transformation-patterns`](./dbt-transformation-patterns) | Production-ready patterns for dbt (data build tool) including model organization, testing strategies, documentation, and incremental processing. |
 | [`defuddle`](./defuddle) | Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to save tokens. Use instead of WebFetch when the user provides |
 | [`developer-sandbox`](./developer-sandbox) | Design and build interactive playgrounds that let developers experience your product without commitment. This skill covers playground architecture, pre-populate |
 | [`dextrading-copy-trading`](./dextrading-copy-trading) | Vet on-chain traders before copying them: a wallet report card with red flags, side-by-side comparison, and copy groups that buy only when several traders agree |
 | [`duckdb-analytics`](./duckdb-analytics) | Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cur |
+| [`ecc-exa-search`](./ecc-exa-search) | Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered de |
 | [`etsy-search-listings`](./etsy-search-listings) | Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-search-scraper (MCP). Needs an Apify token; Act |
 | [`etsy-shop-sales-history`](./etsy-shop-sales-history) | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP panel snapshot). Needs an Apify token; Actor ru |
 | [`exa-search`](./exa-search) | Semantic search, similar content discovery, and structured research using Exa API. Use when you need semantic/embeddings-based search, finding similar content,  |
@@ -245,6 +248,7 @@
 | [`hasdata`](./hasdata) | Use HasData APIs for web scraping and structured web data extraction. |
 | [`hasdata-cli`](./hasdata-cli) | Command-line access to search, scraping, and structured web data. |
 | [`havoc`](./havoc) | Havoc C2 framework (C5pider/Havoc) — modern Sliver/CS alternative, Demon agent with indirect syscalls, sleep obfuscation (Ekko/Zilean/FOLIAGE), Donut PIC loader |
+| [`hexagonal-architecture`](./hexagonal-architecture) | Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testable use-case orchestration across TypeScri |
 | [`histolab`](./histolab) | Digital pathology image processing toolkit for whole slide images (WSI). Use this skill when working with histopathology slides, processing H&E or IHC stained t |
 | [`html-dialog-confirmation-result`](./html-dialog-confirmation-result) | Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current result, pending action, and focus across repeated opens. |
 | [`html-form-submit-intent`](./html-form-submit-intent) | Preserve which HTML submit button was used when clicks, Enter, or a scripted submit choose different actions on the same form. |
@@ -260,6 +264,7 @@
 | [`ikea-style-manual`](./ikea-style-manual) | Create a printable IKEA-style visual booklet from an approved how-to using offline HTML, inline SVG, large step numbers and paired correct and incorrect example |
 | [`inventory-stock-reconciliation`](./inventory-stock-reconciliation) | Stock reconciliation register: count date, item, warehouse, book vs physical quantity, variance quantity and value, variance reason, damage and expiry, adjustme |
 | [`it-manager-pro`](./it-manager-pro) | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadership for the 2026 digital era. |
+| [`ito-baskets`](./ito-baskets) | Read-only Itô basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-supplied research or a watchlist, build a so |
 | [`jarbird-cost-guard`](./jarbird-cost-guard) | Compare live OpenRouter and JarBird model prices, flag top-up fee drag and long-context cost cliffs, and check data-retention requirements using read-only publi |
 | [`joinguard`](./joinguard) | Answer data questions from a SQL database with checked SQL. Use for how much, how many, top or trend questions, or to check an analytics query before trusting i |
 | [`jupyter-notebook`](./jupyter-notebook) | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and r |
@@ -274,6 +279,7 @@
 | [`markdown-html-orchestrator`](./markdown-html-orchestrator) | Use when the user wants a markdown file turned into a single-file interactive HTML page (document, code review or slide deck). Classifies it with doctype_classi |
 | [`marketingskills-analytics`](./marketingskills-analytics) | When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans,  |
 | [`mcd-secret-menu-lab`](./mcd-secret-menu-lab) | Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutrition. Use for recreating food hacks or exp |
+| [`ml-adoption-playbook`](./ml-adoption-playbook) | End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML codebases. Covers problem framing, data readin |
 | [`ml-engineer`](./ml-engineer) | Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and monitoring. |
 | [`ml-model-extraction`](./ml-model-extraction) | Extract a functional clone of a black-box ML model via prediction API queries, and infer whether specific records were in the training set (membership inference |
 | [`ml-pipeline-workflow`](./ml-pipeline-workflow) | Complete end-to-end MLOps pipeline orchestration from data preparation through model deployment. |
@@ -298,6 +304,7 @@
 | [`post-quantum-crypto-research`](./post-quantum-crypto-research) | Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-quantum audit skill with sourced changes. |
 | [`post-quantum-cryptography-check`](./post-quantum-cryptography-check) | Read-only check of whether a project's public site, API or MCP endpoint is ready for post-quantum cryptography and protected in transit, with a level from 0 to  |
 | [`product-analytics`](./product-analytics) | Adding analytics, session recordings, heatmaps, ''what did users do'', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent |
+| [`project-guidelines-example`](./project-guidelines-example) | Project-specific skill template covering architecture, patterns, testing, and deployment guidance. |
 | [`prospecting`](./prospecting) | When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the proble |
 | [`pyopenms`](./pyopenms) | Python interface to OpenMS for mass spectrometry data analysis. Use for LC-MS/MS proteomics and metabolomics workflows including file handling (mzML, mzXML, mzT |
 | [`pytdc`](./pytdc) | Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecular oracles, for therapeutic ML and pharma |
@@ -306,6 +313,7 @@
 | [`qutip`](./qutip) | Quantum mechanics simulations and analysis using QuTiP (Quantum Toolbox in Python). Use when working with quantum systems including: (1) quantum states (kets, b |
 | [`radar-satellite-analysis`](./radar-satellite-analysis) | Interpret weather radar and satellite observations by validating product metadata and geometry, deriving storm and cloud structures, tracking evolution, and qua |
 | [`ralph-loop-yylo`](./ralph-loop-yylo) | Execute exactly one explicitly assigned YYLO Ledger task through the |
+| [`recursive-decision-ledger`](./recursive-decision-ledger) | Run repeated rollouts ("Prime Gauss" style recursive prompting) while keeping an append-only decision ledger of trials, marks, coherence checks, and promotion g |
 | [`regional-marketplace-product-research`](./regional-marketplace-product-research) | Product listings, prices, sellers and reviews from marketplaces not in apify-ecommerce: AliExpress, Mercado Libre, Douyin Shop, Myntra, Shopee, Jumia, SHEIN, Ta |
 | [`reports-analytics`](./reports-analytics) | Report register: type, source modules, owner, audience, frequency, last and next run and report link. Use for reporting governance. |
 | [`resume-quantifier`](./resume-quantifier) | Find opportunities to add metrics and estimate numbers when exact data is unavailable. Use when the user wants to quantify achievements, add numbers, percentage |
@@ -337,6 +345,7 @@
 | [`tavily-sdk`](./tavily-sdk) | Build production-ready Tavily integrations with best practices baked in. Reference documentation for developers using coding assistants to implement web search, |
 | [`tavily-search`](./tavily-search) | / |
 | [`tavily-web`](./tavily-web) | Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you need to search the web for current information, extracting co |
+| [`terminal-ops`](./terminal-ops) | Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact  |
 | [`text-to-html-converter`](./text-to-html-converter) | Text to HTML Converter. Use when working with plain text and optional structure preferences. |
 | [`tianji-ziwei`](./tianji-ziwei) | Compute Ziwei Doushu (紫微斗数) natal, decadal and yearly charts, or Tianji Yangzhai 64-hexagram layout lookups, with a pinned local CLI instead of guessing lunar d |
 | [`timemoat`](./timemoat) | Query zero-login historical diffs and verified snapshots across 44 longitudinal datasets (developer supply-chain registries, LLM rates, cloud SLA edits, equipme |
