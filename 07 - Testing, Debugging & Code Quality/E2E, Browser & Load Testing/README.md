@@ -1,6 +1,26 @@
-# 07 - Testing, Debugging & Code Quality / E2E, Browser & Load Testing
+<div align="center">
 
-**320 skills** · [Back to 07 - Testing, Debugging & Code Quality](../README.md) · [Back to Vault Root](../../README.md)
+# E2E, Browser & Load Testing
+
+**07 - Testing, Debugging & Code Quality**
+
+![Skills](https://img.shields.io/badge/Skills-320-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [07 - Testing, Debugging & Code Quality](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 Claude-BugHunter-apk-redteam-pipeline
+```
+
+---
 
 | Skill | Description |
 |---|---|

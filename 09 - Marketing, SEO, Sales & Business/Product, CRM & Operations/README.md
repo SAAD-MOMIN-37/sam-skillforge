@@ -1,6 +1,26 @@
-# 09 - Marketing, SEO, Sales & Business / Product, CRM & Operations
+<div align="center">
 
-**242 skills** · [Back to 09 - Marketing, SEO, Sales & Business](../README.md) · [Back to Vault Root](../../README.md)
+# Product, CRM & Operations
+
+**09 - Marketing, SEO, Sales & Business**
+
+![Skills](https://img.shields.io/badge/Skills-242-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 Claude-BugHunter-hunt-business-logic
+```
+
+---
 
 | Skill | Description |
 |---|---|

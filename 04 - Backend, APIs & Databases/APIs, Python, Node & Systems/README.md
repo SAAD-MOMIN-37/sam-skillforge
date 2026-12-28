@@ -1,6 +1,26 @@
-# 04 - Backend, APIs & Databases / APIs, Python, Node & Systems
+<div align="center">
 
-**478 skills** · [Back to 04 - Backend, APIs & Databases](../README.md) · [Back to Vault Root](../../README.md)
+# APIs, Python, Node & Systems
+
+**04 - Backend, APIs & Databases**
+
+![Skills](https://img.shields.io/badge/Skills-478-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 a4a
+```
+
+---
 
 | Skill | Description |
 |---|---|

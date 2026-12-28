@@ -1,6 +1,26 @@
-# 01 - AI, Agents & LLMs / Media, Voice & Workflow Automation
+<div align="center">
 
-**303 skills** · [Back to 01 - AI, Agents & LLMs](../README.md) · [Back to Vault Root](../../README.md)
+# Media, Voice & Workflow Automation
+
+**01 - AI, Agents & LLMs**
+
+![Skills](https://img.shields.io/badge/Skills-304-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 add-product-e2e-eval
+```
+
+---
 
 | Skill | Description |
 |---|---|
@@ -253,6 +273,7 @@
 | [`logic-explain`](./logic-explain) | Explain what a specific piece of code actually does for a given input by producing a step-by-step execution trace (interprocedural, with name resolution and typ |
 | [`martllm-media`](./martllm-media) | Choose MartLLM media endpoints, compare image, video, music and speech quotes, and submit approved requests with a hard price limit and bounded polling. |
 | [`modellix`](./modellix) | Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download). |
+| [`moneyprinter-turbo`](./moneyprinter-turbo) | Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, |
 | [`multi-agent-architect`](./multi-agent-architect) | Design and optimize production-grade multi-agent systems with LangGraph, LangChain, and DeepAgents for complex AI workflows. |
 | [`n8n-code-nodes-official`](./n8n-code-nodes-official) | Use when the user reaches for a Code node, mentions writing JavaScript or Python in n8n, or any custom logic comes up in workflow design. Triggers on "Code node |
 | [`n8n-code-tool`](./n8n-code-tool) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. |

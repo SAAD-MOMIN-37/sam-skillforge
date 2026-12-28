@@ -1,6 +1,26 @@
-# 10 - Docs, Content & Productivity / Planning, Notes & Utilities
+<div align="center">
 
-**399 skills** · [Back to 10 - Docs, Content & Productivity](../README.md) · [Back to Vault Root](../../README.md)
+# Planning, Notes & Utilities
+
+**10 - Docs, Content & Productivity**
+
+![Skills](https://img.shields.io/badge/Skills-399-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [10 - Docs, Content & Productivity](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 a2a
+```
+
+---
 
 | Skill | Description |
 |---|---|

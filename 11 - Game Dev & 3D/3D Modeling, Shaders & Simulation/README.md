@@ -1,6 +1,26 @@
-# 11 - Game Dev & 3D / 3D Modeling, Shaders & Simulation
+<div align="center">
 
-**336 skills** · [Back to 11 - Game Dev & 3D](../README.md) · [Back to Vault Root](../../README.md)
+# 3D Modeling, Shaders & Simulation
+
+**11 - Game Dev & 3D**
+
+![Skills](https://img.shields.io/badge/Skills-336-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 2d-games
+```
+
+---
 
 | Skill | Description |
 |---|---|

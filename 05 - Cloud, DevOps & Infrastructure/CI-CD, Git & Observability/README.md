@@ -1,6 +1,26 @@
-# 05 - Cloud, DevOps & Infrastructure / CI-CD, Git & Observability
+<div align="center">
 
-**308 skills** · [Back to 05 - Cloud, DevOps & Infrastructure](../README.md) · [Back to Vault Root](../../README.md)
+# CI-CD, Git & Observability
+
+**05 - Cloud, DevOps & Infrastructure**
+
+![Skills](https://img.shields.io/badge/Skills-308-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 accept-web-renderer-prs
+```
+
+---
 
 | Skill | Description |
 |---|---|

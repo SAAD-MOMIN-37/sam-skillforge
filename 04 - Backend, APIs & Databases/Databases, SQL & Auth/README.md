@@ -1,6 +1,26 @@
-# 04 - Backend, APIs & Databases / Databases, SQL & Auth
+<div align="center">
 
-**476 skills** · [Back to 04 - Backend, APIs & Databases](../README.md) · [Back to Vault Root](../../README.md)
+# Databases, SQL & Auth
+
+**04 - Backend, APIs & Databases**
+
+![Skills](https://img.shields.io/badge/Skills-476-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 access-control
+```
+
+---
 
 | Skill | Description |
 |---|---|

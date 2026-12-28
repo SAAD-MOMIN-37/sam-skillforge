@@ -1,6 +1,26 @@
-# 09 - Marketing, SEO, Sales & Business / SEO, Content & Social
+<div align="center">
 
-**567 skills** · [Back to 09 - Marketing, SEO, Sales & Business](../README.md) · [Back to Vault Root](../../README.md)
+# SEO, Content & Social
+
+**09 - Marketing, SEO, Sales & Business**
+
+![Skills](https://img.shields.io/badge/Skills-567-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 ad-creative
+```
+
+---
 
 | Skill | Description |
 |---|---|

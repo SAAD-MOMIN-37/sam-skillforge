@@ -1,6 +1,26 @@
-# 01 - AI, Agents & LLMs / Agent Orchestration & Swarms
+<div align="center">
 
-**1207 skills** · [Back to 01 - AI, Agents & LLMs](../README.md) · [Back to Vault Root](../../README.md)
+# Agent Orchestration & Swarms
+
+**01 - AI, Agents & LLMs**
+
+![Skills](https://img.shields.io/badge/Skills-1207-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 00-andruia-consultant
+```
+
+---
 
 | Skill | Description |
 |---|---|

@@ -1,6 +1,26 @@
-# 07 - Testing, Debugging & Code Quality / Debugging, Refactoring & Code Review
+<div align="center">
 
-**377 skills** · [Back to 07 - Testing, Debugging & Code Quality](../README.md) · [Back to Vault Root](../../README.md)
+# Debugging, Refactoring & Code Review
+
+**07 - Testing, Debugging & Code Quality**
+
+![Skills](https://img.shields.io/badge/Skills-377-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [07 - Testing, Debugging & Code Quality](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 Claude-BugHunter-bb-methodology
+```
+
+---
 
 | Skill | Description |
 |---|---|

@@ -1,7 +1,7 @@
 {
-  "total": 10058,
+  "total": 10059,
   "categories": {
-    "01 - AI, Agents & LLMs": 2477,
+    "01 - AI, Agents & LLMs": 2478,
     "02 - Frontend, UI & Design": 848,
     "03 - Mobile & Native Apps": 255,
     "04 - Backend, APIs & Databases": 1032,
@@ -14350,6 +14350,13 @@
       "subcategory": "Media, Voice & Workflow Automation",
       "path": "01 - AI, Agents & LLMs/Media, Voice & Workflow Automation/modellix",
       "description": "Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download)."
+    },
+    {
+      "name": "moneyprinter-turbo",
+      "category": "01 - AI, Agents & LLMs",
+      "subcategory": "Media, Voice & Workflow Automation",
+      "path": "01 - AI, Agents & LLMs/Media, Voice & Workflow Automation/moneyprinter-turbo",
+      "description": "Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form,"
     },
     {
       "name": "multi-agent-architect",

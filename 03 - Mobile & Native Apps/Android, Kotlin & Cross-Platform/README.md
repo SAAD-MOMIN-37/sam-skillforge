@@ -1,6 +1,26 @@
-# 03 - Mobile & Native Apps / Android, Kotlin & Cross-Platform
+<div align="center">
 
-**138 skills** · [Back to 03 - Mobile & Native Apps](../README.md) · [Back to Vault Root](../../README.md)
+# Android, Kotlin & Cross-Platform
+
+**03 - Mobile & Native Apps**
+
+![Skills](https://img.shields.io/badge/Skills-138-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 add-effect
+```
+
+---
 
 | Skill | Description |
 |---|---|

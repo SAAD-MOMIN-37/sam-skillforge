@@ -1,6 +1,26 @@
-# 12 - General & Utilities / General Tools & Helpers
+<div align="center">
 
-**352 skills** · [Back to 12 - General & Utilities](../README.md) · [Back to Vault Root](../../README.md)
+# General Tools & Helpers
+
+**12 - General & Utilities**
+
+![Skills](https://img.shields.io/badge/Skills-352-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [12 - General & Utilities](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 Graft-learn
+```
+
+---
 
 | Skill | Description |
 |---|---|

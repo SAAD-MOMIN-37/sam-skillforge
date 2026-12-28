@@ -2,6 +2,15 @@
 
 <img src="./assets/hero.svg" width="100%" alt="sam-skillforge"/>
 
+<br/>
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-SAAD--MOMIN--37%2Fsam--skillforge-247BFF?style=for-the-badge&logo=github)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
+[![Total Skills](https://img.shields.io/badge/Skills-10,059-0EA5E9?style=for-the-badge)](./catalog.json)
+[![Domains](https://img.shields.io/badge/Domains-12-10B981?style=for-the-badge)](#end-to-end-categorization)
+[![Subcategories](https://img.shields.io/badge/Subcategories-32-8B5CF6?style=for-the-badge)](#end-to-end-categorization)
+
+[Launch Film](./assets/sam-skillforge-launch.mp4) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [Tools & Libraries](./TOOLS_AND_LIBRARIES.md)
+
 </div>
 
 <br/>
@@ -25,34 +34,30 @@
 
 ---
 
-## Agent-Specific Setup (Separate Guides per AI Tool)
+## Agent-Specific Setup
 
 Every AI coding agent reads skills **one level deep** (`<agent-skills-dir>/<skill-name>/SKILL.md`). Instead of duplicating files across tools, `sam-skillforge` stores everything once and links active skills via **Windows Directory Junctions (`mklink /J`)**—taking **0 extra disk space**.
 
 ### 1. Claude Code (`~/.claude/skills`)
-- **Where Claude Code reads skills:** `C:\Users\<User>\.claude\skills\<skill-name>\SKILL.md`
-- **Recommended active skills:** Security & Red-Teaming (`trailofbits`, `Claude-BugHunter`), Workflow (`superpowers`, `gsd`, `cinetic`, `developing-with-streamlit`), LinkedIn (`li-*`), and Design (`stitch-*`, `taste-design`).
-- **Link a skill for Claude Code:**
+- **Skill Path:** `C:\Users\<User>\.claude\skills\<skill-name>\SKILL.md`
+- **Recommended Packs:** Security & Red-Teaming (`trailofbits`, `Claude-BugHunter`), Workflow (`superpowers`, `gsd`, `cinetic`, `developing-with-streamlit`), LinkedIn (`li-*`), Design (`stitch-*`, `taste-design`).
+- **Link Command:**
   ```powershell
-  # Link to all 4 main agents (including Claude Code)
   .\link-skill.ps1 playwright-skill
-
-  # Or link only to Claude Code manually
-  cmd /c mklink /J "$env:USERPROFILE\.claude\skills\playwright-skill" "$env:USERPROFILE\Desktop\All Skills\07 - Testing, Debugging & Code Quality\E2E, Browser & Load Testing\playwright-skill"
   ```
 
 ### 2. Gemini & Antigravity (`~/.gemini/antigravity/skills` & `~/.agents/skills`)
-- **Where Antigravity / Gemini reads skills:**
+- **Skill Paths:**
   - `~/.gemini/antigravity/skills/<skill-name>/SKILL.md`
-  - `~/.agents/skills/<skill-name>/SKILL.md` (shared canonical agent directory)
-- **Recommended active skills:** `anatomy`, `design-md`, `react-vite-dashboard`, `remotion`, `shadcn-ui`, `stitch-*`, `developing-with-streamlit`.
-- **Note on context budget:** Avoid linking all 10,058 skills at once—keep ~30–100 active skills linked so Antigravity/Gemini loads fast without truncating your skill list.
+  - `~/.agents/skills/<skill-name>/SKILL.md`
+- **Recommended Packs:** `anatomy`, `design-md`, `react-vite-dashboard`, `remotion`, `shadcn-ui`, `stitch-*`, `developing-with-streamlit`.
+- **Context Tip:** Keep ~30–100 active skills linked at a time so Antigravity/Gemini loads fast without truncating your skill list.
 
 ### 3. Codex, Cursor, Hermes & Other Agents (`~/.codex`, `~/.hermes`, `~/.adal`, `~/.kiro`, `~/.roo`)
-- **Where they read skills:**
+- **Skill Paths:**
   - **OpenAI Codex:** `~/.codex/skills/<skill-name>/SKILL.md`
   - **Hermes:** `~/.hermes/skills/<skill-name>/SKILL.md`
-  - **Cursor / Kiro / Roo / Adal / 40+ others:** `~/.<agent>/skills/<skill-name>/SKILL.md` (many automatically share `~/.agents/skills` via junctions).
+  - **Cursor / Kiro / Roo / Adal / 40+ others:** `~/.<agent>/skills/<skill-name>/SKILL.md`
 - **Link across all agents in one command:**
   ```powershell
   .\link-skill.ps1 -Search seo
@@ -61,13 +66,13 @@ Every AI coding agent reads skills **one level deep** (`<agent-skills-dir>/<skil
 
 ---
 
-## End-to-End Categorization (10,058 Skills · 12 Domains · 32 Subcategories)
+## End-to-End Categorization
 
-Every skill lives at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and is indexed in [`catalog.json`](./catalog.json).
+All **10,059 skills** live at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and are indexed in [`catalog.json`](./catalog.json).
 
 | Domain | Skills | Subcategories |
 |---|---:|---|
-| [**01 - AI, Agents & LLMs**](./01%20-%20AI%2C%20Agents%20%26%20LLMs/README.md) | **2,477** | [Agent Orchestration & Swarms (1207)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/Agent%20Orchestration%20%26%20Swarms/README.md) · [MCP, Memory & Context (592)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/MCP%2C%20Memory%20%26%20Context/README.md) · [Media, Voice & Workflow Automation (303)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/Media%2C%20Voice%20%26%20Workflow%20Automation/README.md) · [Prompting, Evals & LLMs (375)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/Prompting%2C%20Evals%20%26%20LLMs/README.md) |
+| [**01 - AI, Agents & LLMs**](./01%20-%20AI%2C%20Agents%20%26%20LLMs/README.md) | **2,478** | [Agent Orchestration & Swarms (1207)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/Agent%20Orchestration%20%26%20Swarms/README.md) · [MCP, Memory & Context (592)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/MCP%2C%20Memory%20%26%20Context/README.md) · [Media, Voice & Workflow Automation (304)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/Media%2C%20Voice%20%26%20Workflow%20Automation/README.md) · [Prompting, Evals & LLMs (375)](./01%20-%20AI%2C%20Agents%20%26%20LLMs/Prompting%2C%20Evals%20%26%20LLMs/README.md) |
 | [**02 - Frontend, UI & Design**](./02%20-%20Frontend%2C%20UI%20%26%20Design/README.md) | **848** | [Motion, Video & Isometric Graphics (326)](./02%20-%20Frontend%2C%20UI%20%26%20Design/Motion%2C%20Video%20%26%20Isometric%20Graphics/README.md) · [React, Next.js & Web Frameworks (144)](./02%20-%20Frontend%2C%20UI%20%26%20Design/React%2C%20Next.js%20%26%20Web%20Frameworks/README.md) · [UI Systems, Design & Accessibility (378)](./02%20-%20Frontend%2C%20UI%20%26%20Design/UI%20Systems%2C%20Design%20%26%20Accessibility/README.md) |
 | [**03 - Mobile & Native Apps**](./03%20-%20Mobile%20%26%20Native%20Apps/README.md) | **255** | [Android, Kotlin & Cross-Platform (138)](./03%20-%20Mobile%20%26%20Native%20Apps/Android%2C%20Kotlin%20%26%20Cross-Platform/README.md) · [iOS, macOS & Swift (117)](./03%20-%20Mobile%20%26%20Native%20Apps/iOS%2C%20macOS%20%26%20Swift/README.md) |
 | [**04 - Backend, APIs & Databases**](./04%20-%20Backend%2C%20APIs%20%26%20Databases/README.md) | **1,032** | [APIs, Python, Node & Systems (478)](./04%20-%20Backend%2C%20APIs%20%26%20Databases/APIs%2C%20Python%2C%20Node%20%26%20Systems/README.md) · [Databases, SQL & Auth (476)](./04%20-%20Backend%2C%20APIs%20%26%20Databases/Databases%2C%20SQL%20%26%20Auth/README.md) · [Payments & Integrations (78)](./04%20-%20Backend%2C%20APIs%20%26%20Databases/Payments%20%26%20Integrations/README.md) |
@@ -85,7 +90,7 @@ Every skill lives at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and is index
 ## Quick Start (`link-skill.ps1`)
 
 ```powershell
-# 1. Search all 10,058 skills by keyword
+# 1. Search all 10,059 skills by keyword
 .\link-skill.ps1 -Search playwright
 
 # 2. Link a skill into .agents, .claude, .hermes, and .gemini\antigravity\skills
@@ -99,4 +104,4 @@ Every skill lives at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and is index
 
 ## Standalone Tools, Engines & Libraries
 
-Non-skill repositories (3D/physics engines, video tools, AEC/BIM platforms, UI frameworks, and MCP servers without `SKILL.md` packs) are indexed separately in [**TOOLS_AND_LIBRARIES.md**](./TOOLS_AND_LIBRARIES.md).
+Non-skill repositories (3D/physics engines, video automation like `MoneyPrinterTurbo`, AEC/BIM platforms, UI frameworks, and MCP servers without `SKILL.md` packs) are indexed separately in [**TOOLS_AND_LIBRARIES.md**](./TOOLS_AND_LIBRARIES.md).

@@ -1,8 +1,21 @@
+<div align="center">
+
 # 12 - General & Utilities
 
-**364 skills** across **2 subcategories** · [Back to Vault Root](../README.md)
+YouTube workflows, video automation, PR helpers, incident comms, and cross-domain utilities.
+
+![Skills](https://img.shields.io/badge/Skills-364-247BFF?style=flat-square)
+![Subcategories](https://img.shields.io/badge/Subcategories-2-0EA5E9?style=flat-square)
+
+[Vault Root](../README.md) · [Launch Film](../FILM_SCRIPT.md) · [Tools & Libraries](../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+## Subcategories
 
 | Subcategory | Skills | Browse |
 |---|---:|---|
-| **General Tools & Helpers** | 352 | [Open](./General%20Tools%20%26%20Helpers/README.md) |
-| **YouTube & Creator Workflows** | 12 | [Open](./YouTube%20%26%20Creator%20Workflows/README.md) |
+| **General Tools & Helpers** | **352** | [Open Catalog](./General%20Tools%20%26%20Helpers/README.md) |
+| **YouTube & Creator Workflows** | **12** | [Open Catalog](./YouTube%20%26%20Creator%20Workflows/README.md) |

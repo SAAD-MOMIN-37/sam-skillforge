@@ -86,3 +86,9 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 |---|---|
 | [debpalash/voicestudio](https://github.com/debpalash/voicestudio) | Open-source, fully-local ElevenLabs alternative for voice cloning, design, dubbing, and transcription. |
 
+## AI Video Automation & Shorts Generation
+
+| Repository | Description |
+|---|---|
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate HD short videos from a topic or keyword with an automated AI workflow. |
+

@@ -1,6 +1,26 @@
-# 02 - Frontend, UI & Design / UI Systems, Design & Accessibility
+<div align="center">
 
-**378 skills** · [Back to 02 - Frontend, UI & Design](../README.md) · [Back to Vault Root](../../README.md)
+# UI Systems, Design & Accessibility
+
+**02 - Frontend, UI & Design**
+
+![Skills](https://img.shields.io/badge/Skills-378-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 100-looks
+```
+
+---
 
 | Skill | Description |
 |---|---|

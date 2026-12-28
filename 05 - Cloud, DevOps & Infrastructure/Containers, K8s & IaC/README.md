@@ -1,6 +1,26 @@
-# 05 - Cloud, DevOps & Infrastructure / Containers, K8s & IaC
+<div align="center">
 
-**91 skills** · [Back to 05 - Cloud, DevOps & Infrastructure](../README.md) · [Back to Vault Root](../../README.md)
+# Containers, K8s & IaC
+
+**05 - Cloud, DevOps & Infrastructure**
+
+![Skills](https://img.shields.io/badge/Skills-91-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 agentic-awesome-skills-argocd-gitops
+```
+
+---
 
 | Skill | Description |
 |---|---|

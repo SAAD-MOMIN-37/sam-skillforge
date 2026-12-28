@@ -1,6 +1,26 @@
-# 06 - Security & Auditing / Cloud, Auth & Supply Chain Security
+<div align="center">
 
-**87 skills** · [Back to 06 - Security & Auditing](../README.md) · [Back to Vault Root](../../README.md)
+# Cloud, Auth & Supply Chain Security
+
+**06 - Security & Auditing**
+
+![Skills](https://img.shields.io/badge/Skills-87-247BFF?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
+
+[Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
+
+</div>
+
+---
+
+### Quick Link (PowerShell)
+
+```powershell
+# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
+.\link-skill.ps1 access-review
+```
+
+---
 
 | Skill | Description |
 |---|---|
