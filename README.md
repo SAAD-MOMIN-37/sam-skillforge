@@ -18,9 +18,52 @@
 
 ---
 
-## Domain & Subcategory Matrix
+## Launch Film (Built with Cinetic Studio)
 
-Every category is organized into focused **subcategories** (`<Category>/<Subcategory>/<skill-name>/SKILL.md`), each with its own index table and backed by [`catalog.json`](./catalog.json).
+- **Watch:** [`assets/sam-skillforge-launch.mp4`](./assets/sam-skillforge-launch.mp4) (`1920×1080`, `30fps`, rendered with Remotion 4 + `cinetic`)
+- **Storyboard & Script:** [`FILM_SCRIPT.md`](./FILM_SCRIPT.md)
+
+---
+
+## Agent-Specific Setup (Separate Guides per AI Tool)
+
+Every AI coding agent reads skills **one level deep** (`<agent-skills-dir>/<skill-name>/SKILL.md`). Instead of duplicating files across tools, `sam-skillforge` stores everything once and links active skills via **Windows Directory Junctions (`mklink /J`)**—taking **0 extra disk space**.
+
+### 1. Claude Code (`~/.claude/skills`)
+- **Where Claude Code reads skills:** `C:\Users\<User>\.claude\skills\<skill-name>\SKILL.md`
+- **Recommended active skills:** Security & Red-Teaming (`trailofbits`, `Claude-BugHunter`), Workflow (`superpowers`, `gsd`, `cinetic`, `developing-with-streamlit`), LinkedIn (`li-*`), and Design (`stitch-*`, `taste-design`).
+- **Link a skill for Claude Code:**
+  ```powershell
+  # Link to all 4 main agents (including Claude Code)
+  .\link-skill.ps1 playwright-skill
+
+  # Or link only to Claude Code manually
+  cmd /c mklink /J "$env:USERPROFILE\.claude\skills\playwright-skill" "$env:USERPROFILE\Desktop\All Skills\07 - Testing, Debugging & Code Quality\E2E, Browser & Load Testing\playwright-skill"
+  ```
+
+### 2. Gemini & Antigravity (`~/.gemini/antigravity/skills` & `~/.agents/skills`)
+- **Where Antigravity / Gemini reads skills:**
+  - `~/.gemini/antigravity/skills/<skill-name>/SKILL.md`
+  - `~/.agents/skills/<skill-name>/SKILL.md` (shared canonical agent directory)
+- **Recommended active skills:** `anatomy`, `design-md`, `react-vite-dashboard`, `remotion`, `shadcn-ui`, `stitch-*`, `developing-with-streamlit`.
+- **Note on context budget:** Avoid linking all 10,058 skills at once—keep ~30–100 active skills linked so Antigravity/Gemini loads fast without truncating your skill list.
+
+### 3. Codex, Cursor, Hermes & Other Agents (`~/.codex`, `~/.hermes`, `~/.adal`, `~/.kiro`, `~/.roo`)
+- **Where they read skills:**
+  - **OpenAI Codex:** `~/.codex/skills/<skill-name>/SKILL.md`
+  - **Hermes:** `~/.hermes/skills/<skill-name>/SKILL.md`
+  - **Cursor / Kiro / Roo / Adal / 40+ others:** `~/.<agent>/skills/<skill-name>/SKILL.md` (many automatically share `~/.agents/skills` via junctions).
+- **Link across all agents in one command:**
+  ```powershell
+  .\link-skill.ps1 -Search seo
+  .\link-skill.ps1 claude-seo
+  ```
+
+---
+
+## End-to-End Categorization (10,058 Skills · 12 Domains · 32 Subcategories)
+
+Every skill lives at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and is indexed in [`catalog.json`](./catalog.json).
 
 | Domain | Skills | Subcategories |
 |---|---:|---|
@@ -39,13 +82,13 @@ Every category is organized into focused **subcategories** (`<Category>/<Subcate
 
 ---
 
-## Quick Start (Windows Junction Sync)
+## Quick Start (`link-skill.ps1`)
 
 ```powershell
-# 1. Search 10,058 skills by keyword
+# 1. Search all 10,058 skills by keyword
 .\link-skill.ps1 -Search playwright
 
-# 2. Link any skill into .agents, .claude, .hermes, and .gemini\antigravity\skills
+# 2. Link a skill into .agents, .claude, .hermes, and .gemini\antigravity\skills
 .\link-skill.ps1 playwright-skill
 
 # 3. Unlink without deleting from sam-skillforge
@@ -56,4 +99,4 @@ Every category is organized into focused **subcategories** (`<Category>/<Subcate
 
 ## Standalone Tools, Engines & Libraries
 
-Non-skill repositories (3D/physics engines, video tools, AEC/BIM platforms, UI frameworks, and MCP servers without `SKILL.md` packs) are indexed in [**TOOLS_AND_LIBRARIES.md**](./TOOLS_AND_LIBRARIES.md).
+Non-skill repositories (3D/physics engines, video tools, AEC/BIM platforms, UI frameworks, and MCP servers without `SKILL.md` packs) are indexed separately in [**TOOLS_AND_LIBRARIES.md**](./TOOLS_AND_LIBRARIES.md).
