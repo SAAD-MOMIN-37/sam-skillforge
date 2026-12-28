@@ -40,3 +40,11 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 | [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | Meta-prompting, context engineering, and spec-driven development system. |
 | [Josecisneros001/RemoteAgent](https://github.com/Josecisneros001/RemoteAgent) | Mobile-friendly web control panel for Claude Code and GitHub Copilot CLI. |
 
+## Agent Personas, Memory & Security Systems
+
+| Repository | Description |
+|---|---|
+| [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | Local code intelligence and MCP server for AI agents. |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | Complete AI agency agent persona collection. |
+| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Autonomous AI Agents system for penetration testing. |
+
