@@ -7,45 +7,51 @@
   </defs>
   <rect width="1200" height="220" rx="14" fill="url(#bgA)" stroke="#1E3A5F" stroke-width="1.2"/>
 
-  <!-- Source Box (x: 40..336) -->
+  <!-- Source Box (x: 40..322) -->
   <g transform="translate(40, 46)">
-    <rect width="296" height="128" rx="12" fill="#0F172A" stroke="#247BFF" stroke-width="1.8"/>
+    <rect width="282" height="128" rx="12" fill="#0F172A" stroke="#247BFF" stroke-width="1.8"/>
     <text x="24" y="38" font-family="ui-monospace, monospace" font-size="12" fill="#7DD3FC" letter-spacing="0.6">CANONICAL VAULT</text>
     <text x="24" y="68" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Desktop/All Skills</text>
-    <text x="24" y="96" font-family="ui-monospace, monospace" font-size="12" fill="#94A3B8">&lt;Domain&gt;/&lt;Subcategory&gt;/&lt;skill&gt;</text>
+    <text x="24" y="96" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">&lt;Domain&gt;/&lt;Subcategory&gt;/&lt;skill&gt;</text>
   </g>
 
-  <!-- Animated flow lines (336 -> 514) -->
-  <path id="p1" d="M 336 110 C 412 110, 434 45, 514 45" fill="none" stroke="#1E3A5F" stroke-width="2"/>
-  <path id="p2" d="M 336 110 C 412 110, 434 89, 514 89" fill="none" stroke="#1E3A5F" stroke-width="2"/>
-  <path id="p3" d="M 336 110 C 412 110, 434 133, 514 133" fill="none" stroke="#1E3A5F" stroke-width="2"/>
-  <path id="p4" d="M 336 110 C 412 110, 434 177, 514 177" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <!-- Single trunk line: Source Box -> mklink /J (322 -> 372) -->
+  <path id="trunk" d="M 322 110 L 372 110" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+  <circle r="3.8" fill="#7DD3FC">
+    <animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#trunk"/></animateMotion>
+  </circle>
 
-  <circle r="4" fill="#7DD3FC"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-  <circle r="4" fill="#38BDF8"><animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
-  <circle r="4" fill="#247BFF"><animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
-  <circle r="4" fill="#10B981"><animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
-
-  <!-- Center badge (centered at x=425) -->
-  <g transform="translate(375, 95)">
-    <rect width="100" height="30" rx="15" fill="#0B1324" stroke="#38BDF8" stroke-width="1"/>
-    <text x="50" y="19" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#7DD3FC">mklink /J</text>
+  <!-- Junction hub pill (x: 372..476, centered at y=110) -->
+  <g transform="translate(372, 95)">
+    <rect width="104" height="30" rx="15" fill="#0B1324" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="52" y="19" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" fill="#7DD3FC">mklink /J</text>
   </g>
 
-  <!-- Target Agent Boxes (x: 514..844, width=330) -->
-  <g transform="translate(514, 26)" font-family="ui-monospace, monospace" font-size="12.5">
-    <rect width="330" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.agents/skills (Antigravity)</text>
-    <g transform="translate(0, 44)"><rect width="330" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.claude/skills (Claude Code)</text></g>
-    <g transform="translate(0, 88)"><rect width="330" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.hermes/skills (Hermes)</text></g>
-    <g transform="translate(0, 132)"><rect width="330" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.gemini/antigravity/skills (Gemini)</text></g>
+  <!-- 4 split links: mklink /J right edge (476, 110) -> 4 target boxes (548, y) -->
+  <path id="p1" d="M 476 110 C 514 110, 514 45, 548 45" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <path id="p2" d="M 476 110 C 514 110, 514 89, 548 89" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <path id="p3" d="M 476 110 C 514 110, 514 133, 548 133" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+  <path id="p4" d="M 476 110 C 514 110, 514 177, 548 177" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+
+  <circle r="3.8" fill="#7DD3FC"><animateMotion dur="2s" begin="0s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="3.8" fill="#38BDF8"><animateMotion dur="2s" begin="-0.5s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="3.8" fill="#247BFF"><animateMotion dur="2s" begin="-1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  <circle r="3.8" fill="#10B981"><animateMotion dur="2s" begin="-1.5s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+
+  <!-- Target Agent Boxes (x: 548..862, width=314) -->
+  <g transform="translate(548, 26)" font-family="ui-monospace, monospace" font-size="12">
+    <rect width="314" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.agents/skills (Antigravity)</text>
+    <g transform="translate(0, 44)"><rect width="314" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.claude/skills (Claude Code)</text></g>
+    <g transform="translate(0, 88)"><rect width="314" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.hermes/skills (Hermes)</text></g>
+    <g transform="translate(0, 132)"><rect width="314" height="38" rx="8" fill="#0F172A" stroke="#1E3A5F"/><text x="16" y="23.5" fill="#E2E8F0">~/.gemini/antigravity/skills (Gemini)</text></g>
   </g>
 
-  <!-- Right summary (x: 884..1160, width=276 -> exact 40px right margin matching 40px left margin) -->
-  <g transform="translate(884, 46)">
-    <rect width="276" height="128" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
-    <text x="22" y="34" font-family="ui-monospace, monospace" font-size="12" fill="#10B981" letter-spacing="0.6">WHY JUNCTIONS?</text>
-    <text x="22" y="62" font-family="system-ui, sans-serif" font-size="14" fill="#E2E8F0">• 0 extra disk space used</text>
-    <text x="22" y="86" font-family="system-ui, sans-serif" font-size="14" fill="#E2E8F0">• Instant sync across all tools</text>
-    <text x="22" y="110" font-family="system-ui, sans-serif" font-size="14" fill="#E2E8F0">• Link only active skills via CLI</text>
+  <!-- Right summary (x: 896..1160, width=264 -> exact 40px right margin) -->
+  <g transform="translate(896, 46)">
+    <rect width="264" height="128" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+    <text x="20" y="34" font-family="ui-monospace, monospace" font-size="12" fill="#10B981" letter-spacing="0.6">WHY JUNCTIONS?</text>
+    <text x="20" y="62" font-family="system-ui, sans-serif" font-size="13.5" fill="#E2E8F0">• 0 extra disk space used</text>
+    <text x="20" y="86" font-family="system-ui, sans-serif" font-size="13.5" fill="#E2E8F0">• Instant sync across all tools</text>
+    <text x="20" y="110" font-family="system-ui, sans-serif" font-size="13.5" fill="#E2E8F0">• Link only active skills via CLI</text>
   </g>
 </svg>
