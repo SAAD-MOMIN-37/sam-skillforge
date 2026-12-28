@@ -1,14 +1,14 @@
 <div align="center">
 
-# SAM SkillForge
+<img src="./assets/hero.svg" width="100%" alt="SAM SkillForge"/>
 
-**11,697+ AI Agent Skills · 12 Domains · 32 Subcategories · Zero-Duplicate Junction Vault**
+<br/>
 
-[![GitHub Repo](https://img.shields.io/badge/GitHub-sam--skillforge-247BFF?style=for-the-badge&logo=github)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
-[![Total Skills](https://img.shields.io/badge/Skills-11,697-0EA5E9?style=for-the-badge)](./catalog.json)
-[![Domains](https://img.shields.io/badge/Domains-12-10B981?style=for-the-badge)](#end-to-end-categorization)
-[![Subcategories](https://img.shields.io/badge/Subcategories-32-8B5CF6?style=for-the-badge)](#end-to-end-categorization)
-[![Companion](https://img.shields.io/badge/Companion-sam--toolforge-F59E0B?style=for-the-badge)](https://github.com/SAAD-MOMIN-37/sam-toolforge)
+[![GitHub](https://img.shields.io/badge/GitHub-sam--skillforge-247BFF?style=flat-square&logo=github)](https://github.com/SAAD-MOMIN-37/sam-skillforge)
+[![Skills](https://img.shields.io/badge/Skills-11,697-0EA5E9?style=flat-square)](./catalog.json)
+[![Domains](https://img.shields.io/badge/Domains-12-10B981?style=flat-square)](#end-to-end-categorization)
+[![Subcategories](https://img.shields.io/badge/Subcategories-32-8B5CF6?style=flat-square)](#end-to-end-categorization)
+[![Companion](https://img.shields.io/badge/Companion-sam--toolforge-F59E0B?style=flat-square)](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 [Launch Film](#launch-film) · [Architecture](#architecture) · [Agent Setup](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
@@ -18,12 +18,10 @@
 
 ## Launch Film
 
-<div align="center">
-
 https://github.com/user-attachments/assets/62e22672-bd29-4bc5-9583-2588a6269ead
 
+<div align="center">
 <sub>Built with <b>Cinetic Studio (Remotion 4)</b> · <code>1920×1080</code> 30 fps · Unmute for full voiceover &amp; score · <a href="./assets/sam-skillforge-launch.mp4">Download MP4 (5.2 MB)</a> · <a href="./FILM_SCRIPT.md">Read the Film Script</a></sub>
-
 </div>
 
 ---
@@ -48,10 +46,10 @@ Every AI coding agent reads skills **one level deep** (`<agent-skills-dir>/<skil
 
 | Agent | Skills Directory | Recommended Starter Packs |
 |---|---|---|
-| **Claude Code** | `~/.claude/skills` | `trailofbits`, `Claude-BugHunter`, `superpowers`, `gsd`, `cinetic`, `stitch-*`, `taste-design` |
-| **Gemini & Antigravity** | `~/.gemini/antigravity/skills`<br/>`~/.agents/skills` | `anatomy`, `design-md`, `react-vite-dashboard`, `remotion`, `shadcn-ui`, `stitch-*` |
-| **OpenAI Codex** | `~/.codex/skills` | `superpowers`, `playwright-skill`, `claude-seo`, `supabase` |
-| **Hermes / Cursor / 40+ others** | `~/.hermes/skills`, `~/.cursor/skills`, `~/.adal`, `~/.kiro`, `~/.roo` | Link only active skills to keep agent context fast and clean |
+| **Claude Code** | `~/.claude/skills` | `trailofbits`, `Claude-BugHunter`, `superpowers`<br/>`gsd`, `cinetic`, `taste-design` |
+| **Gemini & Antigravity** | `~/.gemini/antigravity/skills`<br/>`~/.agents/skills` | `anatomy`, `design-md`, `remotion`<br/>`shadcn-ui`, `react-vite-dashboard` |
+| **OpenAI Codex** | `~/.codex/skills` | `superpowers`, `playwright-skill`<br/>`claude-seo`, `supabase` |
+| **Hermes / Cursor / 40+ others** | `~/.hermes/skills`, `~/.cursor/skills`<br/>`~/.adal`, `~/.kiro`, `~/.roo` | Link only active skills to keep<br/>agent context fast and clean |
 
 > **Tip:** Keep ~30–100 active skills linked per agent so startup stays fast without truncating skill lists.
 
@@ -97,4 +95,4 @@ All **11,697 unique skills** live at `<Domain>/<Subcategory>/<skill-name>/SKILL.
 
 All **74** standalone non-skill open-source tools, 3D/physics engines, video tools (`MoneyPrinterTurbo`), AEC/BIM platforms, UI frameworks, MCP servers, and self-hosted AI apps live in their own repository:
 
-👉 [**SAAD-MOMIN-37/sam-toolforge**](https://github.com/SAAD-MOMIN-37/sam-toolforge) *(also mirrored locally in [`TOOLS_AND_LIBRARIES.md`](./TOOLS_AND_LIBRARIES.md))*
+👉 [**SAAD-MOMIN-37/sam-toolforge**](https://github.com/SAAD-MOMIN-37/sam-toolforge) — mirrored locally in [`TOOLS_AND_LIBRARIES.md`](./TOOLS_AND_LIBRARIES.md)
