@@ -65,3 +65,18 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 | [fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) | Open-source browser fingerprinting library. |
 | [Tinycharts](https://april-zhu.com/tinycharts) | Interactive, hand-drawn marker-and-pencil isometric HTML statechart generator. |
 
+## Game Development Engines, Assets & Backends
+
+| Repository | Description |
+|---|---|
+| [godotengine/godot](https://github.com/godotengine/godot) | MIT-licensed 2D/3D game engine with zero royalties or seat fees. |
+| [blender/blender](https://github.com/blender/blender) | Free, open-source 3D modeling, sculpting, rigging, and rendering suite. |
+| [aseprite/aseprite](https://github.com/aseprite/aseprite) | Animated sprite editor & pixel art tool (free when compiled from source). |
+| [KenneyNL](https://github.com/KenneyNL) | Thousands of CC0 public-domain 2D/3D game assets, UI elements, and audio. |
+| [jarikomppa/soloud](https://github.com/jarikomppa/soloud) | Lightweight, cross-platform C/C++ audio engine with 3D audio and filters. |
+| [MirrorNetworking/Mirror](https://github.com/MirrorNetworking/Mirror) | Open-source high-level multiplayer networking library for Unity. |
+| [heroiclabs/nakama](https://github.com/heroiclabs/nakama) | Self-hostable distributed game backend server (auth, matchmaking, leaderboards). |
+| [bevyengine/bevy](https://github.com/bevyengine/bevy) | Data-driven ECS game engine built in Rust. |
+| [mapeditor/tiled](https://github.com/mapeditor/tiled) | Flexible 2D tile map editor exporting to Godot, Unity, and custom engines. |
+| [inkle/ink](https://github.com/inkle/ink) | Branching narrative scripting language with Unity and Godot plugins. |
+

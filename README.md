@@ -1,6 +1,6 @@
 # sam-skillforge
 
-Total unique skills sorted: **10056**
+Total unique skills sorted: **10059**
 
 > Single source of truth for all AI agent skills, linked to `.agents`, `.claude`, `.hermes`, and `.gemini` via Directory Junctions (`link-skill.ps1`).
 > See [TOOLS_AND_LIBRARIES.md](TOOLS_AND_LIBRARIES.md) for standalone 3D, video, UI, and CLI tool repositories.
@@ -10,17 +10,17 @@ Total unique skills sorted: **10056**
 | Category | Count |
 |---|---:|
 | [.git](#.git) | 5 |
-| [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2475 |
+| [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2476 |
 | [02 - Frontend, UI & Design](#02--frontend-ui-design) | 847 |
 | [03 - Mobile & Native Apps](#03--mobile-native-apps) | 255 |
 | [04 - Backend, APIs & Databases](#04--backend-apis-databases) | 1031 |
 | [05 - Cloud, DevOps & Infrastructure](#05--cloud-devops-infrastructure) | 657 |
 | [06 - Security & Auditing](#06--security-auditing) | 905 |
-| [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 695 |
+| [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 696 |
 | [08 - Data Science, ML & Research](#08--data-science-ml-research) | 454 |
 | [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 1211 |
 | [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 658 |
-| [11 - Game Dev & 3D](#11--game-dev-3d) | 499 |
+| [11 - Game Dev & 3D](#11--game-dev-3d) | 500 |
 | [12 - General & Utilities](#12--general-utilities) | 364 |
 
 ## .git
@@ -2370,6 +2370,7 @@ Total unique skills sorted: **10056**
 | `setup-matt-pocock-skills` | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before f |
 | `show-the-change` | Explain a specific project change to non-programmers, with evidence and practical checks. |
 | `skeleton-first` | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget. |
+| `skill` | > |
 | `skill-check` | Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues before users do. |
 | `skill-creator` | To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming, t |
 | `skill-creator-ms` | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new skill |
@@ -6843,6 +6844,7 @@ Total unique skills sorted: **10056**
 | `spark-optimization` | Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugg |
 | `spec-driven-loop` | Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with explicit ownership, then jud |
 | `spec-driven-workflow` | Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). Writes the spec with spec_generato |
+| `spec-kit-code-review` | Reviews Spec Kit code changes for consistency with applicable design documents, positive and negative test coverage, regression evidence for |
 | `specstream-browser-sessions` | Open, drive and release a hosted SpecStream browser session over CDP (Playwright, Puppeteer) or one REST action at a time, with domain limit |
 | `sql-optimization-patterns` | Transform slow database queries into lightning-fast operations through systematic optimization, proper indexing, and query plan analysis. |
 | `squirrel` | Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects project state and adapts |
@@ -9283,6 +9285,7 @@ Total unique skills sorted: **10056**
 | `3d-ui` | Web and App implementation guide for 3D UI. Trigger when user wants actual 3D objects, perspective effects, and spatial depth. |
 | `3d-web-experience` | Expert in building 3D experiences for the web - Three.js, React |
 | `3dstudio-ai-render` | Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architectural render via the 3Ds |
+| `add-community-extension` | Add a community extension to the Spec Kit catalog from a GitHub issue submission. USE FOR: processing extension submission issues, validatin |
 | `add-community-skill` | > |
 | `agentic-awesome-skills-2d-games` | >- |
 | `agentic-awesome-skills-3d-games` | 3D game development principles. Rendering, shaders, physics, cameras. |
