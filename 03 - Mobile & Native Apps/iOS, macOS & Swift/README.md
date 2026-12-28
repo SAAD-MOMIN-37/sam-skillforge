@@ -4,7 +4,7 @@
 
 **03 - Mobile & Native Apps**
 
-![Skills](https://img.shields.io/badge/Skills-117-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-132-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 Claude-BugHunter-ios-redteam-pipeline
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -69,38 +64,50 @@
 | [`app-store-optimization`](./app-store-optimization) | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store |
 | [`appium-skill`](./appium-skill) | Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Supports real device and emulator testing locall |
 | [`awesome-gamedev-agent-skills-roblox-simulator-economy`](./awesome-gamedev-agent-skills-roblox-simulator-economy) | > |
+| [`bioservices`](./bioservices) | Primary Python tool for 40+ bioinformatics services. Preferred for multi-database workflows: UniProt, KEGG, ChEMBL, PubChem, Reactome, QuickGO. Unified API for  |
 | [`bumblebee`](./bumblebee) | Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs. |
 | [`carrier-relationship-management`](./carrier-relationship-management) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carri |
 | [`cirq`](./cirq) | Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators. |
+| [`claude-code-templates-app-store-optimization`](./claude-code-templates-app-store-optimization) | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store |
+| [`claude-code-templates-mobile-design`](./claude-code-templates-mobile-design) | Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Teaches principles, no |
+| [`claude-code-templates-swift-concurrency-expert`](./claude-code-templates-swift-concurrency-expert) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |
 | [`claude-skills-app-store-optimization`](./claude-skills-app-store-optimization) | Use for any App Store or Google Play listing, keyword, ranking or review question, before writing metadata. Scores the listing with aso_scorer.py and checks key |
 | [`claude-skills-mobile-release`](./claude-skills-mobile-release) | Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-91053 privacy manifest,  |
 | [`clearstream-sec-edgar-xbrl`](./clearstream-sec-edgar-xbrl) | Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST API. |
 | [`cowork-to-code-bridge`](./cowork-to-code-bridge) | Use an already-installed, independently verified cowork-to-code bridge to run narrowly approved actions on the user's own macOS, Linux, or WSL2 machine through  |
 | [`domain-authority-simulator`](./domain-authority-simulator) | Domain Authority Simulator. Use when working with domain signals and an explicit scoring rubric. |
+| [`doordash-order-playbooks`](./doordash-order-playbooks) | Named, context-bound saved DoorDash orders ("post-gym", "late-night deploy") recalled through the DoorDash CLI (dd-cli) with a mandatory cart-diff before any ch |
 | [`dynamic`](./dynamic) | iOS dynamic instrumentation on jailbroken device — Frida/Objection setup, SSL Kill Switch pinning bypass, jailbreak-detection bypass, keychain dump, biometric/L |
 | [`e2e`](./e2e) | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions, replaying cached agent steps without mode |
 | [`eas-app-stores`](./eas-app-stores) | Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and submission checks. |
 | [`eas-simulator`](./eas-simulator) | Run and interact with a remote iOS simulator or Android emulator on EAS infrastructure when local devices are unavailable. |
 | [`edge-device-exploitation`](./edge-device-exploitation) | Edge device exploitation — routers, firewalls, VPN appliances (Cisco IOS XE, Fortinet, Ivanti, Palo Alto). Covers CVE exploitation chains, post-exploitation on  |
+| [`expo-app-intents`](./expo-app-intents) | Add or maintain Apple App Intents in existing Expo apps using expo-app-intents. Use for Siri and Shortcuts actions, Swift intent declarations, JavaScript invoca |
 | [`expo-brownfield`](./expo-brownfield) | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/X |
 | [`expo-deployment`](./expo-deployment) | Deploy Expo apps to production with EAS — build and submit to the iOS App Store, Google Play Store, and TestFlight, configure eas.json build and submit profiles |
 | [`expo-module`](./expo-module) | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, |
 | [`expo-ui`](./expo-ui) | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. Covers univers |
 | [`expo-ui-swift-ui`](./expo-ui-swift-ui) | expo-ui-swift-ui |
 | [`flutter`](./flutter) | Flutter app reversing and SSL pinning bypass — reFlutter Dart-AOT patching, BoringSSL bypass, libapp.so static analysis in Ghidra/radare2, Dart snapshot dump, a |
+| [`gget`](./gget) | CLI/Python toolkit for rapid bioinformatics queries. Preferred for quick BLAST searches. Access to 20+ databases: gene info (Ensembl/UniProt), AlphaFold, ARCHS4 |
 | [`glassmorphism`](./glassmorphism) | Web and App implementation guide for Glassmorphism. Trigger when user wants a frosted glass effect, blurred backgrounds, transparency, or a sleek MacOS-like fee |
 | [`hyperframes-oversized-cursor`](./hyperframes-oversized-cursor) | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a U |
 | [`interactive-portfolio`](./interactive-portfolio) | Expert in building portfolios that actually land jobs and clients - |
 | [`ios-appstore-preflight`](./ios-appstore-preflight) | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections. |
 | [`ios-build-and-test`](./ios-build-and-test) | Build, test, launch and screenshot an iOS app on a Mac with Xcode, and report the evidence. Use for builds, Simulator tests, crash checks or PR proof. |
+| [`ios-clean`](./ios-clean) | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack) |
 | [`ios-debugger-agent`](./ios-debugger-agent) | Debug the current iOS project on a booted simulator with XcodeBuildMCP. |
+| [`ios-design-review`](./ios-design-review) | Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack) |
 | [`ios-developer`](./ios-developer) | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. |
+| [`ios-fix`](./ios-fix) | Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) |
 | [`ios-flows`](./ios-flows) | Plan an iPhone app flow from how real apps handle it: onboarding, sign-up, paywalls, permissions, cancellation, account deletion and settings. |
+| [`ios-qa`](./ios-qa) | Live-device iOS QA for SwiftUI apps. Use for: ios qa, test the iphone app, test the ipad app. (gstack) |
 | [`ios-redteam-pipeline`](./ios-redteam-pipeline) | End-to-end iOS red-team pipeline |
 | [`ios-review`](./ios-review) | Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, touch targets, accessibility, states and App Store issues. |
 | [`ios-screens`](./ios-screens) | Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions and paywalls, checked on small and large iPhones. |
 | [`ios-simulator-skill`](./ios-simulator-skill) | Build, test, and drive iOS apps in the Simulator with 31 token-efficient scripts. Use when asked to build or test an Xcode project, launch an app on a simulator |
 | [`ios-static`](./ios-static) | iOS IPA static analysis — class-dump-z / class-dump-ng, Hopper / IDA / Ghidra for Mach-O ARM64, Objective-C runtime introspection, Swift demangling, App Transpo |
+| [`ios-sync`](./ios-sync) | Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, regenerate ios accessors. (gstack) |
 | [`ldraw-transmissions`](./ldraw-transmissions) | Design and check a Technic gear train, including shaft spacing, ratios and support for worm drives. |
 | [`leiloeiro-risco`](./leiloeiro-risco) | Analise de risco em leiloes de imoveis. Score 36 pontos, riscos juridicos/financeiros/operacionais, stress test 4 cenarios e ROI ponderado por risco. |
 | [`macos`](./macos) | macOS endpoint post-exploitation — launchd persistence, TCC bypass, Keychain credential access, dylib hijacking, Gatekeeper/quarantine evasion, and discovery on |
@@ -112,12 +119,14 @@
 | [`mobile-release`](./mobile-release) | Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-91053 privacy manifest,  |
 | [`mobile-reverse`](./mobile-reverse) | Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentation (Frida/Objection), SSL-pinning and jailbr |
 | [`mobilebox-cloud-phones`](./mobilebox-cloud-phones) | Drive a Mobilebox cloud Android phone or iOS simulator over MCP or REST: create it, read the screen, tap and type, install an app, then delete it. Needs a Mobil |
+| [`neurokit2`](./neurokit2) | Comprehensive biosignal processing toolkit for analyzing physiological data including ECG, EEG, EDA, RSP, PPG, EMG, and EOG signals. Use this skill when process |
 | [`oceandive`](./oceandive) | Supervise OceanDive v1.0.1 on macOS/Windows: zero-key desktop control in Antigravity/DSH or Gemini Live voice+screen, Guide annotations, semantic targeting, and |
 | [`offensive-advanced-redteam`](./offensive-advanced-redteam) | Comprehensive red team operations methodology covering full engagement lifecycle from planning through reporting. Addresses engagement scoping and rules of enga |
 | [`offensive-mobile`](./offensive-mobile) | Mobile (Android + iOS) application penetration testing methodology. Covers static analysis (apktool/jadx for Android, class-dump/Hopper/IDA for iOS), dynamic in |
 | [`os-scripting`](./os-scripting) | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, system administration, debugging, and automa |
 | [`oversized-cursor`](./oversized-cursor) | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a U |
 | [`page-speed-score-simulator`](./page-speed-score-simulator) | Page Speed Score Simulator. Use when working with performance report or explicit hypothetical performance inputs. |
+| [`qa-scout`](./qa-scout) | Browser QA of a PR against a running Twenty app, post-merge on main or pre-merge via the qa-scout label. Derives user-visible scenarios from the PR diff, execut |
 | [`rexphone`](./rexphone) | Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes inside Superlogical Rex on macOS with the rexpho |
 | [`roblox-simulator-economy`](./roblox-simulator-economy) | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with  |
 | [`safari-extension-expert`](./safari-extension-expert) | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgro |
@@ -126,6 +135,7 @@
 | [`setup`](./setup) | Set up and run parallel AI testers for an iOS/Android app (Flutter, React Native, Expo, native, KMP, Capacitor, MAUI) - one headless Claude Code agent per iOS S |
 | [`skipcalls-receptionist`](./skipcalls-receptionist) | Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Profile Q&A, Knowledge Base, scenarios, transfe |
 | [`stock-analysis`](./stock-analysis) | Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and valuation. Use whenever asked if a stock is |
+| [`streamlit-developing-with-streamlit`](./streamlit-developing-with-streamlit) | Use this skill before working on Streamlit apps (st., streamlit_app.py, .streamlit/config.toml) or Streamlit custom components — creating, editing, debugging, s |
 | [`studio-mode`](./studio-mode) | Understand the capabilities and restrictions of each Remotion Studio mode. Use when implementing or reviewing Studio actions, permissions, availability, or UI a |
 | [`swift`](./swift) | Language-specific super-code guidelines for swift. |
 | [`swift-concurrency-expert`](./swift-concurrency-expert) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. |

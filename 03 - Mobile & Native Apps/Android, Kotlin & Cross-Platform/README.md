@@ -4,7 +4,7 @@
 
 **03 - Mobile & Native Apps**
 
-![Skills](https://img.shields.io/badge/Skills-138-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-154-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [03 - Mobile & Native Apps](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 add-effect
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -71,6 +66,7 @@
 | [`ahrefs-research`](./ahrefs-research) | Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics and find editorial fit. |
 | [`ai-chat-export-to-obsidian`](./ai-chat-export-to-obsidian) | Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib. |
 | [`android`](./android) | Android APK pentest workflow — apktool/jadx static, Frida dynamic instrumentation, SSL pinning bypass, root detection bypass, intent fuzzing, keystore extractio |
+| [`android-cicd`](./android-cicd) | Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, G |
 | [`android-cli`](./android-cli) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool |
 | [`android-dev`](./android-dev) | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. |
 | [`android-jetpack-compose-expert`](./android-jetpack-compose-expert) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. |
@@ -78,6 +74,8 @@
 | [`android_ui_verification`](./android_ui_verification) | Automated end-to-end UI testing and verification on an Android Emulator using ADB. |
 | [`animate-expo`](./animate-expo) | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. |
 | [`apk-reverse`](./apk-reverse) | Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dynamic hooking, and native .so analysis with j |
+| [`auto-editor-export`](./auto-editor-export) | Export auto-editor's edit or microphone recording to a video editor (Premiere, DaVinci Resolve, Final Cut Pro, ShotCut, Kdenlive), to individual clips, or to au |
+| [`auto-editor-transitions`](./auto-editor-transitions) | Add transitions at auto-editor's cuts — cross-dissolves, Premiere Pro's transitions (push, clock-wipe, glitch, page-peel, iris-round, and the rest, including it |
 | [`awesome-gamedev-agent-skills-godot-export`](./awesome-gamedev-agent-skills-godot-export) | > |
 | [`azure-monitor-opentelemetry-exporter-java`](./azure-monitor-opentelemetry-exporter-java) | Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azure Monitor/Application Insights. |
 | [`azure-monitor-opentelemetry-exporter-py`](./azure-monitor-opentelemetry-exporter-py) | Azure Monitor OpenTelemetry Exporter for Python. Use for low-level OpenTelemetry export to Application Insights. |
@@ -87,9 +85,15 @@
 | [`blender-unreal-export`](./blender-unreal-export) | Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP. |
 | [`browser-extension-reverse`](./browser-extension-reverse) | Authorized reverse engineering of Chrome/Firefox extensions: manifest analysis, background workers, content scripts, and extension-based credential or data-expo |
 | [`building-native-ui`](./building-native-ui) | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs. |
+| [`bump-rn`](./bump-rn) | Upgrade React Native in expo/expo to a new patch or RC version end to end - rebase the expo/react-native fork (react-native-lab submodule) onto the upstream rel |
 | [`cache-deception`](./cache-deception) | Web cache deception — trick CDN/proxy into caching authenticated responses under unauthenticated URLs, exposing PII to any visitor. |
 | [`chat-history`](./chat-history) | Recovers decisions, previous fixes, research, and what followed a prompt from past AI conversations, with source evidence. Use when asked to "search past chats" |
 | [`chatexport-need-miner`](./chatexport-need-miner) | Mines offline Telegram Desktop chat exports (result.json) for unmet market needs and product opportunities using chunked streaming and verbatim quote grounding. |
+| [`claude-code-templates-electron-development`](./claude-code-templates-electron-development) | Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, electron-builder packaging, code signing |
+| [`claude-code-templates-expo-deployment`](./claude-code-templates-expo-deployment) | Deploy Expo apps to production |
+| [`claude-code-templates-flutter-expert`](./claude-code-templates-flutter-expert) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. |
+| [`claude-code-templates-kotlin-coroutines-expert`](./claude-code-templates-kotlin-coroutines-expert) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. |
+| [`claude-code-templates-react-native-architecture`](./claude-code-templates-react-native-architecture) | Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture. |
 | [`csv-manual-export`](./csv-manual-export) | CSV Manual Export: a UTF-8 CSV template from a confirmed field list, empty by default, with no invented columns or values. Use for an import, staging or handoff |
 | [`dart`](./dart) | Language-specific super-code guidelines for dart. |
 | [`data-export-engine`](./data-export-engine) | Data export log: source module, purpose, format, requester and approver, delivery dates, personal-data flag and status. Use for export audit trails. |
@@ -106,12 +110,16 @@
 | [`ejentum-reasoning-harness`](./ejentum-reasoning-harness) | MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each call returns an engineered scaffold (failure pattern, procedure |
 | [`electron-development`](./electron-development) | Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, electron-builder packaging, code signing |
 | [`electron-drive-skill`](./electron-drive-skill) | Launch the project's Electron app on a scratch profile and drive it: click, type, screenshot, run renderer or main-process code, read logs. Use to verify UI cha |
+| [`expo`](./expo) | Install the official Expo skills. Use when a task involves Expo, Expo Services, or an expo-* package and the official Expo skills (expo-overview and the other e |
 | [`expo-animation`](./expo-animation) | Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device. |
+| [`expo-api-docs`](./expo-api-docs) | Write TSDoc comments for Expo SDK APIs following official conventions. MUST USE when introducing new user-facing TypeScript APIs in expo-* packages - document A |
 | [`expo-api-routes`](./expo-api-routes) | Guidelines for creating API routes in Expo Router with EAS Hosting |
 | [`expo-cicd-workflows`](./expo-cicd-workflows) | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, ment |
 | [`expo-dev-client`](./expo-dev-client) | Build Expo app for development |
 | [`expo-examples`](./expo-examples) | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeW |
 | [`expo-observe`](./expo-observe) | Use for anything related to EAS Observe — adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive, the useObserve hook, and th |
+| [`expo-review`](./expo-review) | Run Expo's configured AI code reviewer on local changes or an expo/expo pull request, summarize findings and reviewer coverage, retain PR previews by default fo |
+| [`expo-sqlite`](./expo-sqlite) | Persist and query local data with expo-sqlite in Expo or React Native apps. Use for SQLite setup, SQL queries, schema migrations, transactions, SQLiteProvider,  |
 | [`expo-tailwind-setup`](./expo-tailwind-setup) | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling |
 | [`expo-ui-jetpack-compose`](./expo-ui-jetpack-compose) | expo-ui-jetpack-compose |
 | [`flutter-expert`](./flutter-expert) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. |
@@ -122,6 +130,7 @@
 | [`junta-leiloeiros`](./junta-leiloeiros) | Coleta e consulta dados de leiloeiros oficiais de todas as 27 Juntas Comerciais do Brasil. Scraper multi-UF, banco SQLite, API FastAPI e exportacao CSV/JSON. |
 | [`kotlin`](./kotlin) | Language-specific super-code guidelines for kotlin. |
 | [`kotlin-coroutines-expert`](./kotlin-coroutines-expert) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. |
+| [`labarchive-integration`](./labarchive-integration) | Electronic lab notebook API integration. Access notebooks, manage entries/attachments, backup notebooks, integrate with Protocols.io/Jupyter/REDCap, for program |
 | [`lottie-bodymovin`](./lottie-bodymovin) | Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects |
 | [`lusor-phone`](./lusor-phone) | Pick the right Lusor MCP tool to read app data, search videos, run agent tasks, check a phone connection, or tap and fill on the user's iPhone or Android. |
 | [`moatmri`](./moatmri) | Analyze AI disruption pressure across a business, map competitive exposure, and produce a 90-day defensive action plan. |
@@ -143,6 +152,7 @@
 | [`react-native-skills`](./react-native-skills) | Use when working with react-native-skills tasks or workflows |
 | [`redock-mobile-workflow`](./redock-mobile-workflow) | Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan. |
 | [`revit-files`](./revit-files) | Use when working with Revit files, .rvt, .rte, .rfa, .rft, templates and libraries, opening documents, save, print and export limits in guarded runs, e.g. "open |
+| [`root-cause-pareto`](./root-cause-pareto) | Build a decision-grade Pareto for downtime, defects, complaints or delays - with unit-of-measure discipline, category hygiene, exposure normalization and a foll |
 | [`save-md`](./save-md) | Saves a named source to Markdown with provenance and faithful extraction through direct export endpoints. Use when asked to "save this article", "get the markdo |
 | [`scheduling`](./scheduling) | Use when creating or reading schedules and quantities, fields, filters, sorting, grouping, placing on sheets and export, e.g. "make a door schedule", "count win |
 | [`screen-adverse-media`](./screen-adverse-media) | Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated, returns "review" never "guilty". Use when  |
@@ -158,6 +168,7 @@
 | [`typescript-isolated-declaration-exports`](./typescript-isolated-declaration-exports) | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check. |
 | [`ultrafast`](./ultrafast) | Make or edit videos as ultrafast JSON documents with the uf CLI or its MCP tools: write, check, look at frames, review, then export MP4, ProRes, WebM, GIF or fr |
 | [`unsloth-finetuning`](./unsloth-finetuning) | Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, GRPO/DPO, chat-template correctness, and GGUF export. |
+| [`updating-expo-config`](./updating-expo-config) | Add a new property to the Expo config (app.json / app.config.js) schema. Covers the universe JSON schema, `@expo/config-types`, the docs schema sync, an optiona |
 | [`upgrading-expo`](./upgrading-expo) | Guidelines for upgrading Expo SDK versions and fixing dependency issues |
 | [`use-dom`](./use-dom) | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. |
 | [`verb-tampering`](./verb-tampering) | HTTP verb/method tampering — auth bypass via HEAD/OPTIONS/arbitrary methods, X-HTTP-Method-Override, TRACE/PUT/DELETE exposure, framework routing flaws. |

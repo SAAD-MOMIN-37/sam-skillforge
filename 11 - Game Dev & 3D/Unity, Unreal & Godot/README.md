@@ -4,7 +4,7 @@
 
 **11 - Game Dev & 3D**
 
-![Skills](https://img.shields.io/badge/Skills-159-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-166-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 add-community-extension
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -118,10 +113,16 @@
 | [`blender-voxel-style`](./blender-voxel-style) | Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets. |
 | [`brand-guidelines-community`](./brand-guidelines-community) | To access Anthropic's official brand identity and style resources, use this skill. |
 | [`camera-systems`](./camera-systems) | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person lo |
+| [`claude-code-templates-brand-guidelines-community`](./claude-code-templates-brand-guidelines-community) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color |
+| [`claude-code-templates-game-development`](./claude-code-templates-game-development) | Use when building, fixing or tuning any video game. Invoke it before writing or changing game code (game loop, movement, physics, input, enemies, levels), in an |
+| [`claude-code-templates-internal-comms-community`](./claude-code-templates-internal-comms-community) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever  |
 | [`cmo-advisor`](./cmo-advisor) | Marketing leadership: positioning, product-led vs sales-led vs community-led growth, budget split across channels, marketing team design. Use whenever the user  |
 | [`community-building`](./community-building) | When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. Trigger phrases include "developer community," "Discord serve |
 | [`community-marketing`](./community-marketing) | When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack,  |
+| [`community-pr-readiness-check`](./community-pr-readiness-check) | >- |
 | [`community-sweep`](./community-sweep) | Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, ex |
+| [`coolify-socialite-development`](./coolify-socialite-development) | Manages OAuth social authentication with Laravel Socialite. Activate when adding social login providers; configuring OAuth redirect/callback flows; retrieving a |
+| [`create-community-node-lint-rule`](./create-community-node-lint-rule) | >- |
 | [`customer-success-manager`](./customer-success-manager) | Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py, churn with churn_risk_analyzer.py and u |
 | [`events`](./events) | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, sho |
 | [`game-loop`](./game-loop) | > |
@@ -162,6 +163,7 @@
 | [`ranking-opportunity-finder`](./ranking-opportunity-finder) | Ranking Opportunity Finder. Use when working with query/page performance export or dated ranking evidence. |
 | [`reel-minecraft`](./reel-minecraft) | Makes a Minecraft-style blocky voxel animation for a reel. |
 | [`save-systems`](./save-systems) | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. |
+| [`socialite-development`](./socialite-development) | Manages OAuth social authentication with Laravel Socialite. Activate when adding social login providers; configuring OAuth redirect/callback flows; retrieving a |
 | [`startup-business-analyst-market-opportunity`](./startup-business-analyst-market-opportunity) | Generate comprehensive market opportunity analysis with TAM/SAM/SOM |
 | [`unity-ai-game-creator`](./unity-ai-game-creator) | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development proced |
 | [`unity-animation`](./unity-animation) | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. |

@@ -4,7 +4,7 @@
 
 **11 - Game Dev & 3D**
 
-![Skills](https://img.shields.io/badge/Skills-336-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-343-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [11 - Game Dev & 3D](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 2d-games
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -295,21 +290,27 @@
 | [`blender-vfx-fx`](./blender-vfx-fx) | Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP. |
 | [`blender-visual-console-eras`](./blender-visual-console-eras) | Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation. |
 | [`blenderapi-cycles-render`](./blenderapi-cycles-render) | Render a Blender .blend scene with Cycles on a remote GPU through the BlenderAPI MCP server, with a quote and hard spend cap approved before any charge. |
+| [`cap-demo`](./cap-demo) | Generate a cinematic 3D product-demo video from any URL — scouts the page, records it with virtual input, and treats it with Cap's 3D camera, brand background,  |
 | [`card-game`](./card-game) | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles. |
 | [`chaos-engineering`](./chaos-engineering) | Use before running a chaos experiment, gameday or fault injection, or after one to write it up. Designs it with steady state and abort criteria in experiment_de |
 | [`character-rigging`](./character-rigging) | Build data-driven 2D character rigs for local animation: parts, pivots, layers, constraints, views, and reusable rig packages. |
+| [`claude-code-templates-3d-web-experience`](./claude-code-templates-3d-web-experience) | Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product configurators, 3D portfoli |
 | [`claymorphism`](./claymorphism) | Web and App implementation guide for Claymorphism. Trigger when user wants soft 3D elements, rounded shapes, and a playful, tactile appearance. |
 | [`create-game-assets`](./create-game-assets) | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. |
 | [`cursor-rig`](./cursor-rig) | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or fa |
+| [`datamol`](./datamol) | Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery: SMILES parsing, standardization, descripto |
 | [`defold-core`](./defold-core) | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. |
+| [`develop-web-game`](./develop-web-game) | Use when Codex is building or iterating on a web game (HTML/JS) and needs a reliable development + testing loop: implement small changes, run a Playwright-based |
 | [`dollar-bill-texture-shader-figma`](./dollar-bill-texture-shader-figma) | Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloche and selective or full-color prints. |
 | [`ebitengine-game`](./ebitengine-game) | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds. |
 | [`exploded-view`](./exploded-view) | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a secti |
 | [`factory-skill`](./factory-skill) | Turn a one line description of a factory ("a line that makes 2,000 e-bike motors a day", "a bakery that bakes 10,000 croissants an hour", "a battery cell gigafa |
 | [`fin7`](./fin7) | FIN7 (Carbon Spider / Sangria Tempest) adversary-emulation playbook — revenue-targeted spearphishing with phone follow-up, EDR-evasion tradecraft, AD compromise |
+| [`fluidsim`](./fluidsim) | Framework for computational fluid dynamics simulations using Python. Use when running fluid dynamics simulations including Navier-Stokes equations (2D/3D), shal |
 | [`game-ai`](./game-ai) | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. |
 | [`game-art`](./game-art) | Game art principles. Visual style selection, asset pipeline, animation workflow. |
 | [`game-audio`](./game-audio) | Game audio principles. Sound design, music integration, adaptive audio systems. |
+| [`game-changing-features`](./game-changing-features) | Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions '10x', wants to find high-impact feature |
 | [`game-design`](./game-design) | Game design principles. GDD structure, balancing, player psychology, progression. |
 | [`game-development`](./game-development) | Game development orchestrator. Routes to platform-specific skills based on project needs. |
 | [`game-docs`](./game-docs) | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. |
@@ -355,6 +356,7 @@
 | [`teardown-teardown`](./teardown-teardown) | Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump, a gearbox) as one offline HTML page peop |
 | [`threejs-shaders`](./threejs-shaders) | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or ext |
 | [`tower-defense`](./tower-defense) | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a  |
+| [`umap-learn`](./umap-learn) | UMAP dimensionality reduction. Fast nonlinear manifold learning for 2D/3D visualization, clustering preprocessing (HDBSCAN), supervised/parametric UMAP, for hig |
 | [`vibe-game-publishing`](./vibe-game-publishing) | Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order and review feedback against current platform rules. |
 | [`views`](./views) | Use when creating, framing or navigating views, 3D views, sections, elevations, section boxes, crops, view templates, opening, zooming and pictures, e.g. "make  |
 | [`vizcom`](./vizcom) | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. |

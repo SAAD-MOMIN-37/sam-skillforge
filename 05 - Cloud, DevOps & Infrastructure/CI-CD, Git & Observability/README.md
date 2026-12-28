@@ -4,7 +4,7 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-308-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-376-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,20 +13,16 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 accept-web-renderer-prs
 ```
-
----
 
 | Skill | Description |
 |---|---|
 | [`accept-web-renderer-prs`](./accept-web-renderer-prs) | Label web renderer issues and PRs, then review and merge eligible PRs from alec-watts. |
 | [`accint-commitments`](./accint-commitments) | Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome"). |
 | [`address-github-comments`](./address-github-comments) | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. |
+| [`addressing-pr-review-comments`](./addressing-pr-review-comments) | Address all valid review comments on a PR for the current branch in the streamlit/streamlit repo. Covers both inline review comments and general PR (issue) comm |
 | [`adversarial-reviewer`](./adversarial-reviewer) | Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind spots. Use whenever the user wants a change torn  |
 | [`agent-observability`](./agent-observability) | Instrument AI agents with tracing, token metrics, latency, and cost visibility. |
 | [`agentic-awesome-skills-accint-commitments`](./agentic-awesome-skills-accint-commitments) | Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome"). |
@@ -152,9 +148,15 @@
 | [`bash`](./bash) | Language-specific super-code guidelines for bash. |
 | [`bash-defensive-patterns`](./bash-defensive-patterns) | Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring |
 | [`bash-pro`](./bash-pro) | Master of defensive Bash scripting for production automation, CI/CD |
+| [`bat-cat`](./bat-cat) | A cat clone with syntax highlighting, line numbers, and Git integration - a modern replacement for cat. |
+| [`building`](./building) | Build Cap features in isolated Git worktrees with PlanetScale development branches, shared dependency caches, recorded feature demonstrations, and plain-languag |
+| [`canary`](./canary) | Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack) |
+| [`ccusage-commit`](./ccusage-commit) | Creates atomic Conventional Commits. Use when committing code changes, splitting a diff into independently revertable hunks, staging precise patches non-interac |
+| [`ccusage-create-pr`](./ccusage-create-pr) | Branches, commits, pushes, and opens a pull request or a stack of PRs. Use when opening PRs and to check titles before merging or queuing. |
 | [`cdn-setup`](./cdn-setup) | Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and |
 | [`challenge`](./challenge) | Pre-mortem a plan: assume it failed in 12 months and work back to the assumptions, dependencies and execution risks. Use whenever the user will commit serious r |
 | [`change-management`](./change-management) | Review production change requests, classify risk and plan CAB approval, emergency changes and freeze exceptions. Use for change records and deployment traceabil |
+| [`check-workflows`](./check-workflows) | Check GitHub Actions workflow runs from the past day, identify severe or consistent failures, and file an issue if actionable problems are found. |
 | [`childhood`](./childhood) | Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user report |
 | [`ci-cd-and-automation`](./ci-cd-and-automation) | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test run |
 | [`ci-cd-pipeline-builder`](./ci-cd-pipeline-builder) | Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. Load whenever the user says the repo has no CI, wants tests run on push |
@@ -162,6 +164,22 @@
 | [`cicd-automation-workflow-automate`](./cicd-automation-workflow-automate) | You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design a |
 | [`circleci`](./circleci) | Configure CircleCI workflows and orbs for continuous integration and |
 | [`circleci-automation`](./circleci-automation) | Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for  |
+| [`claude-code-templates-address-github-comments`](./claude-code-templates-address-github-comments) | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. |
+| [`claude-code-templates-aws-serverless`](./claude-code-templates-aws-serverless) | Specialized skill for building production-ready serverless applications on AWS. Covers Lambda functions, API Gateway, DynamoDB, SQS/SNS event-driven patterns, S |
+| [`claude-code-templates-bash-pro`](./claude-code-templates-bash-pro) | Master of defensive Bash scripting for production automation, CI/CD |
+| [`claude-code-templates-commit`](./claude-code-templates-commit) | Create commit messages following Sentry conventions. Use when committing code changes, writing commit messages, or formatting git history. Follows conventional  |
+| [`claude-code-templates-deployment-procedures`](./claude-code-templates-deployment-procedures) | Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts. |
+| [`claude-code-templates-finishing-a-development-branch`](./claude-code-templates-finishing-a-development-branch) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting stru |
+| [`claude-code-templates-git-pushing`](./claude-code-templates-git-pushing) | Stage, commit, and push git changes with conventional commit messages. Use when user wants to commit and push changes, mentions pushing to remote, or asks to sa |
+| [`claude-code-templates-github-actions-templates`](./claude-code-templates-github-actions-templates) | Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications. |
+| [`claude-code-templates-github-automation`](./claude-code-templates-github-automation) | Automate GitHub repositories, issues, pull requests, branches, CI/CD, and permissions via Rube MCP (Composio). Manage code workflows, review PRs, search code, a |
+| [`claude-code-templates-github-workflow-automation`](./claude-code-templates-github-workflow-automation) | Automate GitHub workflows with AI assistance. Includes PR reviews, issue triage, CI/CD integration, and Git operations. Use when automating GitHub workflows, se |
+| [`claude-code-templates-grafana-dashboards`](./claude-code-templates-grafana-dashboards) | Create and manage production-ready Grafana dashboards for comprehensive system observability. |
+| [`claude-code-templates-monorepo-architect`](./claude-code-templates-monorepo-architect) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project developm |
+| [`claude-code-templates-observability-engineer`](./claude-code-templates-observability-engineer) | Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident response wo |
+| [`claude-code-templates-prometheus-configuration`](./claude-code-templates-prometheus-configuration) | Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules. |
+| [`claude-code-templates-server-management`](./claude-code-templates-server-management) | Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands. |
+| [`claude-code-templates-using-git-worktrees`](./claude-code-templates-using-git-worktrees) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - creates isolated git worktrees with smart  |
 | [`claude-red-offensive-cicd-pipeline`](./claude-red-offensive-cicd-pipeline) | Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_r |
 | [`claude-skills-cloud-finops`](./claude-skills-cloud-finops) | Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly alert |
 | [`claude-skills-commit-craft`](./claude-skills-commit-craft) | Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use whenever the user says commit this, wants t |
@@ -172,24 +190,34 @@
 | [`commercial-forecaster`](./commercial-forecaster) | Use when building a bookings, ARR, pipeline or NRR forecast, or a commit, best-case and pipeline board number. Forecasts with bookings_forecaster.py, projects c |
 | [`commit`](./commit) | ALWAYS use this skill when committing code changes — never commit directly without it. Creates commits following Sentry conventions with proper conventional com |
 | [`commit-craft`](./commit-craft) | Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use whenever the user says commit this, wants t |
+| [`commit-smart`](./commit-smart) | Analyze staged/unstaged changes and create semantic conventional commits with context about WHY, not just WHAT. Auto-detects commit type and scope from the diff |
+| [`commit-work`](./commit-work) | Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit messages (including Conventional Commits). Us |
 | [`comprehensive-review-pr-enhance`](./comprehensive-review-pr-enhance) | > |
 | [`conductor-revert`](./conductor-revert) | Git-aware undo by logical work unit (track, phase, or task) |
 | [`contact-template`](./contact-template) | Contact / communications plan generator — primary operator, escalation chain, abort signal recipient, external SOC endpoint, blackout windows. |
 | [`copilot-delegate`](./copilot-delegate) | Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only when |
 | [`create-branch`](./create-branch) | Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new branch", "start a branch", "make a branch", "switch to a new  |
+| [`create-commit`](./create-commit) | Stage, review, and commit files following the project's commit conventions. |
 | [`create-pr`](./create-pr) | Alias for sentry-skills:pr-writer. Use when users explicitly ask for "create-pr" or reference the legacy skill name. Redirects to the canonical PR writing workf |
 | [`datadog`](./datadog) | Implement Datadog monitoring and APM for infrastructure and applications. |
 | [`datadog-automation`](./datadog-automation) | Automate Datadog tasks via Rube MCP (Composio): query metrics, search logs, manage monitors/dashboards, create events and downtimes. Always search tools first f |
+| [`datadog-cli`](./datadog-cli) | Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog o |
 | [`day-book`](./day-book) | Daily cash, bank and digital day book: opening and closing balances per book, in/out movements, debit/credit presentation and reconciliation status. Use for dai |
+| [`deadline-prep`](./deadline-prep) | Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.csv and git log to produce presentation-re |
 | [`debate-review`](./debate-review) | Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or |
 | [`deep-work`](./deep-work) | Use when someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, protect focus hours, track deep-work session |
+| [`deflake-e2e-recent-commits`](./deflake-e2e-recent-commits) | Automatically gather flaky E2E tests from recent CI runs on the main branch and from recent PRs by wwwillchen/keppo-bot/dyad-assistant, then deflake them. |
+| [`dependabot-review`](./dependabot-review) | Review and manage Dependabot PRs. Categorizes by risk, checks CI status, auto-merges safe updates, and reports issues. Use when the user says "review dependabot |
 | [`deploy-checklist`](./deploy-checklist) | Walks through deploying the Orchard storefront to staging and production, including pre-deploy checks, the canary, monitoring, and rollback. Use when asked to " |
+| [`deployment`](./deployment) | Manage Railway deployments - view logs, redeploy, restart, or remove deployments. Use for deployment lifecycle (remove, stop, redeploy, restart), deployment vis |
 | [`deployment-procedures`](./deployment-procedures) | Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts. |
 | [`deployment-validation-config-validate`](./deployment-validation-config-validate) | You are a configuration management expert specializing in validating, testing, and ensuring the correctness of application configurations. Create comprehensive  |
+| [`deslop`](./deslop) | Remove AI-generated code slop from a branch. Use when cleaning up AI-generated code, removing unnecessary comments, defensive checks, or type casts. Checks diff |
 | [`dev-session`](./dev-session) | Implement a single approved increment on its own branch and report the agreed acceptance checks. |
 | [`devops-troubleshooter`](./devops-troubleshooter) | Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. |
 | [`dialogue-systems`](./dialogue-systems) | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs. |
 | [`digital-forensics`](./digital-forensics) | Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-response evidence preservation. |
+| [`digital-twin`](./digital-twin) | Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack) |
 | [`distributed-tracing`](./distributed-tracing) | Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices. |
 | [`dora-metrics`](./dora-metrics) | Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and explain each change failure. Use for delive |
 | [`dynamo-pr-description`](./dynamo-pr-description) | Generate PR descriptions for Dynamo that align with the team template section names and order. Use this skill whenever writing a pull request description, clean |
@@ -197,19 +225,24 @@
 | [`elk-stack`](./elk-stack) | Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for |
 | [`emergency-card`](./emergency-card) | 生成紧急情况下快速访问的医疗信息摘要卡片。当用户需要旅行、就诊准备、紧急情况或询问"紧急信息"、"医疗卡片"、"急救信息"时使用此技能。提取关键信息（过敏、用药、急症、植入物），支持多格式输出（JSON、文本、二维码），用于急救或快速就医。 |
 | [`fast-anything`](./fast-anything) | Diagnose a slow command, application or local HTTP scenario with Fast Anything. Use to profile a real workload, trace a Git regression or compare likely fixes b |
+| [`fd-find`](./fd-find) | A fast and user-friendly alternative to 'find' - simple syntax, smart defaults, respects gitignore. |
 | [`feature-implementation`](./feature-implementation) | Implements a Larch Tasks feature from a ticket, from reading the ticket through to a branch that is ready for review. Use when asked to "implement this ticket", |
 | [`filming-software`](./filming-software) | Create cinematic software product films from real screens, using planned camera moves, hard cuts, and frame-by-frame MP4 rendering. |
+| [`find-project-anomalies`](./find-project-anomalies) | Check a GitHub milestone against the Main project board, report the five anomaly types to PROJECT_TMP/YYYY-MM-DD-NN-ANOMALIES-<MILESTONE>.md (the project's temp |
 | [`finishing-a-development-branch`](./finishing-a-development-branch) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work - guides completion of development work by presenting stru |
 | [`garden-inbox`](./garden-inbox) | Scan a Paperclip user's Mine inbox, classify reversible archive candidates, request checkbox confirmation, and archive only accepted selections. Use when asked  |
 | [`gcp-cloud-run`](./gcp-cloud-run) | Specialized skill for building production-ready serverless |
 | [`gcp-secret-manager`](./gcp-secret-manager) | Secure secrets in Google Cloud Secret Manager. Configure IAM policies, |
 | [`gh-attach`](./gh-attach) | Upload and download GitHub user-attachments (screenshots, PDFs, zips, videos) from the terminal; use when asked to attach or embed a file in a PR, issue, or com |
+| [`gh-cli`](./gh-cli) | GitHub CLI (gh) comprehensive reference for repositories, issues, pull requests, Actions, projects, releases, gists, codespaces, organizations, extensions, and  |
 | [`gh-prloop`](./gh-prloop) | Triage bot-filtered GitHub PRs, diagnose flaky vs. real CI failures, protect APPROVED_CI_FAIL PRs, and pack compact follow-up context using gh prloop. |
 | [`gh-review-requests`](./gh-review-requests) | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. Use when asked to "find PRs I need to |
 | [`git-advanced-workflows`](./git-advanced-workflows) | Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence. |
 | [`git-archive-attribute-verification`](./git-archive-attribute-verification) | Fix Git source archives that include excluded files or omit required ones. Test committed export attributes against archive members from the release ref. |
 | [`git-brief`](./git-brief) | Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in loca |
+| [`git-commit-helper`](./git-commit-helper) | Generate descriptive commit messages by analyzing git diffs. Use when the user asks for help writing commit messages or reviewing staged changes. |
 | [`git-commit-message`](./git-commit-message) | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the us |
+| [`git-context-controller`](./git-context-controller) | Git Context Controller (GCC) - Manages agent memory as a versioned file system under .GCC/. This skill should be used when working on multi-step projects that b |
 | [`git-evidence-cv`](./git-evidence-cv) | Turn a developer's own git commits into CV bullets backed by code evidence. Use when asked to add repository work to a CV or resume without overclaiming. |
 | [`git-hooks-automation`](./git-hooks-automation) | Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code quality gates, formatting, linting, and commit message enfor |
 | [`git-name-status-path-parsing`](./git-name-status-path-parsing) | Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change reports, and tools that consume git diff output. |
@@ -237,6 +270,7 @@
 | [`gitlab-automation`](./gitlab-automation) | Automate GitLab project management, issues, merge requests, pipelines, branches, and user operations via Rube MCP (Composio). Always search tools first for curr |
 | [`gitlab-ci`](./gitlab-ci) | Configure GitLab CI/CD pipelines and runners for automated building, |
 | [`gitlab-ci-patterns`](./gitlab-ci-patterns) | Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment. |
+| [`google-cloud-networking-observability`](./google-cloud-networking-observability) | Investigates Google Cloud networking issues by analyzing logs, metrics, and diagnostics. Use when investigating VPC Flow Logs, NAT, firewall, or threat logs, qu |
 | [`governance-attack`](./governance-attack) | DAO governance attack — flash-loan-backed vote manipulation, delegation hijack, quorum dilution, proposal-spam DoS, time-lock bypass via emergency multisig, sna |
 | [`grafana-dashboards`](./grafana-dashboards) | Create and manage production-ready Grafana dashboards for comprehensive system observability. |
 | [`gsd-core-gsd-explore`](./gsd-core-gsd-explore) | Socratic ideation and idea routing — think through ideas before committing to plans |
@@ -264,14 +298,19 @@
 | [`hunt-cicd`](./hunt-cicd) | Hunt CI/CD pipeline vulnerabilities |
 | [`hunt-crypto`](./hunt-crypto) | Hunt non-JWT application cryptography flaws that pay — ECB cut-and-paste block forgery, CBC padding-oracle token decrypt/forge, length-extension against homemad |
 | [`hybrid-cloud-architect`](./hybrid-cloud-architect) | Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware). |
+| [`implementing-feature`](./implementing-feature) | Implement a feature from a product/tech spec, URL, GitHub issue, or by auto-selecting the next papercut enhancement. Reads the spec, implements the feature foll |
 | [`issue-management`](./issue-management) | Manage GitHub Issues 2.0 relationships with gh CLI: parent issues, sub-issues, blocked-by, and blocking links. |
 | [`issues`](./issues) | Interact with GitHub issues - create, list, and view issues. |
+| [`it-operations`](./it-operations) | Manages IT infrastructure, monitoring, incident response, and service reliability. Provides frameworks for ITIL service management, observability strategies, au |
 | [`itil-expert`](./itil-expert) | Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native governance, sustainability, and value co-creation. |
 | [`karpathy-coder`](./karpathy-coder) | Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unverified goals (Karpathy's four principles). Load whenever th |
 | [`keploy-pr-workflow`](./keploy-pr-workflow) | Guide for creating PRs and issues on keploy repositories — PR format, customer-data hygiene, commit conventions, sign-off. Invoke when the user asks to open, up |
+| [`land-and-deploy`](./land-and-deploy) | Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack) |
 | [`loki-logging`](./loki-logging) | Configure Grafana Loki for log aggregation and analysis. |
+| [`manage-app`](./manage-app) | Use when the user wants to manage or troubleshoot tooling, remotes, sync, build, deploy, logs, CI/CD, or operational workflows for an existing Twenty app. |
 | [`mdpr-skill`](./mdpr-skill) | Review MDPR Markdown presentation workflows with semantic hints, visual checks, and deterministic renderer boundaries. |
 | [`merge`](./merge) | Wait for a Remotion pull request to become mergeable, handle merge conflicts, distinguish genuine CI failures from flakes, rerun flaky checks through the flake  |
+| [`merge-queue`](./merge-queue) | Rank pull requests by what can land and who can unblock the rest. (gstack) |
 | [`mev-sandwich`](./mev-sandwich) | MEV sandwich attacks — front-run + back-run a victim swap on Uniswap V2/V3, Curve, Balancer; mempool monitoring via Flashbots / private RPC, slippage tolerance  |
 | [`mfa-bypass`](./mfa-bypass) | 2FA / OTP logic flaws — response & status tampering, brute force, OTP reuse, backup-code abuse, race conditions, missing-2FA on flows, remember-me bypass, passw |
 | [`minicut-film-studio`](./minicut-film-studio) | Install and use the official MiniCut film studio skill, pinned by commit, to make multi-shot AI short films with the paid MiniCut CLI. |
@@ -281,13 +320,17 @@
 | [`monte-carlo-monitor-creation`](./monte-carlo-monitor-creation) | Guides creation of Monte Carlo monitors via MCP tools, producing monitors-as-code YAML for CI/CD deployment. |
 | [`monte-carlo-monitoring-advisor`](./monte-carlo-monitoring-advisor) | Analyze data coverage, create monitors for warehouse tables and AI agents. Covers coverage gaps, use-case analysis, data monitor creation, and agent observabili |
 | [`multi-cloud-architecture`](./multi-cloud-architecture) | Decision framework and patterns for architecting applications across AWS, Azure, and GCP. |
+| [`multi-pr-review`](./multi-pr-review) | Multi-agent code review system that spawns three independent Claude sub-agents to review PR diffs. Each agent receives files in different randomized order to re |
 | [`newman-cicd-integration`](./newman-cicd-integration) | Generate ready-to-use CI/CD pipeline configurations that install and run Newman for automated API testing. Use this skill whenever the user wants to run Newman  |
+| [`nushell`](./nushell) | Guides ccusage Nushell scripts. Use when adding, editing, formatting, or validating .nu files under .github/scripts, apps/ccusage/scripts, or scripts, including |
 | [`observability`](./observability) | Comprehensive guidance for logging, metrics, tracing, and alerting in the Mossback platform. Covers structured logs, log levels, log fields, request ids, correl |
 | [`observability-and-instrumentation`](./observability-and-instrumentation) | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that r |
 | [`observability-cloud-planning`](./observability-cloud-planning) | Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring scope, alert ownership, cost limits, or service planning. |
 | [`observability-engineer`](./observability-engineer) | Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident response wo |
+| [`observability-langsmith`](./observability-langsmith) | LLM observability platform for tracing, evaluation, and monitoring. Use when debugging LLM applications, evaluating model outputs against datasets, monitoring p |
 | [`observability-monitoring-monitor-setup`](./observability-monitoring-monitor-setup) | You are a monitoring and observability expert specializing in implementing comprehensive monitoring solutions. Set up metrics collection, distributed tracing, l |
 | [`observability-monitoring-slo-implement`](./observability-monitoring-slo-implement) | You are an SLO (Service Level Objective) expert specializing in implementing reliability standards and error budget-based engineering practices. Design comprehe |
+| [`observability-phoenix`](./observability-phoenix) | Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM applications with detailed traces, running evaluations |
 | [`offensive-cicd-pipeline`](./offensive-cicd-pipeline) | Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_r |
 | [`offensive-windows-privesc`](./offensive-windows-privesc) | Comprehensive Windows privilege escalation methodology for offensive security engagements. Covers the full attack surface from a standard user shell to NT AUTHO |
 | [`offensive-zigbee-thread-matter`](./offensive-zigbee-thread-matter) | Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee toolkit, Touchl |
@@ -295,35 +338,52 @@
 | [`open-pr`](./open-pr) | Open or update a pull request on pascalorg/editor from the current branch, describing only what the branch actually did. Use when the user asks to open/create a |
 | [`openclaw-github-repo-commander`](./openclaw-github-repo-commander) | 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis |
 | [`parallel-workstream-delegation`](./parallel-workstream-delegation) | Split one goal into dependency-aware workstreams, run independent lines concurrently, verify each claimed artifact, resume interrupted work and merge one eviden |
+| [`penpot-create-issue`](./penpot-create-issue) | Create or update GitHub issues (from PR, from draft body, retitle existing). Routes to the project's canonical flow when it declares one in its memories or AGEN |
+| [`penpot-create-pr`](./penpot-create-pr) | PR flow — open a new PR for the current task branch or update an existing PR's title or description to match the project's PR conventions. Use it when the user  |
 | [`people-directory`](./people-directory) | Employee master record: name, employee id, department, job title, grade, manager, employment type, contact and emergency details, access role, start and end dat |
 | [`powershell-json-timestamp-roundtrip`](./powershell-json-timestamp-roundtrip) | Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicitly and verify offsets, precision, and string types. |
 | [`powershell-native-exit-propagation`](./powershell-native-exit-propagation) | Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Preserve its exit code and verify the caller result. |
 | [`pr-babysitter`](./pr-babysitter) | Monitors or repairs an open GitHub PR: CI failures, conflicts, review threads, and merge readiness, reporting state changes. Use when asked to \"watch this PR\" |
 | [`pr-creator`](./pr-creator) | Creates or updates GitHub PRs with house-style titles and bodies, issue linking, repository templates, and draft state. Use when asked to "create a PR", "open a |
+| [`pr-fix`](./pr-fix) | Address all outstanding issues on a GitHub Pull Request by handling both review comments and failing CI checks. |
 | [`pr-gardening`](./pr-gardening) | > |
 | [`pr-merge-champion`](./pr-merge-champion) | Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and structured documentation. |
 | [`pr-name`](./pr-name) | Review or correct a Remotion pull request title |
+| [`pr-push`](./pr-push) | Publish local work by committing changes, running checks, pushing the branch, and creating or refreshing a GitHub PR with a reviewer-useful description. |
+| [`pr-quiz`](./pr-quiz) | >- |
 | [`pr-ready`](./pr-ready) | Resolve CI failures, merge conflicts, or local branch changes to get a PR ready |
+| [`pr-rebase`](./pr-rebase) | Rebase the current branch on the latest upstream changes, resolve conflicts, and push. |
 | [`pr-report`](./pr-report) | > |
 | [`pr-review`](./pr-review) | > |
 | [`pr-review-expert`](./pr-review-expert) | File-by-file pull request review for bugs, security and quality, with a merge verdict. Load whenever the user asks to review, look over or check a PR or diff be |
+| [`pr-screencast`](./pr-screencast) | Record a visual demonstration of the key feature of this PR using screenshots and add it as a new comment to the PR. |
 | [`pr-summary`](./pr-summary) | Writes the pull request description for a Pebble Works change in the house format. Use when asked to "write the PR description", "summarise this branch", or "fi |
 | [`pr-triage`](./pr-triage) | > |
+| [`pr-watch`](./pr-watch) | Take an open pull request to green — wait for CI, triage failing checks, and answer review-bot comments — using one backgrounded observation per cycle. Use when |
 | [`pr-writer`](./pr-writer) | Create pull requests following Sentry's engineering practices. |
 | [`prepare-paperclip-pr`](./prepare-paperclip-pr) | Prepare a Paperclip branch for PR with commits, template body, and checks. |
 | [`prometheus-configuration`](./prometheus-configuration) | Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules. |
 | [`prometheus-grafana`](./prometheus-grafana) | Set up metrics collection and visualization with Prometheus and Grafana. |
 | [`push-skill-to-github`](./push-skill-to-github) | Commit and push skill changes to the configured skills repository after review and validation. |
 | [`rag-observability-evals`](./rag-observability-evals) | Monitor and evaluate RAG systems with retrieval quality metrics, groundedness |
+| [`recommerce-second-look`](./recommerce-second-look) | Reassess an existing shortlist of new or pre-owned items or a planned purchase against newer evidence before commitment. Use to check changed availability, comp |
+| [`resolve-git-conflicts`](./resolve-git-conflicts) | Conflict resolution flow — understand the local git conflicts, present a resolution plan and resolve them once the user approves it, asking at the same time whe |
 | [`resolving-merge-conflicts`](./resolving-merge-conflicts) | Use when you need to resolve an in-progress git merge/rebase conflict. |
+| [`review`](./review) | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack) |
+| [`reviewing-pr-description`](./reviewing-pr-description) | Evaluates a PR's title and description for readability — do they clearly and concisely convey what changed and why to a reviewer? Produces findings with concret |
+| [`reviewing-readability`](./reviewing-readability) | Evaluates comments, docstrings, and naming in code for readability by a developer new to the codebase — is the documentation clear and concise, and is non-obvio |
+| [`rewrite-commit-message`](./rewrite-commit-message) | Rewrite HEAD's commit message (typically a squash that concatenated old messages) into one proper title plus description following the project's commit conventi |
+| [`ripgrep`](./ripgrep) | Blazingly fast text search tool - recursively searches directories for regex patterns with respect to gitignore rules. |
 | [`risk-metrics-calculation`](./risk-metrics-calculation) | Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or bu |
 | [`sentry-automation`](./sentry-automation) | Automate Sentry tasks via Rube MCP (Composio): manage issues/events, configure alerts, track releases, monitor projects and teams. Always search tools first for |
 | [`server-management`](./server-management) | Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands. |
 | [`shapers-x402`](./shapers-x402) | Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateless Base USDC x402 endpoints. |
+| [`sharing-pr-agent-artifacts`](./sharing-pr-agent-artifacts) | Uploads agent-generated artifacts (specs, plans, learnings) to the streamlit.wiki for sharing via PR comments. Use when you have agent artifacts to share with r |
 | [`ship`](./ship) | Build, commit, push & version bump workflow - automates the complete release cycle |
 | [`smart-git-automation`](./smart-git-automation) | Smart change detection, auto branch naming, and streamlined commit/PR workflow |
 | [`superpowers-finishing-a-development-branch`](./superpowers-finishing-a-development-branch) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
 | [`superpowers-using-git-worktrees`](./superpowers-using-git-worktrees) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via n |
+| [`swarm-pr-review`](./swarm-pr-review) | Team-based PR review using Claude Code swarm. Spawns three specialized teammates (correctness expert, code health expert, UX wizard) who review the PR diff, dis |
 | [`turborepo-caching`](./turborepo-caching) | Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing dist |
 | [`understand-diff`](./understand-diff) | Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks |
 | [`uptime-monitoring`](./uptime-monitoring) | Publishing an app, adding /health or a cron job, ''set up monitoring'', ''is it down'': content checks, a second location, heartbeats, a tested alert route; Sta |
@@ -332,3 +392,6 @@
 | [`verify-ci-aggregate`](./verify-ci-aggregate) | Verify the OSS required CI aggregate against real Bash and GitHub dependency outcomes without hosted jobs or application execution. |
 | [`web3-rate-limiting-circuit-breaker`](./web3-rate-limiting-circuit-breaker) | On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers, and multi-sig recovery. |
 | [`windows-agent-shell`](./windows-agent-shell) | A coding agent on Windows: Git Bash path rewriting, PowerShell quoting and encoding, CRLF. Use when output comes back garbled, or it works here and breaks there |
+| [`worktree-cleaner`](./worktree-cleaner) | Inventory the git worktrees of the current repository, classify each one with evidence (merged, PR state, uncommitted or unpushed work, locked, stale, in use by |
+| [`worktree-guide`](./worktree-guide) | Interactive guide for parallel development with Ghostty, git worktrees, and Lazygit. Use when setting up multi-task workflows or learning the worktree system. |
+| [`yeet`](./yeet) | Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`). |

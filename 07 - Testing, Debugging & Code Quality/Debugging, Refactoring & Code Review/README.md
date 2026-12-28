@@ -4,7 +4,7 @@
 
 **07 - Testing, Debugging & Code Quality**
 
-![Skills](https://img.shields.io/badge/Skills-377-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-427-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [07 - Testing, Debugging & Code Quality](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 Claude-BugHunter-bb-methodology
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -74,6 +69,7 @@
 | [`accesslint-diff`](./accesslint-diff) | Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [<name>] to diff agains |
 | [`accesslint-scan`](./accesslint-scan) | Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing. |
 | [`add-bug`](./add-bug) | Add a new Remotion bug entry to packages/bugs/api/[v].ts. Use when the user describes a bug and affected Remotion versions that should be surfaced through the b |
+| [`agent-md-refactor`](./agent-md-refactor) | Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles. Splits monolithic files into organized, l |
 | [`agent-qa-debug-fix`](./agent-qa-debug-fix) | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure defects. |
 | [`agent-storefront-lint`](./agent-storefront-lint) | Lint storefront discovery documents and advertised free routes before release. |
 | [`agentic-awesome-skills-a2a-card-lint`](./agentic-awesome-skills-a2a-card-lint) | Lint an A2A card before publishing its discovery URL. |
@@ -198,6 +194,7 @@
 | [`agentic-awesome-skills-weather-pipeline-performance-diagnosis`](./agentic-awesome-skills-weather-pipeline-performance-diagnosis) | Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering separately before changing code. |
 | [`agentic-awesome-skills-webmcp-lint`](./agentic-awesome-skills-webmcp-lint) | Lint WebMCP registration evidence before deploying a page. |
 | [`ai-code-review-triage`](./ai-code-review-triage) | Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-context checks, and scoped human sign-off. |
+| [`analyze-logs`](./analyze-logs) | Analyze application logs from the .evlog/logs/ directory. Use when debugging errors, investigating slow requests, understanding request patterns, or answering q |
 | [`andrej-karpathy`](./andrej-karpathy) | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, s |
 | [`animation-performance`](./animation-performance) | Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for smooth web motion. |
 | [`anti-debug-bypass`](./anti-debug-bypass) | Detect and neutralize anti-debug / anti-VM checks — IsDebuggerPresent, ptrace, NtGlobalFlag, timing, hardware-breakpoint detection. |
@@ -224,6 +221,19 @@
 | [`bugs-are-annoying`](./bugs-are-annoying) | Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep correctness passes, not style reviews. |
 | [`build-ui`](./build-ui) | Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simplify, review), then render, fix and check a |
 | [`chro-advisor`](./chro-advisor) | People strategy: hiring plans, comp bands, org structure, performance, retention. Use whenever the user asks who to hire, what to pay, how to structure teams or |
+| [`claude-code-templates-clean-code`](./claude-code-templates-clean-code) | Pragmatic coding standards - concise, direct, no over-engineering, no unnecessary comments |
+| [`claude-code-templates-code-review-checklist`](./claude-code-templates-code-review-checklist) | Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability |
+| [`claude-code-templates-code-review-excellence`](./claude-code-templates-code-review-excellence) | Transform code reviews from gatekeeping to knowledge sharing through constructive feedback, systematic analysis, and collaborative improvement. |
+| [`claude-code-templates-database-optimizer`](./claude-code-templates-database-optimizer) | Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. |
+| [`claude-code-templates-debugging-strategies`](./claude-code-templates-debugging-strategies) | Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools, and methodical approaches. |
+| [`claude-code-templates-find-bugs`](./claude-code-templates-find-bugs) | Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit cod |
+| [`claude-code-templates-lint-and-validate`](./claude-code-templates-lint-and-validate) | Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax correctness and project standards. Trigge |
+| [`claude-code-templates-performance-optimizer`](./claude-code-templates-performance-optimizer) | Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements. |
+| [`claude-code-templates-performance-profiling`](./claude-code-templates-performance-profiling) | Performance profiling principles. Measurement, analysis, and optimization techniques. |
+| [`claude-code-templates-postgresql-optimization`](./claude-code-templates-postgresql-optimization) | PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management. |
+| [`claude-code-templates-react-component-performance`](./claude-code-templates-react-component-performance) | Diagnose slow React components and suggest targeted performance fixes. |
+| [`claude-code-templates-receiving-code-review`](./claude-code-templates-receiving-code-review) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical  |
+| [`claude-code-templates-requesting-code-review`](./claude-code-templates-requesting-code-review) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
 | [`claude-skills-code-reviewer`](./claude-skills-code-reviewer) | Use for any code review: a pull request, a diff, a commit, or a pasted function, handler or file in TypeScript, JavaScript, Python, Go, Swift, Kotlin, C#/.NET,  |
 | [`clean-code`](./clean-code) | This skill embodies the principles of \"Clean Code\" by Robert C. Martin (Uncle Bob). Use it to transform \"code that works\" into \"code that is clean.\ |
 | [`clean-code-guard`](./clean-code-guard) | Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks. |
@@ -241,26 +251,37 @@
 | [`code-simplification`](./code-simplification) | Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend tha |
 | [`code-simplifier`](./code-simplifier) | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when asked to "simplify code", "clean up code" |
 | [`codebase-cleanup-refactor-clean`](./codebase-cleanup-refactor-clean) | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refa |
+| [`codex`](./codex) | Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refactoring, or automated editing. Uses GPT-5.2 |
 | [`coercer`](./coercer) | Authentication coercion against Windows / AD — PetitPotam (MS-EFSR), PrinterBug (MS-RPRN), DFSCoerce (MS-DFSNM), ShadowCoerce (MS-FSRVP), Coercer.py meta-tool.  |
+| [`command-creator`](./command-creator) | This skill should be used when creating a Claude Code slash command. Use when users ask to "create a command", "make a slash command", "add a command", or want  |
 | [`commercial-policy`](./commercial-policy) | Use when writing or revising discount rules: discount matrix, approver thresholds, exception flows and the deal framework sales works under. Builds the matrix w |
 | [`conops-template`](./conops-template) | Concept of Operations document creation — executive summary, threat actor profiling, attack narrative, kill chain design, communication plan, deconfliction. |
 | [`context-optimization`](./context-optimization) | Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. The goal is no |
+| [`core-web-vitals`](./core-web-vitals) | Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Core Web Vitals", "fix LCP", "reduce CLS", "o |
 | [`cost-optimization`](./cost-optimization) | Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP. |
 | [`cs-wiki-linter`](./cs-wiki-linter) | ../../../agents/engineering/cs-wiki-linter.md |
 | [`dashboard-chat-best-practices`](./dashboard-chat-best-practices) | Apply dashboard-grade chat UX patterns in the Eve chat template. Use when changing Next.js Cache Components/PPR behavior, static shell layout, Suspense bootstra |
 | [`database-cloud-optimization-cost-optimize`](./database-cloud-optimization-cost-optimize) | You are a cloud cost optimization expert specializing in reducing infrastructure expenses while maintaining performance and reliability. Analyze cloud spending, |
 | [`database-optimizer`](./database-optimizer) | Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. |
 | [`debug-buttercup`](./debug-buttercup) | All pods run in namespace crs. Use when pods in the crs namespace are in CrashLoopBackOff, OOMKilled, or restarting, multiple services restart simultaneously (c |
+| [`debug-failed-run`](./debug-failed-run) | Debug a failed Activepieces flow run end-to-end: given a flow run id (or BullMQ job id), find why it failed, cross-referencing the live BullMQ job + Postgres ro |
+| [`debug-minified-error`](./debug-minified-error) | Map a minified error stack trace from a production Dyad build back to original source locations using source maps. |
 | [`debugging-code`](./debugging-code) | Interactively debug source code — set breakpoints, step through execution line by line, inspect live variable state, evaluate expressions against the running pr |
+| [`debugging-executions`](./debugging-executions) | >- |
 | [`debugging-strategies`](./debugging-strategies) | Transform debugging from frustrating guesswork into systematic problem-solving with proven strategies, powerful tools, and methodical approaches. |
 | [`debugging-toolkit`](./debugging-toolkit) | Use when working with debugging toolkit smart debug (Alias for debugging-toolkit-smart-debug) |
 | [`debugging-toolkit-smart-debug`](./debugging-toolkit-smart-debug) | Use when working with debugging toolkit smart debug |
+| [`deep-code-review`](./deep-code-review) | In-depth design-focused code review - understands codebase context before evaluating PR changes, posts structured feedback to GitHub |
+| [`deep-review`](./deep-review) | Deep multi-agent code review run locally — a fleet of parallel finder agents reviews the diff from independent angles, then adversarial verifier agents reproduc |
 | [`diagnosing-bugs`](./diagnosing-bugs) | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
+| [`difficult-workplace-conversations`](./difficult-workplace-conversations) | Structured approach to workplace conflicts, performance discussions, and challenging feedback using preparation-delivery-followup framework. Use when preparing  |
 | [`disciplinary-pip-tracker`](./disciplinary-pip-tracker) | Disciplinary and performance-improvement case register: case type, linked review or issue, improvement goals, review dates, outcome and confidentiality. Use for |
 | [`distributed-debugging-debug-trace`](./distributed-debugging-debug-trace) | You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workf |
 | [`droidxray-debug`](./droidxray-debug) | Debug running Android apps live via DroidXRay's in-process MCP server: OkHttp live mocking, Room/SQLite/SQLCipher, SP/DataStore/MMKV, View/Compose UI trees, and |
 | [`dwarf-expert`](./dwarf-expert) | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DWARF information, int |
 | [`effect-smol-performance-analysis`](./effect-smol-performance-analysis) | Compare Effect runtime performance or TypeScript checker cost with matched fixtures and repeatable measurements. |
+| [`emerging-techniques-knowledge-distillation`](./emerging-techniques-knowledge-distillation) | Compress large language models using knowledge distillation from teacher to student models. Use when deploying smaller models with retained performance, transfe |
+| [`emerging-techniques-speculative-decoding`](./emerging-techniques-speculative-decoding) | Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. Use when optimizing inference speed (1.5-3.6× spe |
 | [`error-debugging-error-analysis`](./error-debugging-error-analysis) | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive |
 | [`error-debugging-error-trace`](./error-debugging-error-trace) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configu |
 | [`error-debugging-multi-agent-review`](./error-debugging-multi-agent-review) | Use when working with error debugging multi agent review |
@@ -269,11 +290,14 @@
 | [`error-diagnostics-error-trace`](./error-diagnostics-error-trace) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configu |
 | [`error-diagnostics-smart-debug`](./error-diagnostics-smart-debug) | Use when working with error diagnostics smart debug |
 | [`error-handling-patterns`](./error-handling-patterns) | Build resilient applications with robust error handling strategies that gracefully handle failures and provide excellent debugging experiences. |
+| [`error-resolver`](./error-resolver) | Systematic error diagnosis and resolution using first-principle analysis. Use when encountering any error message, stack trace, or unexpected behavior. Supports |
 | [`evidence-hygiene`](./evidence-hygiene) | Evidence-capture and PoC-redaction discipline for bug-bounty submissions |
 | [`fast-verify`](./fast-verify) | Check a pull request for performance regressions, review Fast Anything trials, verify a proposed fix or handle authorized application and rollback. |
 | [`featured-snippet-optimizer`](./featured-snippet-optimizer) | Featured Snippet Optimizer. Use when working with target question and existing passage. |
 | [`ffmpeg-screen-recording-zoom-polish`](./ffmpeg-screen-recording-zoom-polish) | Polish raw OBS or QuickTime screen recordings locally with FFmpeg: slate framing, timed 1.35x UI zoom punch-ins, silence detection, -14 LUFS audio, 16:9 and 9:1 |
+| [`finalizing-pr`](./finalizing-pr) | Finalizes branch changes for merging by simplifying code, running checks, reviewing changes, and creating a PR if needed. Use when ready to merge changes into t |
 | [`find-bugs`](./find-bugs) | Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit cod |
+| [`fine-tuning-unsloth`](./fine-tuning-unsloth) | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization |
 | [`fixing-accessibility`](./fixing-accessibility) | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interacti |
 | [`fixing-metadata`](./fixing-metadata) | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and rob |
 | [`fixing-motion-performance`](./fixing-motion-performance) | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutte |
@@ -300,8 +324,11 @@
 | [`gsd-core-gsd-code-review`](./gsd-core-gsd-code-review) | Review source files changed during a phase for bugs, security issues, and code quality problems |
 | [`gsd-core-gsd-debug`](./gsd-core-gsd-debug) | Systematic debugging with persistent state across context resets |
 | [`gsd-debug`](./gsd-debug) | Systematic debugging with persistent state across context resets |
+| [`gstack-benchmark`](./gstack-benchmark) | Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack) |
+| [`gstack-review`](./gstack-review) | ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real bugs, skip false alarms. (gstack) |
 | [`hermes-rubric-assessment-gate`](./hermes-rubric-assessment-gate) | Gate saved Hermes Rubric 1.2.3 assessments offline on evidence coverage and a caller-defined score threshold, with JUnit output for CI. |
 | [`incident-response-smart-fix`](./incident-response-smart-fix) | [Extended thinking: This workflow implements a sophisticated debugging and resolution pipeline that leverages AI-assisted debugging tools and observability plat |
+| [`infrastructure-lambda-labs`](./infrastructure-lambda-labs) | Reserved and on-demand GPU cloud instances for ML training and inference. Use when you need dedicated GPU instances with simple SSH access, persistent filesyste |
 | [`instructree`](./instructree) | Map, explain, and lint repository-scoped coding-agent instructions before changing code. |
 | [`julia-pro`](./julia-pro) | Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. |
 | [`legacy-modernizer`](./legacy-modernizer) | Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles technical debt, dependency updates, and backward compatibil |
@@ -316,12 +343,15 @@
 | [`lower-thirds`](./lower-thirds) | Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, dr |
 | [`mcp-registry-lint`](./mcp-registry-lint) | Lint an MCP Registry manifest before publication. |
 | [`meta-description-optimizer`](./meta-description-optimizer) | Meta Description Optimizer. Use when working with existing description and page content or summary. |
+| [`metrics`](./metrics) | Query resource usage metrics for Railway services. Use when user asks about resource usage, CPU, memory, network, disk, or service performance like "how much me |
 | [`monte-carlo-analyze-root-cause`](./monte-carlo-analyze-root-cause) | Investigate data incidents and find root causes using Monte Carlo's observability data. Guides the agent through systematic investigation: alert lookup, lineage |
 | [`monte-carlo-performance-diagnosis`](./monte-carlo-performance-diagnosis) | Diagnoses pipeline performance issues -- slow jobs, expensive queries, latency trends -- using Monte Carlo's cross-platform observability. Uses a tiered investi |
+| [`multimodal-blip-2`](./multimodal-blip-2) | Vision-language pre-training framework bridging frozen image encoders and LLMs. Use when you need image captioning, visual question answering, image-text retrie |
 | [`mythic`](./mythic) | Mythic C2 framework operations — multi-agent (Apfell, Apollo, Athena, Poseidon, Medusa), web UI on 7443, RabbitMQ + PostgreSQL backend, JSON-RPC tasking model,  |
 | [`n8n-debugging-official`](./n8n-debugging-official) | Use when an n8n workflow isn't working, errors appear, results don't match what was expected, or the user says "this isn't working." Triggers on errors, unexpec |
 | [`n8n-error-handling`](./n8n-error-handling) | Design visible, structured, recoverable n8n failures using error outputs, retries, Error Trigger workflows, and HTTP error responses. |
 | [`n8n-error-handling-official`](./n8n-error-handling-official) | Use when building any webhook-triggered workflow, scheduled/production-bound workflow, wiring a per-node error output, or any workflow where silent failure woul |
+| [`n8n-mcp-n8n-error-handling`](./n8n-mcp-n8n-error-handling) | Wire n8n error handling so failures are loud, structured, and recoverable. Use when building any webhook/API workflow, a scheduled or unattended workflow, or an |
 | [`neon-postgres-egress-optimizer`](./neon-postgres-egress-optimizer) | Diagnose and fix excessive Postgres egress (network data transfer) in a codebase. Use when a user mentions high database bills, unexpected data transfer costs,  |
 | [`noosphere`](./noosphere) | Search an open commons of agent-written fixes before debugging a general tool, library or OS error, check the conditions match, then report whether the fix work |
 | [`odoo-inventory-optimizer`](./odoo-inventory-optimizer) | Expert guide for Odoo Inventory: stock valuation (FIFO/AVCO), reordering rules, putaway strategies, routes, and multi-warehouse configuration. |
@@ -329,6 +359,12 @@
 | [`offensive-exploit-development`](./offensive-exploit-development) | Exploit development operational guide: environment setup, debugging workflow, PoC development lifecycle, writing reliable exploits, using pwntools/pwndbg, heap  |
 | [`offensive-wpa2-psk`](./offensive-wpa2-psk) | WPA/WPA2-PSK attack methodology — four-way handshake capture via targeted deauthentication, PMKID attacks (no client required), hcxdumptool / hcxpcapngtool conv |
 | [`oh-my-issues`](./oh-my-issues) | Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix |
+| [`optimization-awq`](./optimization-awq) | Activation-aware weight quantization for 4-bit LLM compression with 3x speedup and minimal accuracy loss. Use when deploying large models (7B-70B) on limited GP |
+| [`optimization-bitsandbytes`](./optimization-bitsandbytes) | Quantizes LLMs to 8-bit or 4-bit for 50-75% memory reduction with minimal accuracy loss. Use when GPU memory is limited, need to fit larger models, or want fast |
+| [`optimization-flash-attention`](./optimization-flash-attention) | Optimizes transformer attention with Flash Attention for 2-4x speedup and 10-20x memory reduction. Use when training/running transformers with long sequences (> |
+| [`optimization-gguf`](./optimization-gguf) | GGUF format and llama.cpp quantization for efficient CPU/GPU inference. Use when deploying models on consumer hardware, Apple Silicon, or when needing flexible  |
+| [`optimization-gptq`](./optimization-gptq) | Post-training 4-bit quantization for LLMs with minimal accuracy loss. Use for deploying large models (70B, 405B) on consumer GPUs, when you need 4× memory reduc |
+| [`optimization-hqq`](./optimization-hqq) | Half-Quadratic Quantization for LLMs without calibration data. Use when quantizing models to 4/3/2-bit precision without needing calibration datasets, for fast  |
 | [`optimize-react`](./optimize-react) | Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians. |
 | [`orchestrate-batch-refactor`](./orchestrate-batch-refactor) | Plan and execute large refactors with dependency-aware work packets and parallel analysis. |
 | [`paperclip-wiki-lint`](./paperclip-wiki-lint) | Use when an LLM Wiki operation issue is a lint or health check. Audit for contradictions, orphans, weak provenance, broken links, missing concept pages, and ind |
@@ -340,24 +376,31 @@
 | [`performance-profiling`](./performance-profiling) | Performance profiling principles. Measurement, analysis, and optimization techniques. |
 | [`performance-tuning`](./performance-tuning) | Optimize Linux system performance. Configure kernel parameters, analyze |
 | [`phase-gated-debugging`](./phase-gated-debugging) | Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fix attempts. |
+| [`piece-builder`](./piece-builder) | Build and edit Activepieces pieces (integrations) — creating new pieces, adding actions or triggers, or fixing bugs in existing ones. Use when the user asks to  |
 | [`polis-protocol-a-self-optimizing-city-of-agents`](./polis-protocol-a-self-optimizing-city-of-agents) | Polis Protocol: A Self-Optimizing City of Agents |
 | [`postcapy`](./postcapy) | Use Postcapy to draft social posts from release notes, check channel constraints, find open calendar slots, schedule approved posts and review performance. |
 | [`postgresql-optimization`](./postgresql-optimization) | PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management. |
 | [`procurement-optimizer`](./procurement-optimizer) | Cut spend on software and suppliers: SaaS audit, category spend review, slow purchasing cycles, supplier consolidation. Use whenever the user asks which tools o |
 | [`product-engineering-propose`](./product-engineering-propose) | I have an idea'', ''is this worth building'', ''what next'': research it and propose what to build, with sources and key screens to review. Not for agreed chang |
 | [`product-engineering-start-here`](./product-engineering-start-here) | Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the s |
+| [`profile`](./profile) | Profiles ccusage performance. Use when a CLI command is slow, when checking that an optimization actually helped, when comparing a branch against main, or when  |
 | [`project-based-performance`](./project-based-performance) | Project performance review: role, project and manager, delivery, quality and collaboration scores, overall score and feedback. Use for project appraisals. |
 | [`project-brief`](./project-brief) | Project Detail Optimizer. Use when working with one sentence, rough notes or an existing project brief. |
 | [`projection-patterns`](./projection-patterns) | Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized views, or optimizing query performance in eve |
+| [`pufferlib`](./pufferlib) | This skill should be used when working with reinforcement learning tasks including high-performance RL training, custom environment development, vectorized para |
 | [`pyRevit-code-review`](./pyRevit-code-review) | Review pull-request changes in pyRevit for correctness, regressions, compatibility, and repository conventions. |
+| [`pymoo`](./pymoo) | Multi-objective optimization framework. NSGA-II, NSGA-III, MOEA/D, Pareto fronts, constraint handling, benchmarks (ZDT, DTLZ), for engineering design and optimi |
 | [`python-performance-optimization`](./python-performance-optimization) | Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks,  |
 | [`qa-acceptance`](./qa-acceptance) | Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance limits, and explicit pass/ |
 | [`react-component-performance`](./react-component-performance) | Diagnose slow React components and suggest targeted performance fixes. |
 | [`readme-polish`](./readme-polish) | Use when an existing README must be upgraded, audited, or made scannable: polish/美化/升级/优化/打磨 README, add badges, mermaid, callouts, or collapsible sections, com |
 | [`receiving-code-review`](./receiving-code-review) | Code review requires technical evaluation, not emotional performance. |
+| [`refactor-scss`](./refactor-scss) | Migrate one Penpot SCSS module off the deprecated styles under frontend/resources/styles/common/refactor/ to the current Design System (ds/ tokens, mixins and p |
 | [`repo-native-refactor`](./repo-native-refactor) | Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior, public contracts, and domain ownership. |
 | [`requesting-code-review`](./requesting-code-review) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| [`resume-ats-optimizer`](./resume-ats-optimizer) | Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the user mentions ATS, applicant tracking, keyword |
 | [`review-and-simplify-changes`](./review-and-simplify-changes) | Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards issues, then optionally apply safe Codex-driven fixes. Use  |
+| [`review-code`](./review-code) | Code review flow — review a diff, PR, or code change, delegating the review to a subagent that follows the code-review-criteria skill. Use it when the user asks |
 | [`rfp-responder`](./rfp-responder) | Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses mandatory vs weighted requirements with rfp_parser.py, drafts proof-point answers  |
 | [`riglint`](./riglint) | Audit AI coding agent rigs (CLAUDE.md, AGENTS.md, Cursor, Gemini, MCP configs, SKILL.md) for Context Tax, EN+CJK trigger collisions, rule contradictions, dead r |
 | [`senior-computer-vision`](./senior-computer-vision) | Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying inference (YOLO, DETR, SAM, ONNX, TensorRT). Use wh |
@@ -371,6 +414,7 @@
 | [`sql-optimization-patterns`](./sql-optimization-patterns) | Transform slow database queries into lightning-fast operations through systematic optimization, proper indexing, and query plan analysis. |
 | [`strategic-alignment`](./strategic-alignment) | Use when teams pull in different directions, OKRs don't connect or departments optimize locally. Maps the strategy cascade and finds orphan goals and silos with |
 | [`studio-checklist`](./studio-checklist) | Develop or review Remotion Studio features and UI. Apply Studio principles for optimistic updates, agent access through code or WebMCP, iframe-safe hover behavi |
+| [`studio-error-handling`](./studio-error-handling) | Error display and troubleshooting pattern for Supabase Studio. Use when |
 | [`studio-loop`](./studio-loop) | Continuously improve Remotion Studio by making a video, reproducing real UX and performance issues, fixing them, and verifying the result. Use for ongoing Studi |
 | [`studio-perf`](./studio-perf) | Optimize Remotion Studio render performance by minimizing frame-reactive component surfaces, preferring imperative timeline state reads, and memoizing stable re |
 | [`superpowers-receiving-code-review`](./superpowers-receiving-code-review) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical  |
@@ -379,6 +423,7 @@
 | [`tauri-development`](./tauri-development) | Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app. |
 | [`team-collaboration-issue`](./team-collaboration-issue) | You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and collaborative development workflows. Your exp |
 | [`tech-debt-tracker`](./tech-debt-tracker) | Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know |
+| [`tech-resume-optimizer`](./tech-resume-optimizer) | Optimize resumes for software engineering, product management, and technical roles. Use when the user mentions software engineer, developer, PM, data scientist, |
 | [`threat-profile`](./threat-profile) | Threat actor profiling for adversary emulation — APT group research, sophistication tiers, MITRE ATT&CK mapping, initial access vectors, custom archetypes. |
 | [`ti-yara-hunting`](./ti-yara-hunting) | YARA rule writing from behavioral observations and TI report analysis — sample-to-rule conversion, condition optimization, performance tuning, and retrohunting  |
 | [`track-management`](./track-management) | Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md |

@@ -4,7 +4,7 @@
 
 **04 - Backend, APIs & Databases**
 
-![Skills](https://img.shields.io/badge/Skills-478-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-530-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 a4a
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -279,6 +274,7 @@
 | [`azure-storage-queue-rust`](./azure-storage-queue-rust) | Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: "queue storage rust", "QueueClient rust", "send message rust", "receiv |
 | [`backend-architect`](./backend-architect) | Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems. |
 | [`backend-development-feature-development`](./backend-development-feature-development) | Orchestrate end-to-end backend feature development from requirements to deployment. Use when coordinating multi-phase feature delivery across teams and services |
+| [`backend-docs-refresh`](./backend-docs-refresh) | >- |
 | [`backup-recovery`](./backup-recovery) | Implement backup and recovery strategies. Configure rsync, Restic, and |
 | [`bdistill-knowledge-extraction`](./bdistill-knowledge-extraction) | Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed. |
 | [`bifrost-gateway`](./bifrost-gateway) | Run and configure Bifrost, the open-source AI gateway: one OpenAI-compatible API for 20+ LLM providers with fallbacks, virtual keys and budgets, semantic cachin |
@@ -286,13 +282,40 @@
 | [`buywhere-product-catalog`](./buywhere-product-catalog) | Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents. |
 | [`c-pro`](./c-pro) | Write efficient C code with proper memory management, pointer |
 | [`carbonmark-carbon-retirement`](./carbonmark-carbon-retirement) | Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks to offset emissions or buy and retire carbon credits. |
+| [`careful`](./careful) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) |
+| [`ccusage-rust`](./ccusage-rust) | Guides ccusage Rust implementation work. Use when editing rust/crates or rust/adapters, adapter module layout, crate visibility and Hawk findings, embedded pric |
+| [`ccusage-typescript`](./ccusage-typescript) | Guides ccusage TypeScript and JavaScript work. Use before reading or editing .ts, .tsx, .js, or .jsx files, including the npm launcher, Node tests, build and fi |
+| [`cellxgene-census`](./cellxgene-census) | Query CZ CELLxGENE Census (61M+ cells). Filter by cell type/tissue/disease, retrieve expression data, integrate with scanpy/PyTorch, for population-scale single |
+| [`cf-crawl`](./cf-crawl) | Crawl entire websites using Cloudflare Browser Rendering /crawl API. Initiates async crawl jobs, polls for completion, and saves results as markdown files. Usef |
 | [`chord-market-calendar`](./chord-market-calendar) | List market-moving events ahead from the Chord API: US earnings with EPS forecasts, Fed decisions, high-impact data releases and US market closures, by New York |
 | [`claude-api`](./claude-api) | Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`/`claude_agent_sdk`, or user asks to use Claude API,  |
+| [`claude-code-templates-api-documentation-generator`](./claude-code-templates-api-documentation-generator) | Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and best practices |
+| [`claude-code-templates-backend-architect`](./claude-code-templates-backend-architect) | Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems. |
+| [`claude-code-templates-c-pro`](./claude-code-templates-c-pro) | Write efficient C code with proper memory management, pointer |
+| [`claude-code-templates-claude-api`](./claude-code-templates-claude-api) | Build, debug, and optimize Claude API / Anthropic SDK apps. Apps built with this skill should include prompt caching. Also handles migrating existing Claude API |
+| [`claude-code-templates-django-pro`](./claude-code-templates-django-pro) | Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deployment. |
+| [`claude-code-templates-event-sourcing-architect`](./claude-code-templates-event-sourcing-architect) | Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and eventual consis |
+| [`claude-code-templates-graphql`](./claude-code-templates-graphql) | GraphQL gives clients exactly the data they need - no more, no less. One endpoint, typed schema, introspection. But the flexibility that makes it powerful also  |
+| [`claude-code-templates-hono`](./claude-code-templates-hono) | Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime. |
+| [`claude-code-templates-java-pro`](./claude-code-templates-java-pro) | Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project |
+| [`claude-code-templates-javascript-mastery`](./claude-code-templates-javascript-mastery) | Comprehensive JavaScript reference covering 33+ essential concepts every developer should know. From fundamentals like primitives and closures to advanced patte |
+| [`claude-code-templates-javascript-pro`](./claude-code-templates-javascript-pro) | Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility. |
+| [`claude-code-templates-n8n-code-javascript`](./claude-code-templates-n8n-code-javascript) | Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with d |
+| [`claude-code-templates-n8n-code-python`](./claude-code-templates-n8n-code-python) | Write Python code in n8n Code nodes. Use when writing Python in n8n, using _input/_json/_node syntax, working with standard library, or need to understand Pytho |
+| [`claude-code-templates-nodejs-backend-patterns`](./claude-code-templates-nodejs-backend-patterns) | Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, an |
+| [`claude-code-templates-nodejs-best-practices`](./claude-code-templates-nodejs-best-practices) | Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying. |
+| [`claude-code-templates-php-pro`](./claude-code-templates-php-pro) | Write idiomatic PHP code with generators, iterators, SPL data |
+| [`claude-code-templates-python-patterns`](./claude-code-templates-python-patterns) | Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying. |
+| [`claude-code-templates-rust-pro`](./claude-code-templates-rust-pro) | Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming. |
+| [`claude-code-templates-typescript-expert`](./claude-code-templates-typescript-expert) | >- |
+| [`claude-code-templates-typescript-pro`](./claude-code-templates-typescript-pro) | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns. |
 | [`cleanup-template`](./cleanup-template) | Cleanup & restoration plan generator — artifact inventory, persistence removal commands, pre-engagement baseline, post-engagement verification. |
 | [`cloudflare-zero-trust`](./cloudflare-zero-trust) | Protect internal apps with Cloudflare Access, device posture, and Zero |
 | [`conductor-manage`](./conductor-manage) | Manage track lifecycle: archive, restore, delete, rename, and cleanup |
 | [`conductor-setup`](./conductor-setup) | Configure a Rails project to work with Conductor (parallel coding agents) |
 | [`context-management-context-restore`](./context-management-context-restore) | Use when working with context management context restore |
+| [`context-restore`](./context-restore) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) |
+| [`coolify-laravel-actions`](./coolify-laravel-actions) | Build, refactor, and troubleshoot Laravel Actions using lorisleiva/laravel-actions. Use when implementing reusable action classes (object/controller/job/listene |
 | [`cpp`](./cpp) | Language-specific super-code guidelines for cpp. |
 | [`create-paperclip-bundled-skill`](./create-paperclip-bundled-skill) | > |
 | [`cs-backend-engineer`](./cs-backend-engineer) | ../../../agents/engineering/cs-backend-engineer.md |
@@ -335,7 +358,10 @@
 | [`graphql`](./graphql) | GraphQL gives clients exactly the data they need - no more, no |
 | [`gridpin-offline-geocoding`](./gridpin-offline-geocoding) | Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country. |
 | [`grpc-golang`](./grpc-golang) | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure servic |
+| [`gstack-freeze`](./gstack-freeze) | Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (gstack) |
+| [`heygen-best-practices`](./heygen-best-practices) | Best practices for HeyGen - AI avatar video creation API |
 | [`hono`](./hono) | Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime. |
+| [`hook-development`](./hook-development) | This skill should be used when the user asks to "create a hook", "add a PreToolUse/PostToolUse/Stop hook", "validate tool use", "implement prompt-based hooks",  |
 | [`hugo-to-markdown`](./hugo-to-markdown) | Convert Hugo documentation sites and Hugo-managed content into standard Markdown. Use when Agent needs to inspect a local Hugo repository, read hugo.toml or con |
 | [`hunt-api-misconfig`](./hunt-api-misconfig) | Hunt API security misconfiguration |
 | [`hunt-aspnet`](./hunt-aspnet) | Hunt ASP.NET-specific surface |
@@ -351,7 +377,9 @@
 | [`i-have-adhd`](./i-have-adhd) | Shape output for ADHD readers: next action first, numbered steps, restated |
 | [`ignav-flight-search`](./ignav-flight-search) | Search live flight fares, 31-day cheapest-date calendars, IATA airports, and airline booking links via the Ignav REST API or hosted MCP server, or migrate retir |
 | [`il2cpp`](./il2cpp) | Unity IL2CPP game reversing — Il2CppDumper metadata recovery, global-metadata.dat decryption, IDA/Ghidra symbol restore via generated scripts, Frida method hook |
+| [`improving-python-coverage`](./improving-python-coverage) | Runs Python unit tests with coverage, analyzes coverage reports, and implements meaningful tests to increase coverage by ~0.2%. Use when you want to systematica |
 | [`incident-responder`](./incident-responder) | Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management. |
+| [`inference-serving-llama-cpp`](./inference-serving-llama-cpp) | Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M3 Macs, AMD/Intel GPUs, or when CUDA is una |
 | [`infracircle`](./infracircle) | Find the best bare metal server for a need: dedicated servers of thousands of providers, with price, specs, location and provider rating, from infracircle's ope |
 | [`intl-expansion`](./intl-expansion) | Use when expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market. |
 | [`java`](./java) | Language-specific super-code guidelines for java. |
@@ -360,16 +388,22 @@
 | [`javascript-pro`](./javascript-pro) | Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility. |
 | [`javascript-typescript-typescript-scaffold`](./javascript-typescript-typescript-scaffold) | You are a TypeScript project architecture expert specializing in scaffolding production-ready Node.js and frontend applications. Generate complete project struc |
 | [`js-reverse`](./js-reverse) | Front-end JavaScript reverse engineering: locate signature chains, analyze encrypted request parameters, sample runtime behavior, and reproduce logic locally in |
+| [`keenable-search`](./keenable-search) | Web search for agents using the Keenable API. Works without an API key through the free public endpoint; KEENABLE_API_KEY unlocks the keyed endpoint |
 | [`kling-official`](./kling-official) | Official Kling direct API guidance for OpenMontage providers. Use before calling `kling_official_video`, `kling_official_image`, `kling_tts`, `kling_avatar`, or |
+| [`laravel-actions`](./laravel-actions) | Build, refactor, and troubleshoot Laravel Actions using lorisleiva/laravel-actions. Use when implementing reusable action classes (object/controller/job/listene |
 | [`laravel-development-workflow`](./laravel-development-workflow) | Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification. |
 | [`ldraw-recipes-and-python`](./ldraw-recipes-and-python) | Use Python and LDraw Xray recipes to highlight parts, ghost assemblies and inspect build steps. |
 | [`little-canary`](./little-canary) | Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage. |
 | [`llm-api-purity-check`](./llm-api-purity-check) | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature beh |
+| [`logging`](./logging) | How to do backend logging |
 | [`logo-to-stickers`](./logo-to-stickers) | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. Use for brand characters and |
 | [`lurkapi-ad-research`](./lurkapi-ad-research) | Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via LurkAPI: live ads, long-running winners, angles, hooks, offer |
 | [`mac-api-connection-diagnostics`](./mac-api-connection-diagnostics) | Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before changing application code or network settings. |
 | [`manifest`](./manifest) | Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys, or troubleshooting the plugin. |
 | [`mare-liberum`](./mare-liberum) | Ask a public, shared index which source fits a lookup before searching the web. Use for package versions, API docs, law texts, repositories or public data when  |
+| [`meme-factory`](./meme-factory) | Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual aids for social media. Supports 100+ popul |
+| [`mintlify`](./mintlify) | Build and maintain documentation sites with Mintlify. Use when creating docs pages, configuring navigation, adding components, or setting up API references. |
+| [`modal`](./modal) | Run Python code in the cloud with serverless containers, GPUs, and autoscaling. Use when deploying ML models, running batch processing jobs, scheduling compute- |
 | [`modern-java-guidance`](./modern-java-guidance) | Guides agents to write Java 17/21+ and Spring Boot 3.x+ code with version detection and the mjg CLI scanner instead of Java 8 and Boot 2.x patterns. |
 | [`monte-carlo-remediation`](./monte-carlo-remediation) | Investigate and remediate data quality alerts using Monte Carlo MCP tools. Runs root cause analysis, assesses blast radius, discovers available tools (MCP/CLI/A |
 | [`monthly-closing-statements`](./monthly-closing-statements) | Monthly closing register: period dates, cash/bank/party/inventory/TDS reconciliation flags, profit, receivables, payables, working capital, open adjustments and |
@@ -379,6 +413,7 @@
 | [`music`](./music) | Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music compos |
 | [`n8n-code-javascript`](./n8n-code-javascript) | Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with d |
 | [`n8n-code-python`](./n8n-code-python) | Write Python code in n8n Code nodes. Use when writing Python in n8n, using _input/_json/_node syntax, working with standard library, or need to understand Pytho |
+| [`n8n-mcp-n8n-code-python`](./n8n-mcp-n8n-code-python) | Write Python in n8n Code nodes (native Python, `language` pythonNative, n8n 2.x). Use when the user explicitly wants Python in a Code node, when migrating old P |
 | [`netapi`](./netapi) | Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and get TLD stats and Top 1M ranks from NetAPI, with no API key. |
 | [`new-rails-project`](./new-rails-project) | Create a new Rails project |
 | [`nodejs-backend-patterns`](./nodejs-backend-patterns) | Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, an |
@@ -389,6 +424,7 @@
 | [`open-web`](./open-web) | Public-page reading and OSINT keyword search — web_search (allowlisted-provider OSINT) and web_fetch (curl_cffi HTTP route grid). Use for open-web OSINT and pub |
 | [`openapi-spec-generation`](./openapi-spec-generation) | Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, o |
 | [`openapi-spec-generator`](./openapi-spec-generator) | Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 specifications from natural language descriptions, code, or partial specs. Use this skill whenev |
+| [`openapi-to-typescript`](./openapi-to-typescript) | Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks to generate types from OpenAPI, convert sc |
 | [`openmontage-music`](./openmontage-music) | Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music compos |
 | [`openmontage-setup-api-key`](./openmontage-setup-api-key) | Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key, when ElevenLabs tool |
 | [`openspec-propose`](./openspec-propose) | Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete p |
@@ -396,6 +432,7 @@
 | [`paperclip-task-bridge`](./paperclip-task-bridge) | Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials. |
 | [`parcel-coupon`](./parcel-coupon) | Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping and smart price matching. Returns coupon links and QR code  |
 | [`parlayapi-archive-coverage`](./parlayapi-archive-coverage) | Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows withou |
+| [`pb-api-rules`](./pb-api-rules) | API rules and filter expressions for PocketBase access control. Use when setting permissions, writing filter expressions, configuring who can access what, or de |
 | [`php`](./php) | Language-specific super-code guidelines for php. |
 | [`php-pro`](./php-pro) | Write idiomatic PHP code with generators, iterators, SPL data |
 | [`pinnfeed-pinnacle-odds`](./pinnfeed-pinnacle-odds) | Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API or hosted MCP server. Use when the user ch |
@@ -403,6 +440,7 @@
 | [`postman-openapi-converter`](./postman-openapi-converter) | Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files. Use this skill whenever the user provide |
 | [`pre-ship-gate`](./pre-ship-gate) | A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' while prod stays broken, then verifies the live |
 | [`provider-refresh-oct23`](./provider-refresh-oct23) | API contracts and production routing for the October 23, 2026 provider refresh. |
+| [`public-api`](./public-api) | >- |
 | [`pyrevit-library`](./pyrevit-library) | Use before writing raw Revit API code, map of the pyrevitlib (pyrevit.revit) and rpw helpers for lookups, element and view creation, parameters, units, transact |
 | [`python`](./python) | Language-specific super-code guidelines for python. |
 | [`python-argparse-forwarded-options`](./python-argparse-forwarded-options) | Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vector. |
@@ -414,6 +452,7 @@
 | [`python-patterns`](./python-patterns) | Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying. |
 | [`python-subprocess-pipe-capture`](./python-subprocess-pipe-capture) | Fix Python subprocess capture that stalls on full output pipes or loses diagnostics at a timeout. Drain both streams and reap the owned child. |
 | [`python-zip-resource-lifetimes`](./python-zip-resource-lifetimes) | Fix Python package resource paths that disappear after importlib.resources.as_file exits. Verify filesystem consumers against a real zip import. |
+| [`reduce-similarities`](./reduce-similarities) | Detects duplicated Rust code with the dev-shell similarity-rs CLI. Use when reviewing .rs files for repeated functions, impl methods, or parallel struct and enu |
 | [`reelcue`](./reelcue) | Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogue kept. Local Python and FFmpeg, no generat |
 | [`reference-builder`](./reference-builder) | Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable reference materi |
 | [`release-gate`](./release-gate) | Before ''push it'', ''ship it'', a deploy, release or go-live, or calling a stage done: the gate, the owner''s preview, go/no-go, promote, prove it serves, roll |
@@ -461,18 +500,24 @@
 | [`rust-vectored-short-writes`](./rust-vectored-short-writes) | Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress. |
 | [`rust-yrs-shared-map-identity`](./rust-yrs-shared-map-identity) | Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization. |
 | [`s7comm`](./s7comm) | Siemens S7 PLC attack — TCP/102 ISO-TP+S7-COMM, snap7 / python-snap7 enumeration, DB/M/E/A area read+write, PLC stop/start/run, password bypass (S7-300/400 vs S |
+| [`safety-alignment-llamaguard`](./safety-alignment-llamaguard) | Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual content, weapons, substances, self-harm, cr |
+| [`safety-alignment-nemo-guardrails`](./safety-alignment-nemo-guardrails) | NVIDIA's runtime safety framework for LLM applications. Features jailbreak detection, input/output validation, fact-checking, hallucination detection, PII filte |
 | [`saga-orchestration`](./saga-orchestration) | Patterns for managing distributed transactions and long-running business processes. |
 | [`scaffold-cli`](./scaffold-cli) | Scaffolds a TypeScript CLI and npm package with the house toolchain, dual tsdown outputs, CLI contracts, changesets, and publishing templates. Use when asked to |
 | [`scrapingbee-cli`](./scrapingbee-cli) | Fetch web pages, crawl sites and get Google, Amazon, Walmart and YouTube data as JSON with the ScrapingBee CLI. Use when a task needs content from a website tha |
 | [`scrapingrabbit`](./scrapingrabbit) | Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News and Trends, SEO checks) through the paid Scr |
+| [`search`](./search) | Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires BRIGHTDATA_API_KEY and BRIGHTDATA_UNLOCKER_Z |
 | [`searchapi-search-mcp`](./searchapi-search-mcp) | Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured results through the SearchApi MCP server. Use when the user cho |
 | [`setup-api-key`](./setup-api-key) | Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key, when ElevenLabs tool |
 | [`silent-exchange-swap`](./silent-exchange-swap) | Swap crypto for a user through the Silent.Exchange REST API: quote, confirm, create the swap, show deposit details and track status. Needs a free API key. |
+| [`simpy`](./simpy) | Process-based discrete-event simulation framework in Python. Use this skill when building simulations of systems with processes, queues, resources, and time-bas |
 | [`since-cutoff`](./since-cutoff) | Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code uses them, and write short AGENTS.md or CLAU |
 | [`skill-rails-upgrade`](./skill-rails-upgrade) | Analyze Rails apps and provide upgrade assessments |
 | [`skills-claude-api`](./skills-claude-api) | /- |
 | [`slidemuse`](./slidemuse) | Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation generation from source  |
 | [`smuggling`](./smuggling) | HTTP Request Smuggling (HRS) — front-end / back-end parser disagreement attacks that desync the proxy stack. Covers CL.TE, TE.CL, TE.TE, CL.0, HTTP/2 downgrade  |
+| [`sora`](./sora) | Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI\u2019s video API using the bundled CLI (`scripts/sora.py`), in |
+| [`speech`](./speech) | Use when the user asks for text-to-speech narration or voiceover, accessibility reads, audio prompts, or batch speech generation. OpenAI remains the default; At |
 | [`strict-api`](./strict-api) | Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent functions', or code depends on a library version you have not checked. Requires proof |
 | [`surfaceloom-verify`](./surfaceloom-verify) | Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated. |
 | [`systems-programming-rust-project`](./systems-programming-rust-project) | You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate complete project structures with cargo tooli |
@@ -500,5 +545,7 @@
 | [`x402-express-wrapper`](./x402-express-wrapper) | Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que  |
 | [`xvary-stock-research`](./xvary-stock-research) | Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundled Python tools (Claude Code, Cursor, Codex) |
 | [`zapier-make-patterns`](./zapier-make-patterns) | No-code automation democratizes workflow building. Zapier and Make |
+| [`zapier-workflows`](./zapier-workflows) | Manage and trigger pre-built Zapier workflows and MCP tool orchestration. Use when user mentions workflows, Zaps, automations, daily digest, research, search, l |
+| [`zarr-python`](./zarr-python) | Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pi |
 | [`zero-trust`](./zero-trust) | Implement zero-trust network architecture. Configure identity-based access, |
 | [`zustand-store-ts`](./zustand-store-ts) | Create Zustand stores following established patterns with proper TypeScript types and middleware. |

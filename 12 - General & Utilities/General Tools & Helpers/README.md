@@ -4,7 +4,7 @@
 
 **12 - General & Utilities**
 
-![Skills](https://img.shields.io/badge/Skills-352-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-395-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [12 - General & Utilities](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 Graft-learn
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -29,6 +24,7 @@
 | [`agy-delegate`](./agy-delegate) | Delegate coding tasks to the Google Antigravity CLI (`agy`) only when |
 | [`alerting-oncall`](./alerting-oncall) | Set up alerting rules, configure on-call rotations, and manage incident |
 | [`algolia-search`](./algolia-search) | Expert patterns for Algolia search implementation, indexing |
+| [`alpha`](./alpha) | Fixture dispatcher with a mode table and forced-read references. |
 | [`alpha-vantage`](./alpha-vantage) | Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50+ technical indicators. |
 | [`anchor-text-analyzer`](./anchor-text-analyzer) | Anchor Text Analyzer. Use when working with links with anchor text and destinations. |
 | [`ar-status`](./ar-status) | Show autoresearch results and progress. Use when asked how an experiment runs, or /ar-status. |
@@ -50,6 +46,7 @@
 | [`board-deck-builder`](./board-deck-builder) | Use when building a board deck, investor update or QBR from all C-suite perspectives. Structures the narrative and how to deliver bad news. |
 | [`board-governance`](./board-governance) | Board and governance register: meeting date, agenda, decision, resolution number, vote result, action owner and due date. Use for board packs and action trackin |
 | [`bounce-rate-estimator`](./bounce-rate-estimator) | Bounce Rate Estimator. Use when working with sessions and bounced sessions, or sessions and engaged sessions with metric definition. |
+| [`browse`](./browse) | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack) |
 | [`browser-dst-fold-check`](./browser-dst-fold-check) | Check whether a browser agenda distinguishes two bookings in the repeated hour when daylight saving time ends. Use when the same local time appears twice or a s |
 | [`browser-extension-builder`](./browser-extension-builder) | Expert in building browser extensions that solve real problems - |
 | [`build`](./build) | build |
@@ -57,15 +54,22 @@
 | [`bulletmind`](./bulletmind) | Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and structured thinking. |
 | [`c`](./c) | Language-specific super-code guidelines for c. |
 | [`canonical-url-builder`](./canonical-url-builder) | Canonical URL Builder. Use when working with preferred page URL and duplicate URL variants. |
+| [`cap`](./cap) | >- |
+| [`capture-edit`](./capture-edit) | >- |
+| [`capture-screenshot`](./capture-screenshot) | >- |
+| [`capture-share`](./capture-share) | >- |
 | [`chaos-experiment`](./chaos-experiment) | ../../../commands/chaos-experiment.md |
 | [`chat-widget`](./chat-widget) | Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use when the user wants live chat, customer sup |
 | [`check-pr`](./check-pr) | > |
+| [`chisle`](./chisle) | > |
 | [`clarity-gate`](./clarity-gate) | > |
+| [`clickhouse-logs-queries`](./clickhouse-logs-queries) | >- |
 | [`client-revisions`](./client-revisions) | Use for client revisions requests such as “stop scope creep”, “limit revision rounds”. |
 | [`cline-delegate`](./cline-delegate) | Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly |
 | [`cline-pilot`](./cline-pilot) | >- |
 | [`color-blocking`](./color-blocking) | Web and App implementation guide for Color Blocking. Trigger when user wants large color sections, striking layout divisions, and Mondrian-style grids. |
 | [`commandcode-delegate`](./commandcode-delegate) | Delegate coding tasks to the Command Code CLI (`cmd`) only when the user |
+| [`comment-review`](./comment-review) | >- |
 | [`company-creator`](./company-creator) | > |
 | [`competitive-landscape`](./competitive-landscape) | Comprehensive frameworks for analyzing competition, identifying differentiation opportunities, and developing winning market positioning strategies. |
 | [`competitive-matrix`](./competitive-matrix) | ../../../commands/competitive-matrix.md |
@@ -75,6 +79,7 @@
 | [`conductor-validator`](./conductor-validator) | Validates Conductor project artifacts for completeness, |
 | [`content-gap-finder`](./content-gap-finder) | Content Gap Finder. Use when working with existing content inventory and audience goal. |
 | [`content-length-comparator`](./content-length-comparator) | Content Length Comparator. Use when working with two or more labeled text samples. |
+| [`create-app`](./create-app) | Use when the user wants to create or scaffold a new Twenty app |
 | [`create-connector`](./create-connector) | >- |
 | [`create-external-bot-integration`](./create-external-bot-integration) | >- |
 | [`create-issue-gate`](./create-issue-gate) | Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating before execution. |
@@ -89,9 +94,13 @@
 | [`cyber-y2k`](./cyber-y2k) | Web and App implementation guide for Cyber Y2K. Trigger when user wants modern Y2K, holographic visuals, and glitch aesthetics. |
 | [`dark-money`](./dark-money) | Route a Dark Money member's purchase through a tracked cashback link so they earn cashback at 200+ online stores. |
 | [`decision-logger`](./decision-logger) | Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. Keeps raw transcripts and approved decisions separately |
+| [`deeptools`](./deeptools) | NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks), for ChIP-seq, RNA-seq, ATAC-seq visualizati |
 | [`define-my-content-pillars`](./define-my-content-pillars) | Find the three to five subjects someone can post about repeatedly, from what they have published and know first-hand. Use when someone asks what to post about o |
 | [`dependency-analysis`](./dependency-analysis) | Analyze internal and package dependencies using Ontoly graph traversal. |
+| [`dev-toolbar-review`](./dev-toolbar-review) | Safety rules for the dev toolbar, PostHog client, and feature flags. Use |
+| [`develop-app`](./develop-app) | Use when the user wants to add or modify Twenty app entities, including objects, layouts, logic functions, and front components inside an existing Twenty app. |
 | [`device-frames`](./device-frames) | Frame screenshots, recordings, webpages, or live UI in dimensionally plausible phone, tablet, laptop, and monitor hardware. |
+| [`devil`](./devil) | > |
 | [`duplicate-content-checker`](./duplicate-content-checker) | Duplicate Content Checker. Use when working with two or more texts or accessible pages. |
 | [`efficient-web-research`](./efficient-web-research) | > |
 | [`elixir`](./elixir) | Language-specific super-code guidelines for elixir. |
@@ -100,12 +109,16 @@
 | [`engine-selection`](./engine-selection) | >- |
 | [`enterprise-vpn-attack`](./enterprise-vpn-attack) | External SSL VPN / remote-access appliance attack matrix |
 | [`environment-setup-guide`](./environment-setup-guide) | Guide developers through setting up development environments with proper tools, dependencies, and configurations |
+| [`environment-variables`](./environment-variables) | Add environment variable |
 | [`esop-equity-tracker`](./esop-equity-tracker) | ESOP and equity grant register: grant date, shares granted, strike price, vesting start, schedule and cliff, plus vested and exercised shares. Use for equity tr |
+| [`experiments`](./experiments) | >- |
 | [`faceswap`](./faceswap) | / |
 | [`faq-generator`](./faq-generator) | FAQ Generator. Use when working with actual questions plus answer facts. |
+| [`feature-walkthrough`](./feature-walkthrough) | >- |
 | [`filesystem-context`](./filesystem-context) | Use for file-based context management, dynamic context discovery, and reducing context window bloat. Offload context to files for just-in-time loading. |
 | [`finite-batch-job`](./finite-batch-job) | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches itself off when the queue is empty. |
 | [`first-task`](./first-task) | > |
+| [`five-whys`](./five-whys) | > |
 | [`flag-cleanup`](./flag-cleanup) | ../../../commands/flag-cleanup.md |
 | [`follow-up-results`](./follow-up-results) | Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution. |
 | [`footval-follow-matches-and-tables`](./footval-follow-matches-and-tables) | Football scores, fixtures, match centres and league tables through FootVal: live and past results, a team's next or last matches, events, statistics, line-ups a |
@@ -117,6 +130,7 @@
 | [`gh-stack`](./gh-stack) | > |
 | [`gltf-extension-consumer-compatibility-review`](./gltf-extension-consumer-compatibility-review) | Compare glTF extension declarations and a target consumer's captured supported extensions before delivering an asset. |
 | [`gltf-morph-target-order-compatibility`](./gltf-morph-target-order-compatibility) | Compare primitive target counts and mesh or node weights, then detect reordered product-defined morph target labels. |
+| [`gmod-addon-maker`](./gmod-addon-maker) | / |
 | [`go`](./go) | Language-specific super-code guidelines for go. |
 | [`goal-analyzer`](./goal-analyzer) | 分析健康目标数据、识别目标模式、评估目标进度,并提供个性化目标管理建议。支持与营养、运动、睡眠等健康数据的关联分析。 |
 | [`google-workspace`](./google-workspace) | ../../../commands/google-workspace.md |
@@ -160,12 +174,15 @@
 | [`gsd-spike`](./gsd-spike) | Spike an idea through experiential exploration, or propose what to spike next (frontier mode) |
 | [`gsd-verify-work`](./gsd-verify-work) | Validate built features through conversational UAT |
 | [`gsd-workspace`](./gsd-workspace) | Manage GSD workspaces — create, list, or remove isolated workspace environments |
+| [`gstack-learn`](./gstack-learn) | Manage project learnings. Use for: show learnings, learn my taste. (gstack) |
+| [`gstack-retro`](./gstack-retro) | Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack) |
 | [`hard-call`](./hard-call) | Use for a decision where every option hurts (layoff vs down round, killing a loved product). Runs 10/10/10 and regret minimization. |
 | [`harvey-specter`](./harvey-specter) | Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-aware tone, and Harvey Specter-inspired comp |
 | [`haskell-pro`](./haskell-pro) | Expert Haskell engineer specializing in advanced type systems, pure |
 | [`heygen`](./heygen) | / |
 | [`holographic-ui`](./holographic-ui) | Web and App implementation guide for Holographic UI. Trigger when user wants light-based appearance, projected interfaces, and transparent floating elements. |
 | [`hreflang-tag-generator`](./hreflang-tag-generator) | Hreflang Tag Generator. Use when working with equivalent page URLs mapped to language and optional region. |
+| [`humanizer`](./humanizer) | / |
 | [`hunt-ato`](./hunt-ato) | Hunt account takeover taxonomy |
 | [`hunt-brute-force`](./hunt-brute-force) | Hunt Missing/Weak Rate Limiting |
 | [`hunt-captcha-bypass`](./hunt-captcha-bypass) | Hunt CAPTCHA Bypass |
@@ -189,6 +206,8 @@
 | [`incident-runbook-templates`](./incident-runbook-templates) | Production-ready templates for incident response runbooks covering detection, triage, mitigation, resolution, and communication. |
 | [`incremental-implementation`](./incremental-implementation) | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of co |
 | [`install`](./install) | >- |
+| [`instance-awareness`](./instance-awareness) | >- |
+| [`intent-recognition`](./intent-recognition) | >- |
 | [`intern-program`](./intern-program) | Internship register: intern and department, supervisor and mentor, institution, start and end dates, stipend, learning goals, mid-term and final scores, convers |
 | [`internal-communication`](./internal-communication) | Internal communication log: title, type, date, department, host and attendees, agenda, action items, follow-up date, meeting link and delivery status. Use for i |
 | [`interview-me`](./interview-me) | Draw out what the user actually wants with one-question-at-a-time interviews |
@@ -215,6 +234,7 @@
 | [`ma-playbook`](./ma-playbook) | Buy a company or sell yours: diligence, valuation, terms, integration. Use whenever M&A or an exit comes up. |
 | [`manimce-best-practices`](./manimce-best-practices) | / |
 | [`manimgl-best-practices`](./manimgl-best-practices) | / |
+| [`matchms`](./matchms) | Mass spectrometry analysis. Process mzML/MGF/MSP, spectral similarity (cosine, modified cosine), metadata harmonization, compound ID, for metabolomics and MS da |
 | [`mathguard`](./mathguard) | Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and |
 | [`max`](./max) | Cleans up and improves existing code without changing behavior. |
 | [`mdm-device-management`](./mdm-device-management) | Manage and secure company devices with MDM solutions |
@@ -224,16 +244,20 @@
 | [`meta-description-writer`](./meta-description-writer) | Meta Description Writer. Use when working with page content or factual summary. |
 | [`meteora-dlmm-pool-screening`](./meteora-dlmm-pool-screening) | > |
 | [`mid-engagement-ir-detection`](./mid-engagement-ir-detection) | Methodology for detecting client SOC patches, attacker activity, and |
+| [`migrate-module`](./migrate-module) | >- |
+| [`modernize`](./modernize) | Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack) |
 | [`molykit`](./molykit) | / |
 | [`monochromatic-ui`](./monochromatic-ui) | Web and App implementation guide for Monochromatic UI. Trigger when user wants a single-color palette, high elegance, and strict color discipline. |
 | [`monopoly`](./monopoly) | > |
 | [`monte-carlo-push-ingestion`](./monte-carlo-push-ingestion) | Expert guide for pushing metadata, lineage, and query logs to Monte Carlo from any data warehouse. |
 | [`moyu`](./moyu) | > |
 | [`music-for-robots`](./music-for-robots) | >- |
+| [`naming-analyzer`](./naming-analyzer) | Suggest better variable, function, and class names based on context and conventions. |
 | [`neo-brutalism`](./neo-brutalism) | Web and App implementation guide for Neo-Brutalism. Trigger when user wants thick borders, hard shadows, bright colors, and a playful yet structured look. |
 | [`neumorphism`](./neumorphism) | Web and App implementation guide for Neumorphism (Soft UI). Trigger when user wants soft shadows, extruded appearance, and light source simulation. |
 | [`nexrad-product-access`](./nexrad-product-access) | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive volumes, real-time chunks, or supported Lev |
 | [`nft-standards`](./nft-standards) | Master ERC-721 and ERC-1155 NFT standards, metadata best practices, and advanced NFT features. |
+| [`notary`](./notary) | > |
 | [`notification-reminder-hub`](./notification-reminder-hub) | Notification register: title, type, priority, recipient and department, message, linked record, trigger module, scheduled and sent dates and status. Use for rem |
 | [`offboarding-exit`](./offboarding-exit) | Offboarding register: exit type, employee and manager, notice and final day, reason, handover owner, and done flags for knowledge transfer, assets, access and s |
 | [`okr`](./okr) | ../../../commands/okr.md |
@@ -271,14 +295,18 @@
 | [`pipeline`](./pipeline) | ../../../commands/pipeline.md |
 | [`policy-acknowledgement`](./policy-acknowledgement) | Policy acknowledgement register: employee, policy and version, sent and due dates, acknowledged date and flag, days overdue, reminder sent and status. Use for p |
 | [`policy-as-code`](./policy-as-code) | Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy |
+| [`port`](./port) | / |
 | [`pr`](./pr) | Open a pull request for the current feature |
 | [`prcheckloop`](./prcheckloop) | > |
 | [`prd`](./prd) | ../../../commands/prd.md |
+| [`pre-mortem`](./pre-mortem) | > |
 | [`probation-tracker`](./probation-tracker) | Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score and confirmation letter. Use for probation tracking. |
 | [`product-description-generator`](./product-description-generator) | Product Description Generator. Use when working with verified product features and intended buyer. |
 | [`product-strategist`](./product-strategist) | Head of Product: quarterly OKRs cascaded from company to team, product vision, roadmap, team structure. Use whenever the user asks to set OKRs, a vision or road |
 | [`production-scheduling`](./production-scheduling) | Codified expertise for production scheduling, job sequencing, line balancing, changeover optimisation, and bottleneck resolution in discrete and batch manufactu |
 | [`progressive-web-app`](./progressive-web-app) | Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the user mentions PWA, service workers, web app |
+| [`project-graveyard`](./project-graveyard) | >- |
+| [`project-structure`](./project-structure) | Project structure and file organization guidelines |
 | [`qoder-delegate`](./qoder-delegate) | Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user |
 | [`quality-manager-qmr`](./quality-manager-qmr) | Use for QMR duties under ISO 13485 5.5.2: management review, quality policy and objectives, quality KPIs and cost of quality. Tracks reviews with management_rev |
 | [`qurl-private-review`](./qurl-private-review) | Share one local web app with an approved browser reviewer through qURL, check the app loads, and delete the share when the review ends. |
@@ -306,8 +334,10 @@
 | [`rtk-issue-triage`](./rtk-issue-triage) | > |
 | [`rtk-triage`](./rtk-triage) | > |
 | [`ruby`](./ruby) | Language-specific super-code guidelines for ruby. |
+| [`runaway-stopper`](./runaway-stopper) | See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack) |
 | [`sales-accounting`](./sales-accounting) | Sales register: customer, invoice, gross amount, discount, VAT and TDS, net receivable, credit terms and balance. Use for sales accounting. |
 | [`scala`](./scala) | Language-specific super-code guidelines for scala. |
+| [`scope-creep-detector`](./scope-creep-detector) | >- |
 | [`search-specialist`](./search-specialist) | Expert web researcher using advanced search techniques and |
 | [`secret-rotation`](./secret-rotation) | Rotates a Thistle Commons service secret without downtime. Use when asked to "rotate the signing key", "rotate a secret", or "this credential leaked". |
 | [`seedance-2-0`](./seedance-2-0) | / |
@@ -322,6 +352,7 @@
 | [`skeuomorphism`](./skeuomorphism) | Web and App implementation guide for Skeuomorphism. Trigger when user wants UI to mimic real-world objects, realistic textures, or physical metaphors. |
 | [`slo-implementation`](./slo-implementation) | Framework for defining and implementing Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error budgets. |
 | [`sops-encryption`](./sops-encryption) | Encrypt files and configs with Mozilla SOPS. |
+| [`spec`](./spec) | Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack) |
 | [`spec-driven-development`](./spec-driven-development) | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, |
 | [`speckit-updater`](./speckit-updater) | SpecKit Safe Update |
 | [`ssl-tls-management`](./ssl-tls-management) | Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure |
@@ -335,14 +366,19 @@
 | [`teardown`](./teardown) | Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layers, with coherent views, fine linework and p |
 | [`tech-debt`](./tech-debt) | ../../../commands/tech-debt.md |
 | [`technical-tutorials`](./technical-tutorials) | When the user wants to create step-by-step technical tutorials, quickstarts, or code walkthroughs. Trigger phrases include "tutorial," "quickstart," "getting st |
+| [`telemetry`](./telemetry) | >- |
 | [`terminal-bench-loop`](./terminal-bench-loop) | > |
 | [`text-translator`](./text-translator) | Text Translator. Use when working with source text and target language or locale. |
+| [`thinking-method-selector`](./thinking-method-selector) | > |
+| [`thinking-out-loud`](./thinking-out-loud) | >- |
 | [`threat-detection`](./threat-detection) | Use when hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry. Ranks ATT&CK-mapped signals and z-score anomalies with threat_signal_ana |
 | [`ticket-reply`](./ticket-reply) | Drafts a reply to a Fennel Desk customer ticket in the support team's voice. Use when asked to "draft a reply", "answer this ticket", or "how should we respond  |
 | [`time-tracking`](./time-tracking) | Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice and approver. Use for time tracking. |
 | [`title-meta-length-counter`](./title-meta-length-counter) | Title & Meta Length Counter. Use when working with title and/or meta description. |
 | [`to-prd`](./to-prd) | Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed. |
 | [`tone-of-voice-analyzer`](./tone-of-voice-analyzer) | Tone of Voice Analyzer. Use when working with text and optional brand voice sample. |
+| [`torch_geometric`](./torch_geometric) | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, molecular property prediction, for geometric |
+| [`tradeoff-analysis`](./tradeoff-analysis) | > |
 | [`traderspy-smart-money`](./traderspy-smart-money) | Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard, positions, trader profiles and history. Use |
 | [`traffic-potential-calculator`](./traffic-potential-calculator) | Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for matching period and market. |
 | [`triage-errors`](./triage-errors) | Triages the top production error for Copper Kettle and fixes its cause. Use when asked to "triage errors", "what is breaking in prod", or "fix the top error". |
@@ -352,6 +388,7 @@
 | [`tweenjs`](./tweenjs) | Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks. |
 | [`twilio-communications`](./twilio-communications) | Build communication features with Twilio: SMS messaging, voice |
 | [`understand-chat`](./understand-chat) | Use when you need to ask questions about a codebase or understand code using a knowledge graph |
+| [`update-packages`](./update-packages) | Update workspace packages while respecting the repo's pinned package list in .ncurc.cjs. Use when the user asks to update dependencies or refresh package versio |
 | [`url-slug-generator`](./url-slug-generator) | URL Slug Generator. Use when working with page title and optional language or URL policy. |
 | [`us-import-supplier-research`](./us-import-supplier-research) | Find US importers and their overseas suppliers from ImportYeti customs shipment records, by company, product or HS code. Use for supplier discovery and sourcing |
 | [`us-property-data`](./us-property-data) | Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL. |
@@ -367,6 +404,7 @@
 | [`visual-novel`](./visual-novel) | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. |
 | [`visual-style`](./visual-style) | / |
 | [`vscode-extension-guide-en`](./vscode-extension-guide-en) | Guide for VS Code extension development from scaffolding to Marketplace publication |
+| [`wealthville-pool-scoring`](./wealthville-pool-scoring) | Score DeFi liquidity pools before providing liquidity. Returns a 0-100 pool score and an Enter/Hold/Exit/Reduce/Avoid verdict with calibrated confidence for ~68 |
 | [`web-glassmorphism`](./web-glassmorphism) | Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”. |
 | [`web2-recon`](./web2-recon) | Web2 recon pipeline |
 | [`web3-transaction-relayer-pool`](./web3-transaction-relayer-pool) | Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance replenishment alerts. |

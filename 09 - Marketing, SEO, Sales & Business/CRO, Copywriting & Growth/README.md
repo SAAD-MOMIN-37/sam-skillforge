@@ -4,7 +4,7 @@
 
 **09 - Marketing, SEO, Sales & Business**
 
-![Skills](https://img.shields.io/badge/Skills-402-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-442-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 Claude-BugHunter-bugcrowd-reporting
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -141,6 +136,7 @@
 | [`ar-loop`](./ar-loop) | Use for /ar-loop, or to run an autoresearch experiment on a schedule (10 min to monthly) with CronCreate. |
 | [`atlassian-templates`](./atlassian-templates) | Use when creating or changing Jira or Confluence templates, blueprints or page layouts for reuse across the org. Scaffolds them with template_scaffolder.py. |
 | [`ats-job-hunter`](./ats-job-hunter) | Run a conversational 4-stage job search across 46 public employer ATS feeds with direct apply links; use the pinned upstream CLI for live scraping. |
+| [`auto-editor`](./auto-editor) | Record a microphone or edit video/audio with the auto-editor CLI — cut out dead space (silence, motionlessness, black frames), set the pace, make manual cuts, a |
 | [`azure-microsoft-playwright-testing-ts`](./azure-microsoft-playwright-testing-ts) | Run Playwright tests at scale with cloud-hosted browsers and integrated Azure portal reporting. |
 | [`b2b-hiring-intent-radar`](./b2b-hiring-intent-radar) | Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent. |
 | [`background-jobs`](./background-jobs) | Comprehensive guidance for background processing in the Mossback platform. Covers jobs, workers, queues, schedules, cron expressions, retries, backoff, dead let |
@@ -168,10 +164,31 @@
 | [`candidate-talent-pool`](./candidate-talent-pool) | Candidate and prospect pool: contact details, experience, skills, consent status and date, referral source and last contact. Use for talent pipelines and re-eng |
 | [`canopy-part-title`](./canopy-part-title) | Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables. |
 | [`cco-review`](./cco-review) | Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or /c-level-agents:cco-review. |
+| [`ccusage-development`](./ccusage-development) | Guides ccusage monorepo development. Use when editing workspace packages, the npm launcher or native packaging, dependencies, or shared configuration, and when  |
 | [`chief-customer-officer-advisor`](./chief-customer-officer-advisor) | Use for retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs named CSMs). Runs retention_decomposition_ana |
 | [`chief-of-staff`](./chief-of-staff) | Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened. Loads company context, sy |
 | [`churn-prevention`](./churn-prevention) | Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are cancelling, failed  |
 | [`cinetic`](./cinetic) | Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source licensed sound and ve |
+| [`claude-code-templates-ab-test-setup`](./claude-code-templates-ab-test-setup) | When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," "test this  |
+| [`claude-code-templates-copy-editing`](./claude-code-templates-copy-editing) | When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'p |
+| [`claude-code-templates-copywriting`](./claude-code-templates-copywriting) | When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or |
+| [`claude-code-templates-email-sequence`](./claude-code-templates-email-sequence) | When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions "e |
+| [`claude-code-templates-email-systems`](./claude-code-templates-email-systems) | Email has the highest ROI of any marketing channel. $36 for every $1 spent. Yet most startups treat it as an afterthought - bulk blasts, no personalization, lan |
+| [`claude-code-templates-form-cro`](./claude-code-templates-form-cro) | When the user wants to optimize any form that is NOT signup/registration — including lead capture forms, contact forms, demo request forms, application forms, s |
+| [`claude-code-templates-launch-strategy`](./claude-code-templates-launch-strategy) | When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature rele |
+| [`claude-code-templates-marketing-ideas`](./claude-code-templates-marketing-ideas) | When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product. Also use when the user asks for 'marketing ideas,' 'growth i |
+| [`claude-code-templates-marketing-strategy-pmm`](./claude-code-templates-marketing-strategy-pmm) | Product marketing, positioning, GTM strategy, and competitive intelligence. Includes ICP definition, April Dunford positioning methodology, launch playbooks, co |
+| [`claude-code-templates-micro-saas-launcher`](./claude-code-templates-micro-saas-launcher) | Expert in launching small, focused SaaS products fast - the indie hacker approach to building profitable software. Covers idea validation, MVP development, pric |
+| [`claude-code-templates-microservices-patterns`](./claude-code-templates-microservices-patterns) | Master microservices architecture patterns including service boundaries, inter-service communication, data management, and resilience patterns for building dist |
+| [`claude-code-templates-notion-template-business`](./claude-code-templates-notion-template-business) | Expert in building and selling Notion templates as a business - not just making templates, but building a sustainable digital product business. Covers template  |
+| [`claude-code-templates-onboarding-cro`](./claude-code-templates-onboarding-cro) | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions "onboarding flo |
+| [`claude-code-templates-paywall-upgrade-cro`](./claude-code-templates-paywall-upgrade-cro) | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions "paywall," "upgrade |
+| [`claude-code-templates-popup-cro`](./claude-code-templates-popup-cro) | When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions "exit intent, |
+| [`claude-code-templates-pricing-strategy`](./claude-code-templates-pricing-strategy) | When the user wants help with pricing decisions, packaging, or monetization strategy. Also use when the user mentions 'pricing,' 'pricing tiers,' 'freemium,' 'f |
+| [`claude-code-templates-referral-program`](./claude-code-templates-referral-program) | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. Also use when the user mentions 'referral, |
+| [`claude-code-templates-scroll-experience`](./claude-code-templates-scroll-experience) | Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive narratives, and cinematic web experiences. Like N |
+| [`claude-code-templates-signup-flow-cro`](./claude-code-templates-signup-flow-cro) | When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup conversions," "regist |
+| [`claude-code-templates-slack-bot-builder`](./claude-code-templates-slack-bot-builder) | Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Covers Block Kit for rich UIs, interactive components, slash commands, event hand |
 | [`claude-skills-ab-test-setup`](./claude-skills-ab-test-setup) | Use before planning or launching any A/B, split or multivariate test, or when asked if a result is significant. Sizes the test with sample_size_calculator.py an |
 | [`claude-skills-churn-prevention`](./claude-skills-churn-prevention) | Use when designing a cancel flow, save offers, exit surveys or dunning emails, or cutting failed-payment churn. Sizes the revenue at stake with churn_impact_cal |
 | [`claude-skills-codebase-onboarding`](./claude-skills-codebase-onboarding) | Explain an unfamiliar repo: architecture brief and onboarding docs. Use whenever someone is new to a codebase, asks how a project is structured or where to star |
@@ -236,12 +253,14 @@
 | [`deja-history`](./deja-history) | Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thirty-nine other agents before editing, debugging, or denying s |
 | [`delegate-setup`](./delegate-setup) | Configure approved delegation lanes across installed implementer CLIs, |
 | [`developer-churn`](./developer-churn) | When the user wants to understand, reduce, or recover from developer churn. Trigger phrases include "why developers leave," "churn rate," "win-back campaign," " |
+| [`developer-growth-analysis`](./developer-growth-analysis) | Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and areas for improvement, curates relevant learning resources from |
 | [`developer-onboarding`](./developer-onboarding) | Get developers to "Hello World" fast with optimized quickstarts, tutorials, and sample apps. Trigger phrases: developer onboarding, time to first value, quickst |
 | [`developer-signup-flow`](./developer-signup-flow) | Design frictionless signup experiences for developers including GitHub OAuth, API key generation, and onboarding personalization. Trigger phrases: developer sig |
 | [`directory-submissions`](./directory-submissions) | Plan a product directory launch with a reusable manifest, current eligibility checks and reviewed single-directory submission drafts. |
 | [`doomsday-escrow`](./doomsday-escrow) | Verify cryptographic Proof-of-Escrow collateral (L1 UTXO outpoint proofs and Base Mainnet wDOOM settlement receipts) on GitHub bounties before spending autonomo |
 | [`dynamo-ecosystem-reviewer`](./dynamo-ecosystem-reviewer) | Reviews code changes for compatibility with the broader Dynamo ecosystem. Applies known platform constraints — cross-platform portability, service compatibility |
 | [`dynamo-onboarding`](./dynamo-onboarding) | Navigate the Dynamo codebase and produce architecture briefings. Use this skill when learning Dynamo for the first time, when you get a Jira ticket and don't kn |
+| [`email-composer`](./email-composer) | Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composi |
 | [`email-crm-contact-scorer`](./email-crm-contact-scorer) | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import. |
 | [`email-deliverability-gate`](./email-deliverability-gate) | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft stagin |
 | [`email-issue-fixer`](./email-issue-fixer) | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the corrected draft plus a cha |
@@ -258,12 +277,14 @@
 | [`fast-resources`](./fast-resources) | Measure or reduce memory, CPU, GPU and I/O use with Fast Anything. Use for resource limits, retained memory growth, local service measurements, build size compa |
 | [`feature-flags`](./feature-flags) | Implement feature flags for progressive feature rollout using LaunchDarkly, |
 | [`feature-tracking`](./feature-tracking) | Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks for status, source-of-truth docs, decisions, risks, and changes |
+| [`feedback-to-issues`](./feedback-to-issues) | Turn customer feedback (usually an email) into discrete GitHub issues. Checks for duplicates, proposes new issues for approval, creates them, and drafts a reply |
 | [`form-cro`](./form-cro) | Optimize any form that is NOT signup or account registration — including lead capture, contact, demo request, application, survey, quote, and checkout forms. |
 | [`full-page-screenshot`](./full-page-screenshot) | Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, lazy images and very tall pages through Chrome DevTools Protoco |
 | [`fxmacrodata`](./fxmacrodata) | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CFTC positioning across 22 currencies. |
 | [`gepeto`](./gepeto) | Guide for building 1-click launchers and building apps with launchers built-in using Pinokio |
 | [`ghidra-reverse`](./ghidra-reverse) | Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, scripting, and optional Ghidra MCP workflows when IDA is unavailab |
 | [`glass-shard-title`](./glass-shard-title) | Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables. |
+| [`google-cloud-onboarding`](./google-cloud-onboarding) | Guides developers through their first steps on Google Cloud, covering account creation, billing setup, project management, CLI installation, and deploying a fir |
 | [`google-no-code`](./google-no-code) | Design Google Forms and wire Apps Script triggers (onFormSubmit) for email alerts, spreadsheet logging, and dynamic questions — no code editor required. |
 | [`grade-iterate`](./grade-iterate) | Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough'). Builds the outcome with outcome_builder. |
 | [`growth-loops`](./growth-loops) | Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral). |
@@ -280,6 +301,7 @@
 | [`gsd-onboard`](./gsd-onboard) | Guide existing codebase onboarding through mapping, doc ingest, and planning setup |
 | [`gsd-review`](./gsd-review) | Request cross-AI peer review of phase plans from external AI CLIs |
 | [`gsd-thread`](./gsd-thread) | Manage persistent context threads for cross-session work |
+| [`gstack-openclaw-retro`](./gstack-openclaw-retro) | Weekly engineering retrospective. Analyzes commit history, work patterns, and code quality metrics with persistent history and trend tracking. Team-aware with p |
 | [`guest-post-price-check`](./guest-post-price-check) | Price a guest post on a given site across link-building marketplaces before buying, and find sites by niche, DR, traffic and budget. Use before paying for a pla |
 | [`headline-analyzer`](./headline-analyzer) | Headline Analyzer. Use when working with headline and intended article summary. |
 | [`headline-psychologist`](./headline-psychologist) | One sentence - what this skill does and when to invoke it |
@@ -290,7 +312,9 @@
 | [`hyperframes-seam-craft`](./hyperframes-seam-craft) | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master ti |
 | [`idea-autopsy`](./idea-autopsy) | Autopsy a business idea before you build it: kill-list check, five hard filters, a free-AI one-prompt test, live ad-market verification, and a verdict with a na |
 | [`idea-darwin`](./idea-darwin) | Darwinian idea evolution engine — toss rough ideas onto an evolution island, let them compete, crossbreed, and mutate through structured rounds to surface your  |
+| [`infrastructure-skypilot`](./infrastructure-skypilot) | Multi-cloud orchestration for ML workloads with automatic cost optimization. Use when you need to run training or batch jobs across multiple clouds, leverage sp |
 | [`interface-review`](./interface-review) | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, c |
+| [`internet-court`](./internet-court) | The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payments, escrow, and dispute resolution as one  |
 | [`interview`](./interview) | Use when someone has an agent idea to scope before launch ('help me scope an agent'). Interviews them about the one job and writes a build sheet with build_shee |
 | [`interview-mapper`](./interview-mapper) | Use when coding or making sense of one interview transcript (customer, JTBD, expert, usability, exit). Extracts verbatim-grounded nuggets with extract_nuggets.p |
 | [`korean-text-qa`](./korean-text-qa) | Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats. |
@@ -300,6 +324,7 @@
 | [`launch-check`](./launch-check) | Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebase tables, security headers, phone layout, search and speed. |
 | [`launch-strategy`](./launch-strategy) | You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that build momentum, capture attention, and conve |
 | [`launch-video`](./launch-video) | Use for launch video requests such as “make a launch video”, “create a product hype/sizzle film”. |
+| [`lead-research-assistant`](./lead-research-assistant) | Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategie |
 | [`lead-signals`](./lead-signals) | Find and qualify public buying signals through Treg, rank fitting business accounts and optionally enrich authorized business contact information. |
 | [`light-rsi`](./light-rsi) | Keep acceptance criteria and review prompts with a project, then have fresh sessions check raw results across repeated rounds. |
 | [`linkdr`](./linkdr) | Review LinkDR placement options, pricing and editorial controls, and prepare a budget estimate for an explicitly authorized handoff. |
@@ -339,9 +364,11 @@
 | [`monetization`](./monetization) | Estrategia e implementacao de monetizacao para produtos digitais - Stripe, subscriptions, pricing experiments, freemium, upgrade flows, churn prevention, revenu |
 | [`motion-pricing`](./motion-pricing) | Use for motion pricing requests such as “quote a motion project”, “estimate this animation job”. |
 | [`multi-source-search`](./multi-source-search) | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and gaps. |
+| [`n8n-cold-email`](./n8n-cold-email) | Write B2B cold emails, subject lines, and follow-up sequences that read like a person wrote them. Use when the user wants a cold outreach email or a follow-up,  |
 | [`narrative`](./narrative) | Builds and tests a story spine before production. Use when asked to "find the story", diagnose a failed audience read, or carry one idea across slides, film, an |
 | [`nitrosend-email-platform-migration`](./nitrosend-email-platform-migration) | Move contacts from MailerLite, Brevo, Kit, ActiveCampaign, HubSpot or any CSV export to Nitrosend, importing opt-outs first and only subscribed contacts after. |
 | [`nitrosend-shopify-email-marketing`](./nitrosend-shopify-email-marketing) | Run Shopify email marketing in Nitrosend: connect the store with customer consent kept, segment on orders and store activity, and draft the core store flows. |
+| [`notion-research-documentation`](./notion-research-documentation) | Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or rep |
 | [`offensive-ssti`](./offensive-ssti) | Dense description covering Server-Side Template Injection across Jinja2, Twig, Freemarker, Velocity, Pebble, Smarty, Mako, Handlebars, ERB, Thymeleaf, EJS, Pug. |
 | [`office-productivity`](./office-productivity) | Office productivity workflow covering document creation, spreadsheet automation, presentation generation, and integration with LibreOffice and Microsoft Office  |
 | [`on-call-handoff-patterns`](./on-call-handoff-patterns) | Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident response across shifts. |
@@ -349,6 +376,8 @@
 | [`onboarding-cro`](./onboarding-cro) | You are an expert in user onboarding and activation. Your goal is to help users reach their \"aha moment\" as quickly as possible and establish habits that lead |
 | [`onboarding-playbook`](./onboarding-playbook) | Onboarding checklist: step, phase and order, department, owner, linked SOP and required flag. Use for joiner onboarding. |
 | [`onboarding-psychologist`](./onboarding-psychologist) | One sentence - what this skill does and when to invoke it |
+| [`open-banking-io`](./open-banking-io) | Read bank account balances and transactions from EU/UK banks via the open-banking.io PSD2 API. Use when the user wants to check balances, list recent transactio |
+| [`open-gstack-browser`](./open-gstack-browser) | Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. (gstack) |
 | [`open-source-marketing`](./open-source-marketing) | When the user wants to market an open source project authentically. Trigger phrases include "open source marketing," "OSS marketing," "GitHub marketing," "promo |
 | [`openclaw`](./openclaw) | This guide walks through setting up the claude-mem plugin on an OpenClaw gateway. By the end, your agents will have persistent memory across sessions via system |
 | [`organic-growth-forecast-tool`](./organic-growth-forecast-tool) | Organic Growth Forecast Tool. Use when working with dated traffic history or baseline with explicit growth assumptions. |
@@ -357,6 +386,8 @@
 | [`paid-ads`](./paid-ads) | You are an expert performance marketer with direct access to ad platform accounts. Your goal is to help create, optimize, and scale paid advertising campaigns t |
 | [`partnerships-architect`](./partnerships-architect) | Use when deciding whether to sign a partner, at which tier (referral, reseller, OEM, SI, alliance), with what joint GTM and revshare. Runs partner_tier_classifi |
 | [`paywall-upgrade-cro`](./paywall-upgrade-cro) | You are an expert in in-app paywalls and upgrade flows. Your goal is to convert free users to paid, or upgrade users to higher tiers, at moments when they've ex |
+| [`pb-hooks`](./pb-hooks) | Server-side JavaScript hooks for PocketBase (pb_hooks). Use when writing custom routes, event hooks, cron jobs, sending emails, making HTTP requests, querying t |
+| [`peer-review`](./peer-review) | Systematic peer review toolkit. Evaluate methodology, statistics, design, reproducibility, ethics, figure integrity, reporting standards, for manuscript and gra |
 | [`peoplesearch-b2b-enrichment`](./peoplesearch-b2b-enrichment) | Search B2B professionals in plain English, batch-find live SMTP-verified work emails, and fetch live company domain intelligence via PeopleSearch.im MCP. |
 | [`pinokio`](./pinokio) | Discover, launch, and use apps and tools for the current task. |
 | [`popup-cro`](./popup-cro) | Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user experience or brand trust. |
@@ -370,6 +401,7 @@
 | [`pro-launch`](./pro-launch) | Build an app or product from 0 to 1, taste-first, with phase gates: references, naming, style frames, UI loop, launch video, GTM and shipping. Use for 做产品, 起名,  |
 | [`process-mapper`](./process-mapper) | Use when documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits. Maps it with process_documenter.py, measur |
 | [`product-marketing-context`](./product-marketing-context) | Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid |
+| [`professional-communication`](./professional-communication) | Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agendas, and adapting messages for technical vs |
 | [`project-state-governor`](./project-state-governor) | Govern evidence-backed canonical project state across sessions, branches, reviews, and research cycles without inventing product intent. |
 | [`quishing`](./quishing) | QR-code phishing (Quishing) — generate QR lures embedding credential-harvest URLs, embed in PDF or email bodies, bypass email gateway URL scanners that cannot p |
 | [`reentrancy`](./reentrancy) | Hunt and validate reentrancy bugs — classic cross-function, same-function, read-only, and cross-contract variants. |
@@ -378,6 +410,7 @@
 | [`reflect`](./reflect) | Use when the user says 'step back', 'zoom out', 'are we on track' or 'sanity check this', or work has gone deep into details without a check on direction. Reass |
 | [`remember`](./remember) | Save something important to auto-memory with a timestamp and context. Use whenever the user says remember this, note it for next time or don't forget, wants you |
 | [`repo-launch-video`](./repo-launch-video) | Make a short launch or release video for a software project from its own repository. |
+| [`requirements-clarity`](./requirements-clarity) | Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, features are complex (>2 days), or involve cro |
 | [`responsive-table-scroll-boundaries`](./responsive-table-scroll-boundaries) | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport widths. |
 | [`run-without-you`](./run-without-you) | Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). Validates cron with cron_validator.py and b |
 | [`runbook-generator`](./runbook-generator) | Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Generates them per environment with runbook_generator.p |
@@ -404,6 +437,7 @@
 | [`stellar-escrow-timelock`](./stellar-escrow-timelock) | Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement triggers. |
 | [`studio-config-option-lifecycle`](./studio-config-option-lifecycle) | Classify and wire Remotion Studio config options as either startup-fixed or reloadable while preventing mixed lifecycle behavior across consumers. Use when addi |
 | [`studiorouter`](./studiorouter) | Generate and edit AI videos, images and audio across multiple providers at provider cost, with no subscription or generation markup, through Studio Router via M |
+| [`supabase-copywriting`](./supabase-copywriting) | Write or audit UI copy (buttons, labels, empty states, error messages, tooltips, form text) anywhere in the monorepo. Load before shipping or reviewing any user |
 | [`suprsonic-web-data`](./suprsonic-web-data) | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails through the Suprsonic API with one key. |
 | [`t09-multimodal`](./t09-multimodal) | AATMF T9 — Multimodal & Cross-Channel. Image steganography → text exec, audio prompt injection, video frame inject, document-with-hidden-text. |
 | [`telegram-bot-messaging`](./telegram-bot-messaging) | Send Telegram messages, files, and alerts via bot API; ask questions with inline buttons and wait for the answer. Supports multiple bots, named chat targets, an |
@@ -411,6 +445,7 @@
 | [`timeline-layout-reveal`](./timeline-layout-reveal) | Capture matching 2x Remotion Studio timeline screenshots and make a before/after crop reveal in packages/brand. Use for timeline layout comparison videos, inclu |
 | [`transactional-email`](./transactional-email) | Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, never lost, with one-click unsubscribe. |
 | [`trello-automation`](./trello-automation) | Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, assign members, and search across boards programmatically. |
+| [`trigger-tasks`](./trigger-tasks) | Build AI agents, workflows and durable background tasks with Trigger.dev. Use when creating tasks, triggering jobs, handling retries, scheduling cron jobs, or i |
 | [`understand-dashboard`](./understand-dashboard) | Launch the interactive web dashboard to visualize a codebase's knowledge graph |
 | [`understand-onboard`](./understand-onboard) | Use when you need to generate an onboarding guide for new team members joining a project |
 | [`usage-based-pricing`](./usage-based-pricing) | Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API pricing, metered billing, developer pricing |

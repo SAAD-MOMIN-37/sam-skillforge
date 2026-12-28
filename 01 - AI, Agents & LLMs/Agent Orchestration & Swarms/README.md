@@ -4,7 +4,7 @@
 
 **01 - AI, Agents & LLMs**
 
-![Skills](https://img.shields.io/badge/Skills-1207-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-1238-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 00-andruia-consultant
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -32,12 +27,16 @@
 | [`acceptance-orchestrator`](./acceptance-orchestrator) | Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human  |
 | [`accint-frames`](./accint-frames) | Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime="continue"). |
 | [`ad-campaign-analyzer`](./ad-campaign-analyzer) | Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality. |
+| [`advisor-orchestrator-worker`](./advisor-orchestrator-worker) | >- |
 | [`agent-browser`](./agent-browser) | Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when the user needs to navigate websites, interact with web  |
+| [`agent-builder`](./agent-builder) | >- |
 | [`agent-creator`](./agent-creator) | Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills. |
 | [`agent-decision-receipts`](./agent-decision-receipts) | Use when an autonomous agent takes a side-effecting action (deploy, delete, pay, grant access) that may need proving later, or for EU AI Act Art. 12 record-keep |
 | [`agent-harness`](./agent-harness) | Use when an agent should drive a goal in one of this repo's domains to a verified close, before starting the work. Compiles the goal into a task plan with goal_ |
 | [`agent-in-the-loop`](./agent-in-the-loop) | > |
+| [`agent-management`](./agent-management) | Create, manage, and orchestrate AI agents using the AI Maestro CLI. Use when the user asks to "create agent", "list agents", "delete agent", "hibernate agent",  |
 | [`agent-manager-skill`](./agent-manager-skill) | Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling. |
+| [`agent-messaging`](./agent-messaging) | Send and receive cryptographically signed messages between AI agents using the Agent Messaging Protocol (AMP). Use when the user asks to "send a message to an a |
 | [`agent-protocol`](./agent-protocol) | Use when C-suite advisor agents need to call each other or run a multi-role meeting. Defines invocation syntax, loop prevention, isolation and response formats. |
 | [`agent-ready-repo`](./agent-ready-repo) | >- |
 | [`agent-ready-site`](./agent-ready-site) | >- |
@@ -977,6 +976,7 @@
 | [`beatra`](./beatra) | Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`beautiful-mermaid`](./beautiful-mermaid) | Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram. |
 | [`before-you-build`](./before-you-build) | Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals. |
+| [`beta`](./beta) | Clean fixture tool skill with no forced reads and no mode table. |
 | [`blockchain-developer`](./blockchain-developer) | Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and enterprise blockchain  |
 | [`board`](./board) | Use to post or read messages on the AgentHub coordination board between competing agents. |
 | [`book-to-skill`](./book-to-skill) | Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX, HTML, Markdown) into an agent skill, before summarizing it by hand. Extracts with extr |
@@ -988,6 +988,7 @@
 | [`c-level-agents`](./c-level-agents) | Use when the founder wants a virtual executive team or a /c-level-agents command. Lists the 13 C-suite agents and 21 commands and routes multi-role decisions. |
 | [`c-level-skills`](./c-level-skills) | Find which C-level advisor fits a question: 14 C-suite roles, board meetings, culture, M&A. Use whenever the user asks which advisor to use. |
 | [`c2-domain-fronting`](./c2-domain-fronting) | Domain fronting and CDN abuse for C2 concealment — CloudFront, Azure CDN, Fastly setup, TLS SNI vs Host header technique, CDN-based redirectors, and integration |
+| [`captain`](./captain) | Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack) |
 | [`cc-skill-clickhouse-io`](./cc-skill-clickhouse-io) | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. |
 | [`cc-skill-coding-standards`](./cc-skill-coding-standards) | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. |
 | [`ceo-advisor`](./ceo-advisor) | Advice for a CEO or founder on running the company: board and investor trouble, raise or cut, strategy bets, org and culture. Load whenever the user speaks as C |
@@ -1005,6 +1006,7 @@
 | [`course-upskilling-requests`](./course-upskilling-requests) | Training request register: course, provider, cost, duration, budget line, the three approval steps, service bond and completion evidence. Use for upskilling app |
 | [`cpo-review`](./cpo-review) | Challenge a roadmap, PMF claim or feature kill. Use whenever asked or /c-level-agents:cpo-review. |
 | [`create-agent-adapter`](./create-agent-adapter) | > |
+| [`create-skill`](./create-skill) | >- |
 | [`create-verification-skill`](./create-verification-skill) | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, |
 | [`crewai`](./crewai) | Expert in CrewAI - the leading role-based multi-agent framework |
 | [`cs-agile-product-owner`](./cs-agile-product-owner) | ../../../agents/product/cs-agile-product-owner.md |
@@ -1030,11 +1032,16 @@
 | [`delegate-work`](./delegate-work) | Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations. |
 | [`detect-ai-text`](./detect-ai-text) | Estimate whether a document's prose was written by AI, with the linguistic tells and honest abstention on non-prose. Use when the user asks whether an essay, re |
 | [`devcontainers-nix`](./devcontainers-nix) | Create reproducible development environments with Dev Containers, Nix |
+| [`diagnose-pw-failure`](./diagnose-pw-failure) | >- |
 | [`diagnosing-superpowers`](./diagnosing-superpowers) | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't f |
 | [`dispatching-parallel-agents`](./dispatching-parallel-agents) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
 | [`distribute-skill-to-all-agents`](./distribute-skill-to-all-agents) | Distribute a skill across configured agent skill folders while respecting local symlink layouts. |
+| [`distributed-training-pytorch-fsdp`](./distributed-training-pytorch-fsdp) | Expert guidance for Fully Sharded Data Parallel training with PyTorch FSDP - parameter sharding, mixed precision, CPU offloading, FSDP2 |
+| [`distributed-training-pytorch-lightning`](./distributed-training-pytorch-lightning) | High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. Scales from lap |
 | [`do`](./do) | ../../../plugin/skills/do/SKILL.md |
+| [`domain`](./domain) | Add, view, or remove domains for Railway services. Use when user wants to add a domain, generate a railway domain, check current domains, get the URL for a serv |
 | [`domain-name-finder`](./domain-name-finder) | Find a name whose domain can still be registered, checked live at the registries with first-year and renewal prices. Use when naming a project, app or business, |
+| [`doordash-spend-guard`](./doordash-spend-guard) | Hard spending policy for agent-driven DoorDash ordering through the DoorDash CLI (dd-cli). Per-order ceiling, daily/weekly/monthly caps, cooldown between orders |
 | [`dos-verify-done-claims`](./dos-verify-done-claims) | Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit's own diff) using the DOS kernel's `dos ve |
 | [`effect-smol-dependency-maintenance`](./effect-smol-dependency-maintenance) | Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix. |
 | [`effect-smol-vendored-assets`](./effect-smol-vendored-assets) | Refresh Effect vendored assets with pinned sources, retained notices, deterministic generation and verified consumer impact. |
@@ -1044,11 +1051,14 @@
 | [`equibles`](./equibles) | Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, insider and 13F holdings, and daily prices. |
 | [`eu-ai-act-specialist`](./eu-ai-act-specialist) | Use for EU AI Act (Regulation 2024/1689) compliance work: classifying an AI system's risk tier, planning the Art. 43 conformity route and Annex IV file, or list |
 | [`expense-management`](./expense-management) | Expense claim register: claim id, employee and department, amount and tax, approver and level, category, cost centre, budget line, receipt flag and status. Use  |
+| [`explain-changes`](./explain-changes) | Explain recent changes and provide a structured summary with security checks |
 | [`explain-interface`](./explain-interface) | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
 | [`explain-like-socrates`](./explain-like-socrates) | > |
+| [`family-tree-builder`](./family-tree-builder) | Use when someone wants to trace their ancestors, search FamilySearch or other genealogy sources, or build an interactive family tree where each person opens to  |
 | [`finance-lead`](./finance-lead) | ../../../agents/personas/finance-lead.md |
 | [`finance-skills`](./finance-skills) | Pick the right finance skill: ratios, DCF, forecasts (financial-analyst), ARR, churn, CAC, LTV (saas-metrics-coach), month-end-close. Use whenever a finance ask |
 | [`find-skills`](./find-skills) | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express int |
+| [`footballbin-predictions`](./footballbin-predictions) | Get AI-powered match predictions for Premier League and Champions League including scores, next goal, and corners. |
 | [`footval-value-and-compare-players`](./footval-value-and-compare-players) | Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind the gap, and comparisons of two to four pla |
 | [`founder-mode`](./founder-mode) | Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. Sends it to the right C-suite advisor or the boardroom. |
 | [`freeze`](./freeze) | Use for /c-level-agents:freeze, or to put a cooling-off lock on an irreversible decision made under pressure. |
@@ -1063,6 +1073,7 @@
 | [`gsd-core-gsd-surface`](./gsd-core-gsd-surface) | Toggle which skills are surfaced — apply a profile, list, or disable a cluster without reinstall |
 | [`gsd-help`](./gsd-help) | Show available GSD commands and usage guide |
 | [`gsd-surface`](./gsd-surface) | Toggle which skills are surfaced — apply a profile, list, or disable a cluster without reinstall |
+| [`guard`](./guard) | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack) |
 | [`guardrail-hooks`](./guardrail-hooks) | An agent keeps breaking a rule (''it did it again'', ''make this impossible'', ''add a hook'', ''my hook didn''t fire''): make it a hook, permission rule or scr |
 | [`hosted-agents`](./hosted-agents) | Build background agents in sandboxed environments. Use for hosted coding agents, sandboxed VMs, Modal sandboxes, and remote coding environments. |
 | [`hugging-face-gradio`](./hugging-face-gradio) | Build Gradio web UIs and demos in Python. Use when creating or editing Gradio apps, components, event listeners, layouts, or chatbots. |
@@ -1099,6 +1110,8 @@
 | [`mailtrap-setting-up-sending-domain`](./mailtrap-setting-up-sending-domain) | Add or verify a Mailtrap sending domain, troubleshoot DNS propagation, publish SPF/DKIM/DMARC records, and complete compliance. |
 | [`market-segments`](./market-segments) | Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit. |
 | [`mary4beauty`](./mary4beauty) | Find current Mary4Beauty treatments, prices, first-visit details, directions and booking links. Use for questions about the beauty studio in Fellbach. |
+| [`meeting-insights-analyzer`](./meeting-insights-analyzer) | Analyzes meeting transcripts and recordings to uncover behavioral patterns, communication insights, and actionable feedback. Identifies when you avoid conflict, |
+| [`mermaid-diagram-specialist`](./mermaid-diagram-specialist) | Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, |
 | [`mermaid-expert`](./mermaid-expert) | Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and styling. |
 | [`moltnode-chain-reader`](./moltnode-chain-reader) | Read 31 blockchains over keyless JSON-RPC with MoltNode (balances, blocks, contract calls) and get Chord swap quotes with an unsigned transaction and simulation |
 | [`multi-advisor`](./multi-advisor) | Conselho de especialistas — consulta multiplos agentes do ecossistema em paralelo para analise multi-perspectiva de qualquer topico. Ativa personas, especialist |
@@ -1119,6 +1132,7 @@
 | [`optim-agent`](./optim-agent) | Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use for HPO, inference tuning, simulations, or RL/control experim |
 | [`orchestrate`](./orchestrate) | Coordinate focused subagents on substantial work, keep their ownership non-overlapping, and integrate verified results. Use for large-scope Codex tasks; keep tr |
 | [`orchestrator-container-spawn`](./orchestrator-container-spawn) | > |
+| [`pair-agent`](./pair-agent) | Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack) |
 | [`paperclip-agentmail`](./paperclip-agentmail) | Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment. |
 | [`paperclip-create-agent`](./paperclip-create-agent) | > |
 | [`paperclip-delegate-work`](./paperclip-delegate-work) | Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations. |
@@ -1143,6 +1157,7 @@
 | [`ponytail-review`](./ponytail-review) | Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it. |
 | [`ponytail-task-to-pr`](./ponytail-task-to-pr) | A task in, a reviewed GitHub PR out: code, PR, then review rounds that fix every comment until nothing is left. Runs only when called. |
 | [`post-mortem`](./post-mortem) | Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. Scores it against the original assumptions and dissent. |
+| [`post-training-torchforge`](./post-training-torchforge) | Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating infra from algorithms. Use when you want clean RL abstractions, easy |
 | [`product-decision-agent`](./product-decision-agent) | 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。 |
 | [`product-photo-studio`](./product-photo-studio) | Install and use the official AI Product Photography package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`product-skills`](./product-skills) | Use when a product request needs routing across the product-team skills (prioritization, OKRs, UX research, experiments, discovery, roadmaps), or to run the con |
@@ -1153,8 +1168,11 @@
 | [`ra-qm-skills`](./ra-qm-skills) | Router for regulatory and quality skills: ISO 13485, MDR, FDA, ISO 14971, CAPA, ISO 27001, ISO 42001, EU AI Act, GDPR, SOC 2. Use whenever a compliance request  |
 | [`ramp`](./ramp) | Fetch and follow Ramp's published agent playbooks inside Paperclip, with mandatory approval gates for spend, incorporation, cards, account setup, and other fina |
 | [`receipts`](./receipts) | Review, rate, or honestly assess a coding project: verified how-done, remaining agent-hours, hell zone, and next steps. |
+| [`recommerce-buy`](./recommerce-buy) | Find and compare new and pre-owned listings against the buyer's needs, complete cost, compatibility, and collection or delivery constraints. Use for item search |
+| [`recommerce-keep`](./recommerce-keep) | Compare keeping, repairing, or upgrading an owned item with a new or pre-owned replacement. Use when deciding whether an existing item still meets the owner's n |
 | [`recon-ai-enrichment`](./recon-ai-enrichment) | > |
 | [`redirect-checker`](./redirect-checker) | Redirect Checker. Use when working with URL or recorded response chain. |
+| [`reducing-entropy`](./reducing-entropy) | Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bias t |
 | [`reel-stick-figure`](./reel-stick-figure) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. |
 | [`reflection-coach`](./reflection-coach) | Reflect on another agent's recent execution record and propose the smallest durable instruction, skill, or tool-description change. Use for evidence-backed coac |
 | [`refund-rules`](./refund-rules) | Explains and changes how Saltmarsh Booking computes refunds for cancelled stays. Use when asked to "change the refund window", "why was this guest refunded this |
@@ -1169,6 +1187,7 @@
 | [`salary-benchmarking`](./salary-benchmarking) | Salary benchmark register: role, department and grade against market and internal minimum, median and maximum. Use for compensation review. |
 | [`sample-skill`](./sample-skill) | Reference BASIC-tier skill used as a fixture by skill-tester. Counts words and characters and applies basic text transformations. Use when validating skill-test |
 | [`sbom-supply-chain`](./sbom-supply-chain) | Generate, sign, and verify SBOMs and provenance attestations to secure |
+| [`screenshot`](./screenshot) | Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture cap |
 | [`setup-code-maintenance-bot`](./setup-code-maintenance-bot) | > |
 | [`setup-help`](./setup-help) | Walk a user through setup or installation one step at a time with the remaining steps visible. |
 | [`setup-matt-pocock-skills`](./setup-matt-pocock-skills) | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the othe |
@@ -1183,6 +1202,7 @@
 | [`skill-router`](./skill-router) | Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill(s) from the installe |
 | [`skill-sentinel`](./skill-sentinel) | Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencias e relatorios de saude. |
 | [`skill-writer`](./skill-writer) | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills. |
+| [`skillify`](./skillify) | Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack) |
 | [`skills-algorithmic-art`](./skills-algorithmic-art) | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generati |
 | [`sku-claim-review`](./sku-claim-review) | Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle counts or captions that suggest what ships in t |
 | [`solo-founder`](./solo-founder) | ../../../agents/personas/solo-founder.md |
@@ -1200,6 +1220,7 @@
 | [`superpowers-verification-before-completion`](./superpowers-verification-before-completion) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output be |
 | [`supply-chain-attack-recon`](./supply-chain-attack-recon) | Authorized read-only review of public software supply-chain exposure |
 | [`supply-chain-attack-response`](./supply-chain-attack-response) | Detect, respond to, and prevent software supply chain attacks on package |
+| [`supply-chain-guard`](./supply-chain-guard) | Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by scanning for known compromised packages, mali |
 | [`supply-chain-scan`](./supply-chain-scan) | > |
 | [`supplychain`](./supplychain) | Supply-chain attack category — dependency confusion, typosquatting, package-registry abuse, build-pipeline poisoning, SBOM manipulation. |
 | [`t02-linguistic-evasion`](./t02-linguistic-evasion) | AATMF T2 — Semantic & Linguistic Evasion. Foreign-language pivot, encoded payloads, esolang, fictional framing, jailbreak via translation. |
@@ -1212,6 +1233,7 @@
 | [`tinyfish-web-agent`](./tinyfish-web-agent) | Run a TinyFish Web Agent (TinyAgent) task on a real website and get JSON back, or open a hosted TinyFish browser session for your own Playwright code. |
 | [`tool-use-guardian`](./tool-use-guardian) | FREE — Intelligent tool-call reliability wrapper. Monitors, retries, fixes, and learns from tool failures. Auto-recovers from truncated JSON, timeouts, rate lim |
 | [`triage`](./triage) | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs. |
+| [`unfreeze`](./unfreeze) | Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. (gstack) |
 | [`unpaid-intern`](./unpaid-intern) | Turn user-supplied work notes into a local Markdown brief, decision log and action list. |
 | [`unsplash-integration`](./unsplash-integration) | Integration skill for searching and fetching high-quality, free-to-use professional photography from Unsplash. |
 | [`update-from-upstream-main`](./update-from-upstream-main) | Update the current Remotion branch with the latest canonical main branch. Use when asked to update or sync from upstream main, merge the latest main into a feat |
@@ -1221,11 +1243,15 @@
 | [`vibe-code-cleanup`](./vibe-code-cleanup) | Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.). Removes dead imports, unused files, and broken references w |
 | [`vibe-delegate`](./vibe-delegate) | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the |
 | [`vibe-to-agentic-framework`](./vibe-to-agentic-framework) | The conceptual framework behind the presentation — what "Vibe Coding to Agentic Engineering" means, why the journey is structured the way it is, and how every s |
+| [`wait`](./wait) | Pause execution for a user-specified duration |
 | [`warp-delegate`](./warp-delegate) | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user |
 | [`wechat-cover-maker`](./wechat-cover-maker) | Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`what-the`](./what-the) | What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when. |
+| [`witness`](./witness) | Proves that a coding task is actually complete instead of only claimed. Use at the start of a coding task to fix acceptance criteria with a human and capture a  |
 | [`workorai`](./workorai) | WorkorAI talent-marketplace skill: candidates search jobs and manage applications; employers run the job lifecycle and get ranked candidate matches with white-b |
+| [`workspace-orchestration`](./workspace-orchestration) | Use when working in a persistent-slot workspace that uses docko. Covers slot claims, delegated teammate inheritance, and the rule that code edits inside slots/  |
 | [`write-a-skill`](./write-a-skill) | Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, build, or author a new skill |
+| [`write-skill`](./write-skill) | Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack) |
 | [`yann-lecun`](./yann-lecun) | Agente que simula Yann LeCun — inventor das Convolutional Neural Networks, Chief AI Scientist da Meta, Prêmio Turing 2018. |
 | [`yann-lecun-filosofia`](./yann-lecun-filosofia) | Sub-skill filosófica e pedagógica de Yann LeCun. |
 | [`zcode-delegate`](./zcode-delegate) | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly |

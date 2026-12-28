@@ -4,7 +4,7 @@
 
 **04 - Backend, APIs & Databases**
 
-![Skills](https://img.shields.io/badge/Skills-78-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-84-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [04 - Backend, APIs & Databases](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 agentic-awesome-skills-api-integration
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -54,9 +49,14 @@
 | [`agentic-awesome-skills-tds-booking-payment`](./agentic-awesome-skills-tds-booking-payment) | TDS register: payee PAN, payment nature, rate and amount deducted, deposit date and challan reference, return filing and ledger variance. Use for TDS compliance |
 | [`agentic-awesome-skills-wordpress-plugin-development`](./agentic-awesome-skills-wordpress-plugin-development) | WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST API, security best practices, and WordPress 7.0 features: Real |
 | [`agentic-awesome-skills-wordpress-woocommerce-development`](./agentic-awesome-skills-wordpress-woocommerce-development) | WooCommerce store development workflow covering store setup, payment integration, shipping configuration, customization, and WordPress 7.0 features: AI connecto |
+| [`agirails-agent-payments`](./agirails-agent-payments) | AI agent payment infrastructure — ACTP escrow, x402 instant payments, USDC settlement on Base L2. Interactive onboarding: asks your preferences, generates custo |
 | [`api-integration`](./api-integration) | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. Use whenever the user asks ab |
 | [`bfl-api`](./bfl-api) | BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints with Python and TypeS |
 | [`carbium-solana-api`](./carbium-solana-api) | Use Carbium's Solana mainnet API: JSON-RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and swap quotes that return unsigned transactions. Use when an app reads  |
+| [`claude-code-templates-n8n-expression-syntax`](./claude-code-templates-n8n-expression-syntax) | Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expr |
+| [`claude-code-templates-shopify-apps`](./claude-code-templates-shopify-apps) | Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris compo |
+| [`claude-code-templates-shopify-development`](./claude-code-templates-shopify-development) | / |
+| [`claude-code-templates-stripe-integration`](./claude-code-templates-stripe-integration) | Build or review a Stripe integration with current Stripe guidance: Checkout Sessions, Payment Element, Setup Intents, subscriptions and the Customer Portal, web |
 | [`clients-accounts`](./clients-accounts) | Client and account register: contacts, billing address, tax ID and basis, payment terms, invoice totals, amounts paid and outstanding balance. Use for account t |
 | [`cms-scanning`](./cms-scanning) | CMS-specific scans — WordPress (wpscan), Joomla, Drupal version detection. |
 | [`codebase-to-wordpress-converter`](./codebase-to-wordpress-converter) | Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme. |
@@ -86,6 +86,7 @@
 | [`paypal-integration`](./paypal-integration) | Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund workflows. |
 | [`payroll-finance`](./payroll-finance) | Payroll register: employee, department and month, basic, DA, HRA and TA, bonus, deductions, net pay, pay period, payment date and method. Use for payroll record |
 | [`plaid-fintech`](./plaid-fintech) | Expert patterns for Plaid API integration including Link token |
+| [`pricewin-travel-search`](./pricewin-travel-search) | Search and compare live hotel and flight prices with the PriceWin MCP server, look up one named hotel, inspect OpenTravel direct listings, send a booking reques |
 | [`purchase-accounting`](./purchase-accounting) | Purchase register: supplier, invoice, gross amount, VAT and TDS, net payable, ledger account and payment balance. Use for purchase accounting. |
 | [`salary-wage-accounting`](./salary-wage-accounting) | Payroll register: gross, allowances, TDS and provident fund deductions, net pay, payment date and statutory reconciliation. Use for salary accounting. |
 | [`sendblue-api`](./sendblue-api) | Send and receive iMessage, SMS, and RCS from application code via the Sendblue HTTP API — text, media, group messages, send styles, reactions, typing indicators |

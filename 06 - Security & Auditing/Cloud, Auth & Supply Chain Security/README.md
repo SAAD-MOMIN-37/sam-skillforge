@@ -4,7 +4,7 @@
 
 **06 - Security & Auditing**
 
-![Skills](https://img.shields.io/badge/Skills-87-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-93-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 access-review
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -75,9 +70,13 @@
 | [`azure-security-keyvault-keys-java`](./azure-security-keyvault-keys-java) | Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, performing encrypt/decrypt/sign/verify operat |
 | [`azure-security-keyvault-secrets-java`](./azure-security-keyvault-secrets-java) | Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, connection strings, or other sensitive co |
 | [`binwalk-extract`](./binwalk-extract) | Firmware image extraction with binwalk and firmware-mod-kit — recursive archive carving, squashfs/jffs2/ubifs mounting, entropy analysis to detect packed/encryp |
+| [`claude-code-templates-cc-skill-security-review`](./claude-code-templates-cc-skill-security-review) | Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provid |
+| [`claude-code-templates-secrets-management`](./claude-code-templates-secrets-management) | Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools. |
+| [`claude-code-templates-top-web-vulnerabilities`](./claude-code-templates-top-web-vulnerabilities) | This skill should be used when the user asks to "identify web application vulnerabilities", "explain common security flaws", "understand vulnerability categorie |
 | [`cloud-penetration-testing`](./cloud-penetration-testing) | Conduct comprehensive security assessments of cloud infrastructure across Microsoft Azure, Amazon Web Services (AWS), and Google Cloud Platform (GCP). |
 | [`container-hardening`](./container-hardening) | Secure Docker images and container runtime configurations. |
 | [`container-security-hardening`](./container-security-hardening) | > |
+| [`data-privacy-compliance`](./data-privacy-compliance) | Data privacy and regulatory compliance specialist for GDPR, CCPA, HIPAA, and international data protection laws. Use when implementing privacy controls, conduct |
 | [`defend-and-log`](./defend-and-log) | Audit IaC and backend code read-only for off-by-default cloud audit logs, defense gaps, and log spend across GCP, AWS, Azure, Cloudflare, and K8s. |
 | [`defi-yield-strategy-allocator`](./defi-yield-strategy-allocator) | Multi-vault automated yield strategy allocation register: APY benchmarks, impermanent loss risk tiers, and rebalancing triggers. |
 | [`disaster-recovery`](./disaster-recovery) | Plan service recovery after an outage. Set RTO and RPO targets, compare recovery strategies and prepare AWS cross-region failover runbooks and recovery drills. |
@@ -88,6 +87,7 @@
 | [`fedramp-compliance`](./fedramp-compliance) | Implement FedRAMP requirements for federal cloud services. Configure |
 | [`floo`](./floo) | Deploy and manage production web apps on Floo through its remote MCP server: hosting, Postgres, auth, scheduled jobs, storage, secrets, and logs. |
 | [`gcp-audit-logs`](./gcp-audit-logs) | Review Google Cloud Audit Logs, Data Access settings and export sinks. Use for Cloud Logging queries, BigQuery analysis and audit alerts in GCP. |
+| [`google-cloud-waf-security`](./google-cloud-waf-security) | Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify  |
 | [`hardcoded-creds`](./hardcoded-creds) | Systematic hunt for hardcoded credentials, API keys, certificates, and default passwords in extracted IoT firmware. Covers /etc/shadow and passwd parsing, busyb |
 | [`hashicorp-vault`](./hashicorp-vault) | Manage secrets and PKI with HashiCorp Vault. |
 | [`k8s-security-policies`](./k8s-security-policies) | Comprehensive guide for implementing NetworkPolicy, PodSecurityPolicy, RBAC, and Pod Security Standards in Kubernetes. |
@@ -106,6 +106,7 @@
 | [`secrets-vault-manager`](./secrets-vault-manager) | Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access. Generates config wi |
 | [`security-checklist`](./security-checklist) | Review a scoped architecture against evidence-based network, identity, data, secrets, dependency and incident-response controls. |
 | [`senior-secops`](./senior-secops) | Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PCI-DSS, HIPAA and GDPR checks. Use whenever  |
+| [`shift-brief`](./shift-brief) | Packages a local sub-task for a collaborator (usually someone who also works with an AI coding agent) as a self-contained bundle. Traces every file the task nee |
 | [`soloknuckle`](./soloknuckle) | Run Soloknuckle hygiene checks to find leaked secrets, risky code patterns, and missing quality gates in staged changes before push. |
 | [`supply-chain-security`](./supply-chain-security) | Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dependency provenance,  |
 | [`varlock-claude-skill`](./varlock-claude-skill) | Secure environment variable management ensuring secrets are never exposed in Claude sessions, terminals, logs, or git commits |

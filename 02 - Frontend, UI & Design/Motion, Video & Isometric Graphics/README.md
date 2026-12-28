@@ -4,7 +4,7 @@
 
 **02 - Frontend, UI & Design**
 
-![Skills](https://img.shields.io/badge/Skills-326-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-346-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,19 +13,15 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 60fps-animation
 ```
-
----
 
 | Skill | Description |
 |---|---|
 | [`60fps-animation`](./60fps-animation) | Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”. |
 | [`accessible-animation`](./accessible-animation) | Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”. |
+| [`activepieces-design`](./activepieces-design) | Design system for Activepieces (open-source AI automation platform, "open source replacement for Zapier"). Use whenever designing, mocking, or building UI for A |
 | [`add-expert`](./add-expert) | Add a new expert to the Remotion experts page |
 | [`add-new-package`](./add-new-package) | Add a new package to the Remotion monorepo, including package scaffolding, monorepo registration, documentation, build scripts, and release checklist updates. U |
 | [`add-sfx`](./add-sfx) | Add a new sound effect to @remotion/sfx |
@@ -139,6 +135,7 @@
 | [`antigravity-design-expert`](./antigravity-design-expert) | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and 3D CSS. |
 | [`apple-design`](./apple-design) | Apply Apple-inspired interface and motion principles to gestures, typography, depth, feedback, and accessibility on the web. |
 | [`ascii-animation`](./ascii-animation) | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”. |
+| [`auto-editor-effects`](./auto-editor-effects) | Apply actions and animations to sections of a video/audio with auto-editor — change speed, duck or fade volume, de-ess, zoom/Ken Burns, rotate/spin, draw boxes, |
 | [`banner-design`](./banner-design) | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Ac |
 | [`better-accessibility`](./better-accessibility) | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2. |
 | [`canvas-capture-extension`](./canvas-capture-extension) | Rebuild, install, and reload the private Remotion Canvas Capture unpacked Chrome extension. Use when the extension needs to be restored after a Codex worktree w |
@@ -150,6 +147,13 @@
 | [`chartquery-mcp`](./chartquery-mcp) | Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQuery's MCP server. Use |
 | [`checkout`](./checkout) | Checkout a requested branch or ref in the Remotion repo, rename the current task to the associated PR title when running in Codex, then install dependencies and |
 | [`cinematic-ui-ux`](./cinematic-ui-ux) | Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG 2.2 motion accessibi |
+| [`claude-code-templates-canvas-design`](./claude-code-templates-canvas-design) | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, d |
+| [`claude-code-templates-claude-d3js-skill`](./claude-code-templates-claude-d3js-skill) | Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations |
+| [`claude-code-templates-helm-chart-scaffolding`](./claude-code-templates-helm-chart-scaffolding) | Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deploying Kubernetes applications. |
+| [`claude-code-templates-json-canvas`](./claude-code-templates-json-canvas) | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps |
+| [`claude-code-templates-motion-canvas`](./claude-code-templates-motion-canvas) | Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic video creation using |
+| [`claude-code-templates-remotion`](./claude-code-templates-remotion) | Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions, and media handling |
+| [`claude-code-templates-remotion-best-practices`](./claude-code-templates-remotion-best-practices) | Best practices for Remotion - Video creation in React |
 | [`claude-d3js-skill`](./claude-d3js-skill) | This skill provides guidance for creating sophisticated, interactive data visualisations using d3.js. |
 | [`claude-motion-mcp`](./claude-motion-mcp) | Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP server before exporting 4K/1080p MP4 or VP |
 | [`color-motion`](./color-motion) | Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”. |
@@ -164,15 +168,21 @@
 | [`design`](./design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identit |
 | [`design-how-make-motion`](./design-how-make-motion) | Turn an approved product story into a short motion video with a timing sheet, review cuts and measured export checks. |
 | [`design-is`](./design-is) | Audit a design against Dieter Rams' ten "Good design is..." principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, |
+| [`design-motion`](./design-motion) | Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack) |
 | [`design-system`](./design-system) | Mechanical implementation invariants for frontend design: token architecture, typography hierarchy, loading order, FOUT prevention, chrome stability, motion tim |
 | [`design-taste-frontend`](./design-taste-frontend) | Use when building high-agency frontend interfaces with strict design taste, calibrated color, responsive layout, and motion rules. |
+| [`diagram`](./diagram) | Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack) |
 | [`diagram-animation`](./diagram-animation) | Use for diagram animation requests such as “animate this diagram”, “build a flowchart that reveals step by step”. |
+| [`diagrammer`](./diagrammer) | Render clean blueprint-style SVG diagrams from JSON specs. Use when users ask to draw, sketch, or diagram a request flow, neural net, transformer block, system  |
 | [`directions-lab`](./directions-lab) | Scaffold a directions lab that shows shipped UI (Today) beside 2-3 design directions, with surface tabs, theme and animation toggles and the V1 MVP hover motion |
 | [`diypets-creator`](./diypets-creator) | Create, rig and animate SVG desktop mascots through the DIYPets MCP server; use when a user wants a custom desktop pet. |
 | [`draw`](./draw) | Vector graphics and diagram creation, format conversion (ODG/SVG/PDF) with LibreOffice Draw. |
+| [`draw-io`](./draw-io) | draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS icon usage. |
 | [`emil-design-eng`](./emil-design-eng) | Use when designing or reviewing polished product UI with Emil Kowalski-inspired animation, interaction, and component craft guidance. |
 | [`emotional-arc-designer`](./emotional-arc-designer) | One sentence - what this skill does and when to invoke it |
 | [`epic-design`](./epic-design) | Use for any landing page, hero section or scroll-driven web design that should feel cinematic (parallax, scrollytelling, overlapping sections, text reveals, App |
+| [`excalidraw`](./excalidraw) | Use when working with *.excalidraw or *.excalidraw.json files, user mentions diagrams/flowcharts, or requests architecture visualization - delegates all Excalid |
+| [`excel-analysis`](./excel-analysis) | Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. Use when analyzing Excel files, spreadsheets, tabular data, or .xls |
 | [`experts`](./experts) | Maintain Remotion's experts directory and its generated assets. Use when adding, removing, or editing experts; changing experts data or portraits; rendering exp |
 | [`extract-taste`](./extract-taste) | Measure typography, color, spacing, and motion from permitted visual references and turn those patterns into an original editable canvas. |
 | [`figma`](./figma) | Import Figma assets, tokens, components and motion into editable HyperFrames videos with source and fidelity checks. |
@@ -235,6 +245,7 @@
 | [`motion-canvas`](./motion-canvas) | Plan generator-based Motion Canvas scenes and diagnose unexpected overlap or pauses. |
 | [`motion-doctrine`](./motion-doctrine) | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous came |
 | [`motion-graphics`](./motion-graphics) | > |
+| [`neuropixels-analysis`](./neuropixels-analysis) | Neuropixels neural recording analysis. Load SpikeGLX/OpenEphys data, preprocess, motion correction, Kilosort4 spike sorting, quality metrics, Allen/IBL curation |
 | [`no-pointer`](./no-pointer) | Apply Remotion Studio's pointerless interaction styling to clickable controls. Use when adding or revising Studio buttons or links that should use the default c |
 | [`obsidian-skills-json-canvas`](./obsidian-skills-json-canvas) | Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps |
 | [`offload-r2`](./offload-r2) | Upload Remotion repository media assets to the Cloudflare R2 bucket behind remotion.media, switch source code to hosted URLs, verify the public objects, and rem |
@@ -258,6 +269,8 @@
 | [`openmontage-threejs-textures`](./openmontage-threejs-textures) | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or  |
 | [`osterwalder-canvas-architect`](./osterwalder-canvas-architect) | Iterative consultant agent for building and validating logically consistent 9-block Business Model Canvases. |
 | [`page-transition-animation`](./page-transition-animation) | Use for page transition animation requests such as “animate page or route transitions”, “add a page transition or crossfade between views”. |
+| [`paper-2-web`](./paper-2-web) | This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation vid |
+| [`patentfig`](./patentfig) | Generate patent-office-compliant figures via the PatentFig AI API — patent line art from text (PNG or SVG), vectorize drawings to SVG/DXF/vector PDF, AI-upscale |
 | [`pose-library-design`](./pose-library-design) | Design reusable 2D character pose libraries, action cycles, and expression states for data-driven animation. |
 | [`pressplot`](./pressplot) | Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the zero-dependency PressPlot CLI, MCP server, or plugin. |
 | [`pro-motion`](./pro-motion) | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片 |
@@ -306,7 +319,9 @@
 | [`seecode`](./seecode) | Create animated, explorable editorial diagrams in 45 types (architecture, flowchart, sequence, state, ER, DB schema, UML class, swimlane, timeline, gantt, journ |
 | [`skills-canvas-design`](./skills-canvas-design) | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, d |
 | [`soundtrack`](./soundtrack) | Use for soundtrack requests such as “add music to the animation”, “make the music in code”. |
+| [`stable-baselines3`](./stable-baselines3) | Use this skill for reinforcement learning tasks including training RL agents (PPO, SAC, DQN, TD3, DDPG, A2C, etc.), creating custom Gym environments, implementi |
 | [`stageshow`](./stageshow) | Use when a user asks for a React product illustration, animated walkthrough, product demo, or cursor-led UI animation. Build from the reusable UI kit and verify |
+| [`star-history-chart`](./star-history-chart) | Add a self-hosted "Stargazers over time" chart to any GitHub repo's README. GitHub now restricts the stargazers endpoint to a repo's own admins/collaborators, s |
 | [`stitch-design-taste`](./stitch-design-taste) | Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules. |
 | [`studio-css-reset`](./studio-css-reset) | Style Remotion Studio UI inside `.css-reset` containers without relying on inherited reset properties. |
 | [`studio-diagnostics`](./studio-diagnostics) | Diagnose Remotion Studio playback stalls using buffering traces, resource counters, and WebMCP. Use when asked which layer caused buffering, to reveal a bufferi |

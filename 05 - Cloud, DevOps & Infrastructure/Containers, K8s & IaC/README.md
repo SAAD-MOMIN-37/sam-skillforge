@@ -4,7 +4,7 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-91-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-102-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 agentic-awesome-skills-argocd-gitops
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -67,6 +62,13 @@
 | [`azure-storage-blob-py`](./azure-storage-blob-py) | Azure Blob Storage SDK for Python. Use for uploading, downloading, listing blobs, managing containers, and blob lifecycle. |
 | [`azure-storage-blob-ts`](./azure-storage-blob-ts) | Azure Blob Storage JavaScript/TypeScript SDK (@azure/storage-blob) for blob operations. Use for uploading, downloading, listing, and managing blobs and containe |
 | [`boxfor-deploy`](./boxfor-deploy) | Deploy Python, Node.js, SQLite, Docker, or open-source web apps to a public HTTPS URL via boxfor.ai when the user needs live hosting without cloud account setup |
+| [`claude-code-templates-cloud-architect`](./claude-code-templates-cloud-architect) | Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and mod |
+| [`claude-code-templates-cloud-devops`](./claude-code-templates-cloud-devops) | Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development. |
+| [`claude-code-templates-docker-expert`](./claude-code-templates-docker-expert) | Docker containerization expert with deep knowledge of multi-stage builds, image optimization, container security, Docker Compose orchestration, and production d |
+| [`claude-code-templates-gcp-cloud-run`](./claude-code-templates-gcp-cloud-run) | Specialized skill for building production-ready serverless applications on GCP. Covers Cloud Run services (containerized), Cloud Run Functions (event-driven), c |
+| [`claude-code-templates-gitops-workflow`](./claude-code-templates-gitops-workflow) | Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments. |
+| [`claude-code-templates-kubernetes-architect`](./claude-code-templates-kubernetes-architect) | Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. |
+| [`claude-code-templates-senior-devops`](./claude-code-templates-senior-devops) | Comprehensive DevOps skill for CI/CD, infrastructure automation, containerization, and cloud platforms (AWS, GCP, Azure). Includes pipeline setup, infrastructur |
 | [`claude-red-offensive-cloud`](./claude-red-offensive-cloud) | Cloud security attack methodology covering AWS, Azure, and GCP. Includes credential harvesting (IMDS, ~/.aws, env vars, leaked CI secrets, instance roles), enum |
 | [`claude-red-offensive-k8s-attacks`](./claude-red-offensive-k8s-attacks) | Kubernetes cluster attack techniques covering the full attack lifecycle from initial foothold in a pod to cluster-wide compromise. Covers service account token  |
 | [`claude-skills-kubernetes-operator`](./claude-skills-kubernetes-operator) | Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs with crd_val |
@@ -77,8 +79,10 @@
 | [`cloudish`](./cloudish) | Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live URL, built server-side with no local Docker, with confirmatio |
 | [`decision-navigator`](./decision-navigator) | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. |
 | [`dep`](./dep) | Handles containerization, CI/CD pipelines, and deployment setup. |
+| [`deploy`](./deploy) | Deploy code to Railway using "railway up". Use when user wants to push code, says "railway up", "deploy", "ship", or "push". For initial setup or creating servi |
 | [`deployment-engineer`](./deployment-engineer) | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. |
 | [`devops-deploy`](./devops-deploy) | DevOps e deploy de aplicacoes — Docker, CI/CD com GitHub Actions, AWS Lambda, SAM, Terraform, infraestrutura como codigo e monitoramento. |
+| [`devops-iac-engineer`](./devops-iac-engineer) | Implements infrastructure as code using Terraform, Kubernetes, and cloud platforms. Designs scalable architectures, CI/CD pipelines, and observability solutions |
 | [`devops-pipeline-builder`](./devops-pipeline-builder) | Design and implement CI/CD pipelines, Docker configurations, deployment |
 | [`docker`](./docker) | >- |
 | [`docker-development`](./docker-development) | Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching, size and security with dockerfile_analyze |
@@ -87,6 +91,7 @@
 | [`docker-socket-mount`](./docker-socket-mount) | Docker / containerd socket mounted into a container → host RCE. Common in CI runners, GitOps controllers (ArgoCD, Flux), and 'Docker-in-Docker' setups. Single-c |
 | [`gcp-gke`](./gcp-gke) | Deploy and manage Google Kubernetes Engine clusters. Configure node pools, |
 | [`gcp-org-escalation`](./gcp-org-escalation) | GCP organization-level privilege escalation — cross-project pivoting, org policy bypass, service account impersonation chains, Terraform state secrets, and GKE  |
+| [`github-actions-creator`](./github-actions-creator) | Use when the user wants to create, generate, or set up a GitHub Actions workflow. Handles CI/CD pipelines, testing, deployment, linting, security scanning, rele |
 | [`gitops-workflow`](./gitops-workflow) | Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments. |
 | [`gpu-kubernetes-operations`](./gpu-kubernetes-operations) | Operate GPU-backed Kubernetes clusters for AI inference and training |
 | [`hunt-k8s`](./hunt-k8s) | Hunt Kubernetes & Docker |
@@ -109,6 +114,7 @@
 | [`offensive-cloud`](./offensive-cloud) | Cloud security attack methodology covering AWS, Azure, and GCP. Includes credential harvesting (IMDS, ~/.aws, env vars, leaked CI secrets, instance roles), enum |
 | [`offensive-k8s-attacks`](./offensive-k8s-attacks) | Kubernetes cluster attack techniques covering the full attack lifecycle from initial foothold in a pod to cluster-wide compromise. Covers service account token  |
 | [`offensive-windows-boundaries`](./offensive-windows-boundaries) | Windows security boundary taxonomy and attack surface enumeration: kernel/user boundary, sandbox boundaries (LPAC, AppContainer), COM/RPC boundaries, hypervisor |
+| [`pb-deploy`](./pb-deploy) | Production deployment for PocketBase. Use when deploying PocketBase to a server, setting up Docker, configuring systemd, reverse proxy (nginx/Caddy), TLS, SMTP, |
 | [`pixijs-rendering`](./pixijs-rendering) | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migr |
 | [`senior-devops`](./senior-devops) | Set up CI/CD pipelines, infrastructure as code, containers and deployments on AWS, GCP or Azure. Use whenever the user needs a build or deploy pipeline, Terrafo |
 | [`service-mesh`](./service-mesh) | Implement Istio and Linkerd service meshes. Configure mTLS, traffic management, |

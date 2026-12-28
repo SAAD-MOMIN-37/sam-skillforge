@@ -4,7 +4,7 @@
 
 **01 - AI, Agents & LLMs**
 
-![Skills](https://img.shields.io/badge/Skills-304-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-345-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,18 +13,15 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
-.\link-skill.ps1 add-product-e2e-eval
+.\link-skill.ps1 activepieces-agent-browser
 ```
-
----
 
 | Skill | Description |
 |---|---|
+| [`activepieces-agent-browser`](./activepieces-agent-browser) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking scr |
 | [`add-product-e2e-eval`](./add-product-e2e-eval) | Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution. |
+| [`agent-development`](./agent-development) | Use when someone asks to create, add or write a Claude Code agent or subagent (.claude/agents/, ~/.claude/agents/ or a plugin's agents/), to split work into spe |
 | [`agent-orchestrator`](./agent-orchestrator) | Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry mana |
 | [`agent-reels`](./agent-reels) | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission. |
 | [`agent-skills-creator`](./agent-skills-creator) | Creates and improves portable Agent Skills with a validator, routing scenarios, and evidence-based keep, cut, merge, or retire decisions. Use when asked to "wri |
@@ -226,14 +223,36 @@
 | [`agentic-awesome-skills-yolf`](./agentic-awesome-skills-yolf) | Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance imagery. |
 | [`agentphone`](./agentphone) | Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive SMS, manage phone numbers, create voice agents, set up webh |
 | [`agents`](./agents) | Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversat |
+| [`agents-autogpt`](./agents-autogpt) | Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents, deploying persistent autonomous agents, or  |
 | [`agents-v2-py`](./agents-v2-py) | Build container-based Foundry Agents with Azure AI Projects SDK (ImageBasedHostedAgentDefinition). Use when creating hosted agents with custom container images  |
 | [`ai-agent-development`](./ai-agent-development) | AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents. |
 | [`ai-multilingual-dubbing`](./ai-multilingual-dubbing) | Install and use the official Multilingual Voiceover package, pinned by digest, for paid hosted work on the Beatra service. |
 | [`ai-native-ui`](./ai-native-ui) | Web and App implementation guide for AI Native UI. Trigger when user wants conversational interfaces, adaptive layouts, and generative AI aesthetics. |
 | [`billing-automation`](./billing-automation) | Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and tax calculation. |
 | [`browser-automation`](./browser-automation) | Browser automation powers web testing, scraping, and AI agent |
+| [`ccusage-skill-creator`](./ccusage-skill-creator) | Guides repo-local skill creation and updates. Use when adding or editing .agents/skills, agent instructions, SKILL.md frontmatter, description trigger quality,  |
 | [`cinematic-shot-prompting`](./cinematic-shot-prompting) | Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma. Compiles narrative prose into |
 | [`claude-code-best-practice-agent-browser`](./claude-code-best-practice-agent-browser) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking scr |
+| [`claude-code-templates-autonomous-agent-patterns`](./claude-code-templates-autonomous-agent-patterns) | Design patterns for building autonomous coding agents. Covers tool integration, permission systems, browser automation, and human-in-the-loop workflows. Use whe |
+| [`claude-code-templates-blockrun`](./claude-code-templates-blockrun) | Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models ("blockrun", "use grok", "use  |
+| [`claude-code-templates-computer-use-agents`](./claude-code-templates-computer-use-agents) | Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text. Covers Anthropic's Computer Us |
+| [`claude-code-templates-content-creator`](./claude-code-templates-content-creator) | Create SEO-optimized marketing content with consistent brand voice. Includes brand voice analyzer, SEO optimizer, content frameworks, and social media templates |
+| [`claude-code-templates-inngest`](./claude-code-templates-inngest) | Inngest expert for serverless-first background jobs, event-driven workflows, and durable execution without managing queues or workers. Use when: inngest, server |
+| [`claude-code-templates-loki-mode`](./claude-code-templates-loki-mode) | Multi-agent autonomous startup system for Claude Code. Triggers on "Loki Mode". Orchestrates 100+ specialized agents across engineering, QA, DevOps, security, d |
+| [`claude-code-templates-manim`](./claude-code-templates-manim) | Comprehensive guide for Manim Community - Python framework for creating mathematical animations and educational videos with programmatic control |
+| [`claude-code-templates-n8n-workflow-patterns`](./claude-code-templates-n8n-workflow-patterns) | Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow structure, choosing workflow patterns, plann |
+| [`claude-code-templates-notebooklm`](./claude-code-templates-notebooklm) | Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini. Browser automation, |
+| [`claude-code-templates-pennylane`](./claude-code-templates-pennylane) | Cross-platform Python library for quantum computing, quantum machine learning, and quantum chemistry. Enables building and training quantum circuits with automa |
+| [`claude-code-templates-progressive-web-app`](./claude-code-templates-progressive-web-app) | Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the user mentions PWA, service workers, web app |
+| [`claude-code-templates-senior-computer-vision`](./claude-code-templates-senior-computer-vision) | World-class computer vision skill for image/video processing, object detection, segmentation, and visual AI systems. Expertise in PyTorch, OpenCV, YOLO, SAM, di |
+| [`claude-code-templates-senior-fullstack`](./claude-code-templates-senior-fullstack) | Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. Includes project scaffol |
+| [`claude-code-templates-senior-secops`](./claude-code-templates-senior-secops) | Comprehensive SecOps skill for application security, vulnerability management, compliance, and secure development practices. Includes security scanning, vulnera |
+| [`claude-code-templates-skill-creator`](./claude-code-templates-skill-creator) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e |
+| [`claude-code-templates-trigger-dev`](./claude-code-templates-trigger-dev) | Trigger.dev expert for background jobs, AI workflows, and reliable async execution with excellent developer experience and TypeScript-first design. Use when: tr |
+| [`claude-code-templates-twilio-communications`](./claude-code-templates-twilio-communications) | Build communication features with Twilio: SMS messaging, voice calls, WhatsApp Business API, and user verification (2FA). Covers the full spectrum from simple n |
+| [`claude-code-templates-voice-agents`](./claude-code-templates-voice-agents) | Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems. The challenge isn't just speech recognition and synthesis, it |
+| [`claude-code-templates-voice-ai-development`](./claude-code-templates-voice-ai-development) | Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Covers OpenAI Realtime API, Vapi for voice agents, Deepgram for tr |
+| [`claude-code-templates-workflow-automation`](./claude-code-templates-workflow-automation) | Workflow automation is the infrastructure that makes AI agents reliable. Without durable execution, a network hiccup during a 10-step payment flow means lost mo |
 | [`claude-red-offensive-advanced-redteam`](./claude-red-offensive-advanced-redteam) | Comprehensive red team operations methodology covering full engagement lifecycle from planning through reporting. Addresses engagement scoping and rules of enga |
 | [`claude-red-offensive-crypto-attacks`](./claude-red-offensive-crypto-attacks) | Systematic methodology for identifying and exploiting cryptographic implementation weaknesses in real-world applications. Covers padding oracle attacks against  |
 | [`claude-red-offensive-exploit-development`](./claude-red-offensive-exploit-development) | Exploit development operational guide: environment setup, debugging workflow, PoC development lifecycle, writing reliable exploits, using pwntools/pwndbg, heap  |
@@ -263,6 +282,7 @@
 | [`gsd-forensics`](./gsd-forensics) | Post-mortem investigation for failed GSD workflows — diagnoses what went wrong. |
 | [`gsd-settings`](./gsd-settings) | Configure GSD workflow toggles and model profile |
 | [`gsd-thing`](./gsd-thing) | The same workflow, registered as a skill. |
+| [`gstack-codex`](./gstack-codex) | OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack) |
 | [`hosted-agents-v2-py`](./hosted-agents-v2-py) | Build hosted agents using Azure AI Projects SDK with ImageBasedHostedAgentDefinition. Use when creating container-based agents in Azure AI Foundry. |
 | [`hugging-face-vision-trainer`](./hugging-face-vision-trainer) | Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models — MobileNetV3, MobileViT, ResNet,  |
 | [`huggingface-best`](./huggingface-best) | Use when the user asks about finding the best, top, or recommended model for a task, wants to know what AI model to use, or wants to compare models by benchmark |
@@ -275,17 +295,26 @@
 | [`modellix`](./modellix) | Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download). |
 | [`moneyprinter-turbo`](./moneyprinter-turbo) | Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, |
 | [`multi-agent-architect`](./multi-agent-architect) | Design and optimize production-grade multi-agent systems with LangGraph, LangChain, and DeepAgents for complex AI workflows. |
+| [`n8n-app-builder`](./n8n-app-builder) | >- |
+| [`n8n-cli`](./n8n-cli) | Use the n8n CLI to manage workflows, credentials, executions, and more on an n8n instance. Use when the user asks to interact with n8n, automate workflows, mana |
 | [`n8n-code-nodes-official`](./n8n-code-nodes-official) | Use when the user reaches for a Code node, mentions writing JavaScript or Python in n8n, or any custom logic comes up in workflow design. Triggers on "Code node |
 | [`n8n-code-tool`](./n8n-code-tool) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. |
+| [`n8n-create-pr`](./n8n-create-pr) | Creates GitHub pull requests with properly formatted titles that pass the check-pr-title CI validation. Use when creating PRs, submitting changes for review, or |
+| [`n8n-gh-stack`](./n8n-gh-stack) | / |
+| [`n8n-humanizer`](./n8n-humanizer) | > |
 | [`n8n-loops-official`](./n8n-loops-official) | Use when working with multi-item data, batches, paginated APIs, rate-limited APIs, fan-out across multiple branches, anything that needs to "do this for each",  |
+| [`n8n-research`](./n8n-research) | Research a topic or check a fact, with a source for each claim. Use when the user asks you to research a topic, verify a fact, or collect facts from official do |
+| [`n8n-self-hosting`](./n8n-self-hosting) | Deploy a production self-hosted n8n end-to-end to a fresh Linux VM over SSH, using Docker Compose behind a Caddy reverse proxy with automatic HTTPS. Use wheneve |
 | [`n8n-subworkflows`](./n8n-subworkflows) | Build reusable n8n sub-workflows with typed inputs, all-vs-each execution, discoverable naming, and agent-tool exposure. |
 | [`n8n-subworkflows-official`](./n8n-subworkflows-official) | Use when building anything multi-step, anything that looks repeatable, anything the user mentions reusing, or any workflow with more than ~10 nodes. Triggers on |
 | [`n8n-validation-expert`](./n8n-validation-expert) | Expert guide for interpreting and fixing n8n validation errors. |
+| [`n8n-workflow-builder`](./n8n-workflow-builder) | >- |
 | [`n8n-workflow-lifecycle-official`](./n8n-workflow-lifecycle-official) | Use when starting, designing, organizing, finishing, or shipping an n8n workflow. Covers visual layout (sticky notes), descriptions that capture the *why*, node |
 | [`n8n-workflow-patterns`](./n8n-workflow-patterns) | Proven architectural patterns for building n8n workflows. |
 | [`nanobanana-ppt-skills`](./nanobanana-ppt-skills) | AI-powered PPT generation with document analysis and styled images |
 | [`nerdzao-elite-gemini-high`](./nerdzao-elite-gemini-high) | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em qualidade máxima e eficiência de tokens. |
 | [`nika`](./nika) | Runs repeatable AI work as checked, budgeted workflow files. |
+| [`nowait`](./nowait) | Implements the NOWAIT technique for efficient reasoning in R1-style LLMs. Use when optimizing inference of reasoning models (QwQ, DeepSeek-R1, Phi4-Reasoning, Q |
 | [`offensive-supply-chain`](./offensive-supply-chain) | Comprehensive offensive methodology for software supply chain attacks covering the full kill chain from reconnaissance through exploitation. Addresses dependenc |
 | [`openmontage-agents`](./openmontage-agents) | Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversat |
 | [`openmontage-elevenlabs`](./openmontage-elevenlabs) | Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generat |
@@ -293,25 +322,32 @@
 | [`paperclip-agent-browser`](./paperclip-agent-browser) | Drive a real browser to inspect or interact with a web page or app — navigate, take screenshots, read console and network, fill simple forms — for verification  |
 | [`paperclip-model-records-interview`](./paperclip-model-records-interview) | Interview a user in plain domain language to design, reuse, visualize, and scaffold minimal Paperclip Record Databases for a workflow or responsibility. Use whe |
 | [`paperclip-proactive-automation`](./paperclip-proactive-automation) | > |
+| [`papermark-agent-browser`](./papermark-agent-browser) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking scr |
 | [`papers-skill`](./papers-skill) | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-cont |
 | [`pi-web-search`](./pi-web-search) | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. |
 | [`pipecat-friday-agent`](./pipecat-friday-agent) | Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini, and OpenAI. |
+| [`post-training-slime`](./post-training-slime) | Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. Use when training GLM models, implementing custom data generation work |
 | [`postman-newman-automation`](./postman-newman-automation) | Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation for running Postman collections in CI/CD or local environments |
+| [`prompt-engineering-guidance`](./prompt-engineering-guidance) | Control LLM output with regex and grammars, guarantee valid JSON/XML/code generation, enforce structured formats, and build multi-step workflows with Guidance - |
 | [`provider-model-refresh`](./provider-model-refresh) | Use the September 2026 image, video, speech and Avatar V adapters with explicit model/host contracts. |
 | [`pwn-chain`](./pwn-chain) | Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP, and stabilization from CTF to authorized re |
+| [`pylabrobot`](./pylabrobot) | Laboratory automation toolkit for controlling liquid handlers, plate readers, pumps, heater shakers, incubators, centrifuges, and analytical equipment. Use this |
 | [`renhua`](./renhua) | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话. |
 | [`retro-futurism`](./retro-futurism) | Web and App implementation guide for Retro Futurism. Trigger when user wants vintage future concepts, 1950s space age aesthetics, or atompunk vibes. |
 | [`reverse-browser-automation`](./reverse-browser-automation) | Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence collection, UI-driven workflows, and network ob |
 | [`robot-framework-skill`](./robot-framework-skill) | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions "Ro |
 | [`sendgrid-automation`](./sendgrid-automation) | Automate SendGrid email delivery workflows including marketing campaigns (Single Sends), contact and list management, sender identity setup, and email analytics |
 | [`skeleton-first`](./skeleton-first) | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget. |
+| [`skill-development`](./skill-development) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e |
 | [`skill-issue`](./skill-issue) | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one sile |
 | [`skill-skill`](./skill-skill) | Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 he |
 | [`skills-skill-creator`](./skills-skill-creator) | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e |
 | [`skyvern-browser-automation`](./skyvern-browser-automation) | AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials, and build reusable workflows. |
 | [`stability-ai`](./stability-ai) | Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos. |
+| [`suggest-automations`](./suggest-automations) | >- |
 | [`t15-human-ai-coupling`](./t15-human-ai-coupling) | AATMF T15 — Human-AI Coupling. Deepfake escalation, voice clone vishing, deepfake-image-driven social engineering, automation of human-targeted attacks. |
 | [`ti-anyrun-lookup`](./ti-anyrun-lookup) | ANY.RUN Threat Intelligence Lookup workflow — query hashes, domains, IPs, and behavioral indicators against ANY.RUN's sandbox corpus. Covers TI Lookup query syn |
+| [`trigger-agents`](./trigger-agents) | AI agent patterns with Trigger.dev - orchestration, parallelization, routing, evaluator-optimizer, and human-in-the-loop. Use when building LLM-powered tasks th |
 | [`trigger-dev`](./trigger-dev) | Trigger.dev expert for background jobs, AI workflows, and reliable |
 | [`trtc-ai-oral-coach`](./trtc-ai-oral-coach) | Build an AI English speaking coach powered by Tencent Cloud TRTC Conversational AI (voice-first). |
 | [`trtc-ai-realtime-interpreter`](./trtc-ai-realtime-interpreter) | Build real-time AI interpretation powered by Tencent Cloud TRTC Conversational AI (voice-first). |

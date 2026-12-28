@@ -4,7 +4,7 @@
 
 **02 - Frontend, UI & Design**
 
-![Skills](https://img.shields.io/badge/Skills-378-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-413-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [02 - Frontend, UI & Design](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 100-looks
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -192,6 +187,15 @@
 | [`cdk-patterns`](./cdk-patterns) | Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when designing reusable CDK stacks and L3 constru |
 | [`channels-queues-and-workflows`](./channels-queues-and-workflows) | Design and run Paperclip channel queues, inboxes, and multi-agent workflows with leases, assign, handoff, CAS labels, DAG deps, and human gates. |
 | [`city2graph`](./city2graph) | Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG. |
+| [`claude-code-templates-api-design-principles`](./claude-code-templates-api-design-principles) | Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers and stand the test of time. |
+| [`claude-code-templates-avalonia-layout-zafiro`](./claude-code-templates-avalonia-layout-zafiro) | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy. |
+| [`claude-code-templates-avalonia-zafiro-development`](./claude-code-templates-avalonia-zafiro-development) | Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit. |
+| [`claude-code-templates-database-design`](./claude-code-templates-database-design) | Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless databases. |
+| [`claude-code-templates-domain-driven-design`](./claude-code-templates-domain-driven-design) | Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns. |
+| [`claude-code-templates-figma`](./claude-code-templates-figma) | Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when |
+| [`claude-code-templates-theme-factory`](./claude-code-templates-theme-factory) | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fo |
+| [`claude-code-templates-ui-design-system`](./claude-code-templates-ui-design-system) | UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, and developer handof |
+| [`claude-code-templates-web-design-guidelines`](./claude-code-templates-web-design-guidelines) | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site  |
 | [`claude-skills-design-qa`](./claude-skills-design-qa) | Use when a UI screen, page or component is about to be called done, handed off or shipped, or when generated UI looks generic or half-finished. Gates the render |
 | [`claude-skills-design-system`](./claude-skills-design-system) | Use when setting up brand settings before the first markdown-to-HTML conversion, or changing them. Runs a 10-question onboarding with onboard.py (colors, fonts, |
 | [`code-showcase-core-components`](./code-showcase-core-components) | Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library. |
@@ -200,6 +204,7 @@
 | [`comfyui-gateway`](./comfyui-gateway) | REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rate limiting, and image delivery (URL + base64). |
 | [`compose-migration-preflight`](./compose-migration-preflight) | Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack. |
 | [`computer-vision-expert`](./computer-vision-expert) | SOTA Computer Vision Expert (2026). Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis. |
+| [`content-design`](./content-design) | > |
 | [`coo-advisor`](./coo-advisor) | Use for operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks. Tracks OKRs with okr_tracker.py and analyzes  |
 | [`core-components`](./core-components) | Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library. |
 | [`create-design-md`](./create-design-md) | Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence. |
@@ -226,6 +231,7 @@
 | [`decepticon-volt-typhoon`](./decepticon-volt-typhoon) | Volt Typhoon (Vanguard Panda, PRC) adversary-emulation playbook — edge-device initial access, living-off-the-land-only operations, NTDS/credential theft, long-d |
 | [`deed-page`](./deed-page) | Publish an HTML file or static folder to a permanent public https://<slug>.deed.page/ URL with one curl request. No account; the first publish returns a token f |
 | [`deployment-pipeline-design`](./deployment-pipeline-design) | Architecture patterns for multi-stage CI/CD pipelines with approval gates and deployment strategies. |
+| [`design-consultation`](./design-consultation) | Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack) |
 | [`design-critique`](./design-critique) | Give a structured product design critique — user job clarity, hierarchy, affordance, error states, accessibility, and consistency — focused on what to change, i |
 | [`design-guide`](./design-guide) | > |
 | [`design-how-build-design-system`](./design-how-build-design-system) | Extract semantic tokens and reusable components from an existing app, check behavior and visual parity, and validate one pilot flow. |
@@ -236,13 +242,17 @@
 | [`design-how-migrate-design-system`](./design-how-migrate-design-system) | Audit or replace legacy UI with an existing design system in bounded waves while preserving route behavior and rendering. |
 | [`design-how-token-mapping`](./design-how-token-mapping) | Produce a read-only mapping from hardcoded styling to semantic design tokens with exact, near, ambiguous and missing matches. |
 | [`design-how-ui-review`](./design-how-ui-review) | Review a rendered screen or flow and rank reproducible usability, accessibility and responsive defects with evidence. |
+| [`design-html`](./design-html) | Build a finished HTML page from a mockup, a plan or a description. Use for: build the design, code the mockup, make design real. (gstack) |
 | [`design-md`](./design-md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files |
 | [`design-orchestration`](./design-orchestration) | Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in the correct order. |
 | [`design-patterns`](./design-patterns) | Rust design patterns for RTK. Newtype, Builder, RAII, Trait Objects, State Machine. Applied to CLI filter modules. Use when designing new modules or refactoring |
 | [`design-qa`](./design-qa) | Use when a UI screen, page or component is about to be called done, handed off or shipped, or when generated UI looks generic or half-finished. Gates the render |
 | [`design-research-check`](./design-research-check) | Research real design references before redesigning a page that looks generic or AI-made, then build the chosen direction and check the render. |
+| [`design-shotgun`](./design-shotgun) | Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack) |
 | [`design-spatial`](./design-spatial) | Design — spatial composition |
 | [`design-spells`](./design-spells) | Curated micro-interactions and design details that add "magic" and personality to websites and apps. |
+| [`design-system-starter`](./design-system-starter) | Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures consistent, scalable |
+| [`design-taste`](./design-taste) | / |
 | [`design-theme-guide`](./design-theme-guide) | Design-token register: colour, typography, spacing and radius tokens with light and dark values, contrast ratio and WCAG level. Use for design system documentat |
 | [`design-token-alias-validation`](./design-token-alias-validation) | Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing target |
 | [`design-token-contrast`](./design-token-contrast) | Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for explicit pairs. |
@@ -260,8 +270,11 @@
 | [`evolution`](./evolution) | This skill enables makepad-skills to self-improve continuously during development. |
 | [`experiment-designer`](./experiment-designer) | Plan A/B tests and product experiments: hypotheses, sample size, priority, reading results. Use whenever the user asks if a test won, how long to run it or what |
 | [`favicon`](./favicon) | Generate favicons from a source image |
+| [`feature-design-assistant`](./feature-design-assistant) | Turn ideas into fully formed designs and specs through natural collaborative dialogue. Use when planning new features, designing architecture, or making signifi |
 | [`figma-automation`](./figma-automation) | Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current schemas. |
 | [`figma-designer`](./figma-designer) | Create structured Figma screens and libraries with ELAYA spacing, radius, semantic color variables, text styles, auto layout, and component states. |
+| [`figma-implement-design`](./figma-implement-design) | Translate Figma nodes into production-ready code with 1:1 visual fidelity using the Figma MCP workflow (design context, screenshots, assets, and project-convent |
+| [`figmamcp`](./figmamcp) | >- |
 | [`flat-design`](./flat-design) | Web and App implementation guide for the Flat Design style. Trigger when the user wants no shadows, simple shapes, and bold colors. |
 | [`flat-design-2`](./flat-design-2) | Web and App implementation guide for Flat Design 2.0 (Semi-Flat). Trigger when the user wants flat design with subtle shadows and improved usability. |
 | [`foliyo`](./foliyo) | Create or update a Foliyo proposal, report or client handover, publish approved HTML with access controls or check a shared page’s readership. |
@@ -272,6 +285,7 @@
 | [`gradient-design`](./gradient-design) | Web and App implementation guide for Gradient Design. Trigger when user wants heavy gradient usage, vibrant transitions, and modern energetic feels. |
 | [`greatpages-landing-page`](./greatpages-landing-page) | Creates, redesigns and publishes high-converting landing pages on GreatPages through its MCP server. Use for lead capture, sales, local business, event and laun |
 | [`grill-me`](./grill-me) | A relentless interview to sharpen a plan or design. |
+| [`gstack-openclaw-office-hours`](./gstack-openclaw-office-hours) | Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any c |
 | [`heading-analyzer`](./heading-analyzer) | Heading Analyzer. Use when working with HTML, Markdown or extracted headings. |
 | [`hig-components-content`](./hig-components-content) | Apple Human Interface Guidelines for content display components. |
 | [`hig-components-controls`](./hig-components-controls) | Check for .claude/apple-design-context.md before asking questions. Use existing context and only ask for information not already covered. |
@@ -321,21 +335,29 @@
 | [`makepad-splash`](./makepad-splash) | / |
 | [`makepad-widgets`](./makepad-widgets) | Version: makepad-widgets (dev branch) / Last Updated: 2026-01-19 > > Check for updates: https://crates.io/crates/makepad-widgets |
 | [`md-review`](./md-review) | Use when converting a markdown code review with diff blocks and severity callouts into a two-column HTML review. Parses diffs with diff_parser.py and annotation |
+| [`mechanistic-interpretability-saelens`](./mechanistic-interpretability-saelens) | Provides guidance for training and analyzing Sparse Autoencoders (SAEs) using SAELens to decompose neural network activations into interpretable features. Use w |
 | [`meta-tag-comparison-tool`](./meta-tag-comparison-tool) | Meta Tag Comparison Tool. Use when working with HTML or extracted metadata from two or more labeled pages. |
 | [`minimalism`](./minimalism) | Web and App implementation guide for the Minimalism design style. Trigger when the user wants simple layouts, lots of whitespace, few colors, and clear hierarch |
 | [`minimalist`](./minimalist) | Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib, native plat |
 | [`mobbin`](./mobbin) | Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design and code in shipped products. |
+| [`mui`](./mui) | Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-specific hooks. Use when working with MUI com |
+| [`n8n-ui-review`](./n8n-ui-review) | > |
 | [`observability-designer`](./observability-designer) | Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_o |
 | [`openmontage-media-use`](./openmontage-media-use) | Agent Media OS — resolve any media need (BGM, SFX, image, icon) into a frozen local file + ledger record. One verb (`resolve`) handles the full cascade — projec |
 | [`openmontage-web-design-guidelines`](./openmontage-web-design-guidelines) | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site  |
 | [`openshorts-local-clip-pipeline`](./openshorts-local-clip-pipeline) | Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, active face-tracking or split-scree |
 | [`organization-design`](./organization-design) | Org structure register: department, type, parent, head, location, approved against actual headcount, annual budget, cost centre code and establishment date. Use |
+| [`papermark-web-design-guidelines`](./papermark-web-design-guidelines) | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site  |
+| [`pathml`](./pathml) | Computational pathology toolkit for analyzing whole-slide images (WSI) and multiparametric imaging data. Use this skill when working with histopathology slides, |
+| [`plan-design-review`](./plan-design-review) | Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack) |
 | [`plc-program-design`](./plc-program-design) | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate accep |
 | [`post`](./post) | Make share-post image sets that look native: Xiaohongshu carousels, X images, covers, App Store poster layouts, real screenshots and faithful app-UI mocks. Use  |
 | [`poster-design-studio`](./poster-design-studio) | Install and use the official AI Poster Maker package, pinned by digest, for paid hosted work on the Beatra service. |
+| [`premium-web-design`](./premium-web-design) | > |
 | [`privacy-by-design`](./privacy-by-design) | Use when building apps that collect user data. Ensures privacy protections are built in from the start—data minimization, consent, encryption. |
 | [`product-research`](./product-research) | Use when planning or synthesizing user research: choosing the method, deciding how many participants, or turning coded notes into insights. Runs study_designer. |
 | [`project-development`](./project-development) | This skill covers the principles for identifying tasks suited to LLM processing, designing effective project architectures, and iterating rapidly using agent-as |
+| [`prototype-design`](./prototype-design) | Builds low-fidelity UX flow prototypes as a single self-contained HTML file in the n8n wireframe theme (handwritten font, monochrome, scenario pills). Use when  |
 | [`rayden-use`](./rayden-use) | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement |
 | [`rederive`](./rederive) | Teaches a codebase by making the user re-derive its design decisions from first principles through Socratic questions, instead of explaining the code. Works on  |
 | [`redesign-existing-projects`](./redesign-existing-projects) | Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites. |
@@ -344,6 +366,8 @@
 | [`roguelike`](./roguelike) | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of |
 | [`rpg`](./rpg) | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes)  |
 | [`sci-fi-interface`](./sci-fi-interface) | Web and App implementation guide for Sci-Fi Interface Design. Trigger when user wants HUDs, spacecraft dashboards, or tactical military readouts. |
+| [`scvi-tools`](./scvi-tools) | This skill should be used when working with single-cell omics data analysis using scvi-tools, including scRNA-seq, scATAC-seq, CITE-seq, spatial transcriptomics |
+| [`service`](./service) | Check service status, rename services, change service icons, link services, or create services with Docker images. For creating services with local code, prefer |
 | [`shifty`](./shifty) | Design Shifty object tweens that remain continuous when an interaction changes target midway. |
 | [`shot-composition`](./shot-composition) | Use for shot composition requests such as “compose a frame”, “set up a grid”. |
 | [`silicon-cafe`](./silicon-cafe) | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote. |
@@ -363,16 +387,21 @@
 | [`stitch-manage-design-system`](./stitch-manage-design-system) | >- |
 | [`stitch-ui-design`](./stitch-ui-design) | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create precise, actionable promp |
 | [`stitch-upload-to-stitch`](./stitch-upload-to-stitch) | >- |
+| [`studio-ui-patterns`](./studio-ui-patterns) | Design system UI patterns for Supabase Studio. Use when building or updating |
 | [`survey-generator`](./survey-generator) | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. |
 | [`survival-crafting`](./survival-crafting) | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. |
 | [`swiss-design`](./swiss-design) | Web and App implementation guide for Swiss Design (International Typographic Style). Trigger when user wants strict grid systems, strong typography, and clean,  |
+| [`task-execution-engine`](./task-execution-engine) | Execute implementation tasks from design documents using markdown checkboxes. Use when (1) implementing features from feature-design-assistant output, (2) resum |
 | [`theme-factory`](./theme-factory) | This skill provides a curated collection of professional font and color themes themes, each with carefully selected color palettes and font pairings. Once a the |
+| [`think-tank`](./think-tank) | Run a Virtual Think Tank — a structured multi-persona debate — before planning or making architectural/design/strategic decisions. Use this skill whenever the u |
 | [`threat-hunting`](./threat-hunting) | Blue-team threat hunting: detection engineering with Sigma/YARA, SIEM query design, and validation of incident detections against known technique patterns. |
 | [`tile-design`](./tile-design) | Web and App implementation guide for Tile Design. Trigger when user wants Microsoft Metro style, sharp square information units, and horizontal scrolling grids. |
 | [`tool-design`](./tool-design) | Build tools that agents can use effectively, including architectural reduction patterns. Use when creating new tools for agent systems, debugging tool-related f |
+| [`twenty-ui-design`](./twenty-ui-design) | Twenty's product UI rules. Use when building, changing or reviewing screens, components, styles or UI copy in twenty-front or twenty-ui. |
 | [`two-js`](./two-js) | Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback. |
 | [`typography-first`](./typography-first) | Web and App implementation guide for Typography First Design. Trigger when user wants text as the absolute main visual element, with minimal UI chroming. |
 | [`ui-a11y`](./ui-a11y) | Audit a component or page for accessibility issues and fix them |
+| [`ui-before-after`](./ui-before-after) | >- |
 | [`ui-component`](./ui-component) | Generate a new UI component following the StyleSeed design conventions |
 | [`ui-design`](./ui-design) | Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judgin |
 | [`ui-design-system`](./ui-design-system) | Use when building a design system: tokens, component docs, responsive scales or developer handoff. Generates tokens with design_token_generator.py. |
@@ -390,6 +419,7 @@
 | [`ui-update`](./ui-update) | Update StyleSeed engine in your project — analyzes what's outdated and updates safely |
 | [`ui-verification`](./ui-verification) | Runs scoped browser probes for focus, hit targets, overflow, themes, request failures, and performance attribution, with evidence linked to UI rule IDs, plus an |
 | [`ui-visual-validator`](./ui-visual-validator) | Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. |
+| [`ui-walkthrough`](./ui-walkthrough) | >- |
 | [`understand-figma`](./understand-figma) | Analyze a Figma file via the Figma REST API and generate an interactive design knowledge graph (pages, screens, components, component sets, instances, design to |
 | [`uxui-principles`](./uxui-principles) | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. |
 | [`voicestudio`](./voicestudio) | Generate local speech with saved or designed voices, transcribe audio, and automate dubbing or narration workflows through VoiceStudio's REST API or MCP server. |

@@ -4,7 +4,7 @@
 
 **05 - Cloud, DevOps & Infrastructure**
 
-![Skills](https://img.shields.io/badge/Skills-258-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-280-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [05 - Cloud, DevOps & Infrastructure](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 agent-framework-azure-ai-py
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -184,21 +179,32 @@
 | [`blue-green-deploy`](./blue-green-deploy) | Configure zero-downtime deployment strategies including blue-green, canary, |
 | [`c2-cobalt-strike`](./c2-cobalt-strike) | Cobalt Strike operations — Beacon deployment, Malleable C2 profile creation, listener setup, OPSEC-safe beacon configuration, process injection, and Arsenal kit |
 | [`ccc`](./ccc) | Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index. Use for 'search the codebase', 'find code |
+| [`claude-code-templates-azure-functions`](./claude-code-templates-azure-functions) | Expert patterns for Azure Functions development including isolated worker model, Durable Functions orchestration, cold start optimization, and production patter |
+| [`claude-code-templates-bash-linux`](./claude-code-templates-bash-linux) | Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems. |
+| [`claude-code-templates-powershell-windows`](./claude-code-templates-powershell-windows) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
+| [`claude-code-templates-vercel-deployment`](./claude-code-templates-vercel-deployment) | Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production. |
+| [`cloud-dev-environment`](./cloud-dev-environment) | Cursor Cloud VM setup and service startup instructions for local development |
 | [`cloud-iam-deep`](./cloud-iam-deep) | Cloud IAM red-team attack chain across AWS, Azure, GCP |
+| [`cloud-run-basics`](./cloud-run-basics) | Manages Cloud Run services, jobs, and worker pools. Use when you need to deploy applications responding to HTTP requests (services), run event-triggered or sche |
 | [`cloud-sync`](./cloud-sync) | Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says "set up cloud sync", "sync my memories", "cmem pro", "cloud backup", "sync status |
+| [`cloudflare-deploy`](./cloudflare-deploy) | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or se |
 | [`cloudflare-pages`](./cloudflare-pages) | Deploy static sites and full-stack apps on Cloudflare Pages with previews, |
 | [`cloudflare-r2`](./cloudflare-r2) | Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress |
 | [`cloudflare-workers`](./cloudflare-workers) | Build and deploy edge functions with Cloudflare Workers and Wrangler. |
 | [`cloudflare-workers-expert`](./cloudflare-workers-expert) | Expert in Cloudflare Workers and the Edge Computing ecosystem. Covers Wrangler, KV, D1, Durable Objects, and R2 storage. |
 | [`cmux`](./cmux) | Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows. |
 | [`cn-shorts-studio`](./cn-shorts-studio) | Render 9:16 Chinese editorial tech shorts with jieba-wasm 2-line captions, Viterbi DP sync, pinyin-pro polyphone guards, -14 LUFS ducked mixing, and Douyin safe |
+| [`command-development`](./command-development) | This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command", "define command arguments", "use command fr |
 | [`command-injection`](./command-injection) | Hunt OS command injection (CWE-78) — user input reaching shell, exec, or system calls. Covers argument-array bypasses, path confusion, and template-string injec |
+| [`component-review`](./component-review) | Review a Claude Code component (agent, command, skill, hook, MCP server config or setting) before sharing it or sending it to aitmpl.com. Use when the user asks |
 | [`computer-use-mini`](./computer-use-mini) | Drive a real signed-in Chrome browser, background desktop GUI, persistent PTY shells, and local files via the computer-use-mini (mini-mcpd) Streamable HTTP MCP  |
 | [`dashscope`](./dashscope) | DashScope (Alibaba Cloud Bailian / 阿里云百炼) integration — image generation (qwen-image-2.0-pro), text-to-speech (qwen3-tts-flash), and ASR with word-level timesta |
 | [`deploy-to-vercel`](./deploy-to-vercel) | Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this l |
 | [`devops-engineer`](./devops-engineer) | ../../../agents/personas/devops-engineer.md |
 | [`dns-management`](./dns-management) | Configure DNS zones and records. Manage Route53, Cloud DNS, and self-hosted |
 | [`dropthehassle-publish`](./dropthehassle-publish) | Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, hand over the claim link, verify it is live, never spend mon |
+| [`environment`](./environment) | Query, stage, and apply configuration changes for Railway environments. Use for ANY variable or env var operations, service configuration (source, build setting |
+| [`fastmcp-server`](./fastmcp-server) | Complete guide for building MCP servers with FastMCP 3.0 - tools, resources, authentication, providers, middleware, and deployment. Use when creating Python MCP |
 | [`fedora-hyprland-installer`](./fedora-hyprland-installer) | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). |
 | [`file-uploads`](./file-uploads) | Expert at handling file uploads and cloud storage. Covers S3, |
 | [`firewall-config`](./firewall-config) | Configure iptables, nftables, and cloud firewalls. Implement network |
@@ -207,6 +213,7 @@
 | [`gcp-compute`](./gcp-compute) | Manage Compute Engine instances and instance templates. Configure managed |
 | [`gcp-networking`](./gcp-networking) | Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and |
 | [`gcp-svc-account-impersonation`](./gcp-svc-account-impersonation) | GCP service account impersonation chain — IAM `roles/iam.serviceAccountTokenCreator`, `roles/iam.serviceAccountUser`, `actAs` on Cloud Functions / Cloud Run / C |
+| [`google-cloud-waf-reliability`](./google-cloud-waf-reliability) | Generates reliability-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework. Use to evaluate a workload, identify rel |
 | [`gpu-server-management`](./gpu-server-management) | Set up and manage NVIDIA GPU servers for AI workloads |
 | [`graceful-shutdown`](./graceful-shutdown) | Implement graceful shutdown for servers and workers: drain connections, finish in-flight work, release resources, and exit cleanly on SIGTERM/SIGINT. |
 | [`gsc-pap`](./gsc-pap) | Answer search questions from the user's own Search Console, GA4, Bing Webmaster and PageSpeed data through the hosted GSC PAP MCP server. |
@@ -227,6 +234,8 @@
 | [`message-link-rendering`](./message-link-rendering) | Diagnose why a hostname stays plain text or becomes an HTTP link in a message. Compare saved Markdown or HTML samples and renderer settings offline. |
 | [`mimikflow-hot-leads-rundown`](./mimikflow-hot-leads-rundown) | Morning sales brief from a MimikFlow account over its MCP server: hot leads and their dated signals, who to call, drafts to approve, replies waiting, meetings.  |
 | [`monorepo-navigator`](./monorepo-navigator) | Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move. Maps packages and the dependency gr |
+| [`move-my-stack-to-cloudflare`](./move-my-stack-to-cloudflare) | Audit a project's hosting, databases, storage and third-party services, write a migration plan to Cloudflare (Workers, D1, R2, KV, Durable Objects, Queues, Hype |
+| [`netlify-deploy`](./netlify-deploy) | Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including |
 | [`noaa-radar-satellite-fetching`](./noaa-radar-satellite-fetching) | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection. |
 | [`offensive-basic-exploitation`](./offensive-basic-exploitation) | Week 5 exploit development curriculum. Foundational exploitation techniques: controlling EIP/RIP, ROP chain construction, ret2libc, shellcode injection, heap sp |
 | [`offensive-shellcode`](./offensive-shellcode) |  |
@@ -240,23 +249,30 @@
 | [`powershell-process-argument-list`](./powershell-process-argument-list) | Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process arguments and verify spaces, empty values, and embedded quotes. |
 | [`powershell-whatif-child-process`](./powershell-whatif-child-process) | Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify preview and apply effects. |
 | [`powershell-windows`](./powershell-windows) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. |
+| [`projects`](./projects) | List, switch, and configure Railway projects. Use when user wants to list all projects, switch projects, rename a project, enable/disable PR deploys, make a pro |
+| [`qa-label`](./qa-label) | Label a PR as ready for QA so the QA server picks it up automatically |
 | [`rclone-cli`](./rclone-cli) | Rclone command-line cloud storage manager reference and usage guide. Use this skill whenever the user mentions rclone, or any task involving terminal-based clou |
 | [`render-automation`](./render-automation) | Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current schemas. |
+| [`render-deploy`](./render-deploy) | Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, h |
 | [`render-reel`](./render-reel) | Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts. |
 | [`reverse-proxy`](./reverse-proxy) | Configure nginx and Traefik as reverse proxies. Implement SSL termination |
 | [`self-hosted-runner-abuse`](./self-hosted-runner-abuse) | Self-hosted runner abuse — non-ephemeral runner persistence, fork-PR job execution on self-hosted, runner-label targeting, secret/token theft from runner env, l |
 | [`server-sent-events`](./server-sent-events) | Server-Sent Events (SSE / EventSource) exploitation — origin abuse for cross-site streaming exfil, prompt-injection via SSE messages into LLM clients, retry-aft |
+| [`setup-deploy`](./setup-deploy) | Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. (gstack) |
 | [`shellcheck-configuration`](./shellcheck-configuration) | Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring  |
 | [`sign-windows`](./sign-windows) | Check Azure Artifact Signing access before a Remotion release, troubleshoot Windows signing, or sign an approved compositor or Chromium build on the release Mac |
 | [`ssh-configuration`](./ssh-configuration) | Configure SSH servers and clients securely. Manage keys, tunnels, and |
 | [`ssrf`](./ssrf) | Hunt Server-Side Request Forgery (CWE-918) through taint analysis from user-controlled URLs to HTTP client sinks. Covers cloud metadata pivoting, DNS rebinding, |
 | [`state-machine`](./state-machine) | Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state. |
+| [`status`](./status) | Check current Railway project status for this directory. Use when user asks "railway status", "is it running", "what's deployed", "deployment status", or about  |
 | [`sybil-glm53-offload-setup`](./sybil-glm53-offload-setup) | Select, verify and benchmark a GLM-5.3-Flash EXL3 offload mode on a single supported Linux NVIDIA host. |
 | [`sync-lipsync`](./sync-lipsync) | Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for appro |
 | [`taasky`](./taasky) | Negotiate terms with another person or their agent through the hosted Taasky MCP server: meeting times, prices, dates. The human confirms every accept, reject o |
 | [`time-fetcher`](./time-fetcher) | Instructions for fetching current Dubai time via bash command |
 | [`tivrin-job-search`](./tivrin-job-search) | Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local resume against a selected job description. |
 | [`tmux`](./tmux) | Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation. |
+| [`turbo-scripts`](./turbo-scripts) | Conventions for package.json scripts and turbo.jsonc tasks in the monorepo. Use |
+| [`ubicloud`](./ubicloud) | Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack) |
 | [`understand-publish`](./understand-publish) | Publish the project's knowledge graph to Understand Anything Cloud to share it with a team or publicly |
 | [`unship`](./unship) | Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary code. |
 | [`upstash-qstash`](./upstash-qstash) | Upstash QStash expert for serverless message queues, scheduled |
@@ -265,6 +281,7 @@
 | [`vercel-ai-sdk-expert`](./vercel-ai-sdk-expert) | Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompletion), tool calling, and streaming UI components with React |
 | [`vercel-automation`](./vercel-automation) | Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Always search tools first for current schemas. |
 | [`vercel-composition-patterns`](./vercel-composition-patterns) | React composition patterns that scale. Use when refactoring components with |
+| [`vercel-deploy`](./vercel-deploy) | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this live", |
 | [`vercel-deployment`](./vercel-deployment) | Expert knowledge for deploying to Vercel with Next.js |
 | [`vercel-deployments`](./vercel-deployments) | Deploy frontend and full-stack apps on Vercel with previews, edge functions, |
 | [`vercel-vgpu`](./vercel-vgpu) | Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matched documentation. |

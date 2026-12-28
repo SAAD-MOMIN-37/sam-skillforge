@@ -4,7 +4,7 @@
 
 **06 - Security & Auditing**
 
-![Skills](https://img.shields.io/badge/Skills-592-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-637-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [06 - Security & Auditing](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 007
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -28,6 +23,8 @@
 | [`a11y-audit`](./a11y-audit) | Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast, compliance report, CI check) in React, Next.js, Vue, Angular, Svelte or HTML. Scans  |
 | [`academy-guide`](./academy-guide) | > |
 | [`access-lifecycle`](./access-lifecycle) | Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts, answering an audito |
+| [`accessibility`](./accessibility) | Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to "improve accessibility", "a11y audit", "WCAG compliance", "screen reader su |
+| [`accessibility-auditor`](./accessibility-auditor) | Web accessibility specialist for WCAG compliance, ARIA implementation, and inclusive design. Use when auditing websites for accessibility issues, implementing W |
 | [`accessibility-compliance-accessibility-audit`](./accessibility-compliance-accessibility-audit) | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibility. Conduct audits, identify barriers, an |
 | [`accesslint-audit`](./accesslint-audit) | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→ve |
 | [`accounting-audit-system-builder`](./accounting-audit-system-builder) | Routes an accounting or audit request to the right module skill, from software selection through monthly closing, asking only what is missing. Use for books of  |
@@ -263,19 +260,37 @@
 | [`backend-security-coder`](./backend-security-coder) | Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementatio |
 | [`bagit-declaration-encoding-audit`](./bagit-declaration-encoding-audit) | Check the two-line BagIt 1.0 declaration against a defined ASCII-compatible UTF-8 tag-file profile. |
 | [`benchmark`](./benchmark) | Benchmark mode marker — engagement objective is flag capture. Generic engagement rules apply unchanged. |
+| [`best-practices`](./best-practices) | Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply best practices", "security audit", "moderniz |
 | [`binary-analysis-patterns`](./binary-analysis-patterns) | Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, and reconstructing program logic. |
 | [`binary-diff`](./binary-diff) | Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, and propagate annotations after software updates using BinDif |
+| [`bleu`](./bleu) | Use this skill whenever a developer wants to turn an idea into a complete, production-ready, end-to-end system plan BEFORE writing any code. Trigger on 'plan th |
 | [`blog-refresher`](./blog-refresher) | Refresh and improve existing blog posts to outrank competitors using a 6-phase content audit and SERP gap analysis. Use when the user wants to update, refresh,  |
 | [`bootloader-uboot`](./bootloader-uboot) | U-Boot bootloader attack playbook — console interrupt to break the autoboot countdown, environment variable inspection and manipulation, bootargs override to sp |
 | [`boring-marketing-site-audit`](./boring-marketing-site-audit) | Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken links, metadata, page speed, and AI crawler |
 | [`brand`](./brand) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand co |
 | [`brooks-audit`](./brooks-audit) | Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on twelve classic engineering |
+| [`build-audit-logs`](./build-audit-logs) | >- |
 | [`busabase`](./busabase) | Use when managing Busabase workspace records, knowledge, apps, or skills through permission-aware ChangeRequests with auditable history. |
 | [`case-review`](./case-review) | Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-to-Finding-to-Path traceability, work-item coverage, timeline |
 | [`cc-skill-security-review`](./cc-skill-security-review) | This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implementing authentication or authorization, han |
+| [`ci-audit`](./ci-audit) | Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci speed, why is ci slow. (gstack) |
 | [`cis-benchmarks`](./cis-benchmarks) | Audit and remediate CIS benchmark violations. |
 | [`ciso-advisor`](./ciso-advisor) | Use for security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap, or board security reporting. Qu |
 | [`ciso-review`](./ciso-review) | Challenge a plan touching customer data, compliance or prod access. Use when asked or /c-level-agents:ciso-review. |
+| [`claude-code-templates-api-security-best-practices`](./claude-code-templates-api-security-best-practices) | Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities |
+| [`claude-code-templates-api-security-testing`](./claude-code-templates-api-security-testing) | API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input validation, and security best practices. |
+| [`claude-code-templates-gdpr-dsgvo-expert`](./claude-code-templates-gdpr-dsgvo-expert) | Senior GDPR/DSGVO expert and internal/external auditor for data protection compliance. Provides EU GDPR and German DSGVO expertise, privacy impact assessments,  |
+| [`claude-code-templates-information-security-manager-iso27001`](./claude-code-templates-information-security-manager-iso27001) | Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for HealthTech and MedTech companies. Provides ISMS implementation, c |
+| [`claude-code-templates-isms-audit-expert`](./claude-code-templates-isms-audit-expert) | Senior ISMS Audit Expert for internal and external information security management system auditing. Provides ISO 27001 audit expertise, security audit program m |
+| [`claude-code-templates-production-code-audit`](./claude-code-templates-production-code-audit) | Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transform it to production-grade, corporate-level |
+| [`claude-code-templates-qms-audit-expert`](./claude-code-templates-qms-audit-expert) | Senior QMS Audit Expert for internal and external quality management system auditing. Provides ISO 13485 audit expertise, audit program management, nonconformit |
+| [`claude-code-templates-sast-configuration`](./claude-code-templates-sast-configuration) | Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming l |
+| [`claude-code-templates-security-audit`](./claude-code-templates-security-audit) | Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerability scanning, and security hardening. |
+| [`claude-code-templates-senior-security`](./claude-code-templates-senior-security) | Comprehensive security engineering skill for application security, penetration testing, security architecture, and compliance auditing. Includes security assess |
+| [`claude-code-templates-seo-audit`](./claude-code-templates-seo-audit) | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking, |
+| [`claude-code-templates-shodan-reconnaissance`](./claude-code-templates-shodan-reconnaissance) | This skill should be used when the user asks to "search for exposed devices on the internet," "perform Shodan reconnaissance," "find vulnerable services using S |
+| [`claude-code-templates-threat-modeling-expert`](./claude-code-templates-threat-modeling-expert) | Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extrac |
+| [`claude-code-templates-wireshark-analysis`](./claude-code-templates-wireshark-analysis) | This skill should be used when the user asks to "analyze network traffic with Wireshark", "capture packets for troubleshooting", "filter PCAP files", "follow TC |
 | [`claude-seo-seo-audit`](./claude-seo-seo-audit) | Run a full-site SEO audit and return a scored, prioritized report. Use only for site-wide checks; use seo-page for one URL or seo-technical for a technical-only |
 | [`claude-settings-audit`](./claude-settings-audit) | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determinin |
 | [`claude-skills-seo-audit`](./claude-skills-seo-audit) | Find why a site is not ranking: technical SEO, on-page issues, meta tags, site health. Use whenever the user asks why a page is not on Google, why traffic dropp |
@@ -288,10 +303,12 @@
 | [`constant-time-analysis`](./constant-time-analysis) | Analyze cryptographic code to detect operations that leak secret data through execution timing variations. |
 | [`conversion-tracking`](./conversion-tracking) | When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: |
 | [`cookie-audit`](./cookie-audit) | Cookie-conditional sink discovery — bisect required cookies per sink, session-write timeline for race-condition challenges. |
+| [`cra-vulnerability-obligations`](./cra-vulnerability-obligations) | > |
 | [`cred-omega`](./cred-omega) | CISO operacional enterprise para gestao total de credenciais e segredos. |
 | [`credential-access`](./credential-access) | Credential extraction and capture — LSASS dumping, SAM/SECURITY hive extraction, DPAPI decryption, NTLM relay, Responder poisoning, password spraying, hash crac |
 | [`cross-chain-relayer-audit`](./cross-chain-relayer-audit) | Cross-chain relayer bridge audit register: message hash verifications, replay protection nonces, validator quorum, and withdrawal proofs. |
 | [`cross-platform-contract-propagation-audit`](./cross-platform-contract-propagation-audit) | Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, services, clients, analytics, and tests. |
+| [`curviate`](./curviate) | Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `curviate` binary, the retrieval-mode concept |
 | [`customs-trade-compliance`](./customs-trade-compliance) | Codified expertise for customs documentation, tariff classification, duty optimisation, restricted party screening, and regulatory compliance across multiple ju |
 | [`cyber-audit`](./cyber-audit) | Run read-only exposure checks for security advisories and write a structured local audit report. |
 | [`dark-caracal`](./dark-caracal) | Adversary-emulation profile for Dark Caracal (G0070), a Lebanese state-linked cyber-espionage and surveillance actor attributed to the General Directorate of Ge |
@@ -311,6 +328,7 @@
 | [`django-access-review`](./django-access-review) | django-access-review |
 | [`dnp3`](./dnp3) | DNP3 attack — TCP/20000 (or 19999 serial-over-TCP) outstation enumeration, binary input / analog input poll, control relay output block (CROB) actuation, unsoli |
 | [`doi-bibtex-retraction-audit`](./doi-bibtex-retraction-audit) | Verify academic DOIs, detect retracted papers, and audit BibTeX, LaTeX, Markdown, or Quarto citations against live Crossref and OpenAlex registries. |
+| [`doordash-order-ledger`](./doordash-order-ledger) | Accountability layer for agent-driven DoorDash ordering. Works with the doordash-audit-log hook (which appends every dd-cli invocation to an append-only audit l |
 | [`dotnet-malware`](./dotnet-malware) | .NET malware analysis — dnSpy/ILSpy decompilation, de-obfuscation (ConfuserEx, .NET Reactor, Babel, Crypto Obfuscator), behavioral analysis of managed assemblie |
 | [`doubt-driven-development`](./doubt-driven-development) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, when working in unfami |
 | [`dx-audit`](./dx-audit) | Audits libraries, CLIs, and SDKs using 38 rules for public contracts, package exports, piped output, errors, and configuration. Use when asked to "audit my CLI" |
@@ -354,6 +372,7 @@
 | [`geopackage-tile-matrix-set-extent-audit`](./geopackage-tile-matrix-set-extent-audit) | Recompute GeoPackage tile matrix extents from matrix dimensions, tile dimensions and projected pixel sizes. |
 | [`ghidra`](./ghidra) | Analyze an authorized binary through the active Ghidra runtime and verify navigation in the mirrored GUI. |
 | [`git-tree-path-portability-audit`](./git-tree-path-portability-audit) | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible. |
+| [`gke-basics`](./gke-basics) | Plans, creates, and configures production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopilot configuration. Covers networking, securi |
 | [`gltf-accessor-buffer-span-audit`](./gltf-accessor-buffer-span-audit) | Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and VEC elements. |
 | [`gltf-animation-sampler-timing-audit`](./gltf-animation-sampler-timing-audit) | Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLINE. |
 | [`gltf-glb-chunk-layout-audit`](./gltf-glb-chunk-layout-audit) | Verify a captured GLB 2 header and chunk boundaries before an asset is passed to a loader. |
@@ -376,6 +395,9 @@
 | [`gsd-ns-project`](./gsd-ns-project) | project lifecycle / milestones audits summary |
 | [`gsd-ns-review`](./gsd-ns-review) | quality gates / code review debug audit security eval ui |
 | [`gsd-validate-phase`](./gsd-validate-phase) | Retroactively audit and fill Nyquist validation gaps for a completed phase |
+| [`gstack`](./gstack) | Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack) |
+| [`gstack-gstack`](./gstack-gstack) | Install and use gstack in Capy and Claude Code. Load at session start to check this machine, and for gstack planning, code review, debugging, QA, design, securi |
+| [`gstack-test-audit`](./gstack-test-audit) | Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use for: audit the test suite. (gstack) |
 | [`gxp-validation-csa`](./gxp-validation-csa) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requir |
 | [`hardware-security`](./hardware-security) | Authorized hardware and embedded interface security research: UART/JTAG discovery, debug-pad triage, secure-boot overview, and offline firmware analysis. |
 | [`hipaa-compliance`](./hipaa-compliance) | Organize a HIPAA safeguard review for protected health information (PHI). Map administrative, physical and technical controls to evidence, track agreements and  |
@@ -439,11 +461,13 @@
 | [`mobile-security`](./mobile-security) | Mobile application security reconnaissance — APK/IPA analysis, permission enumeration, certificate validation, hardcoded secret detection, insecure storage iden |
 | [`mobile-security-coder`](./mobile-security-coder) | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. |
 | [`mock-hunter`](./mock-hunter) | Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoi |
+| [`move-code-quality`](./move-code-quality) | Analyzes Move language packages against the official Move Book Code Quality Checklist. Use this skill when reviewing Move code, checking Move 2024 Edition compl |
 | [`ms365-tenant-manager`](./ms365-tenant-manager) | Use for Microsoft 365 tenant administration (Entra ID users, Exchange Online, Teams, licenses, Conditional Access, compliance reports). Plans setup with tenant_ |
 | [`mt5-backtest-ecn-auditor`](./mt5-backtest-ecn-auditor) | Audit local MetaTrader 5 Strategy Tester HTML reports for zero-commission bias, ECN fee drag, martingale lot ratios, and Ex-Top-5 dependency. |
 | [`mustang-panda`](./mustang-panda) | Adversary-emulation profile for Mustang Panda (G0129 / Bronze President / Stately Taurus / RedDelta / TA416 / TEMP.Hex), a China-based state-sponsored cyber-esp |
 | [`n8n-binary-and-data`](./n8n-binary-and-data) | Handle n8n files and binary data across uploads, downloads, transforms, multimodal inputs, agent tools, and chat surfaces. |
 | [`n8n-binary-and-data-official`](./n8n-binary-and-data-official) | Use when handling files, images, attachments, or binary data in n8n, OR when an AI agent needs to take a user-uploaded file as tool input or return a generated  |
+| [`n8n-mcp-n8n-binary-and-data`](./n8n-mcp-n8n-binary-and-data) | Handle files and binary data in n8n correctly. Use when working with files, images, PDFs, attachments, uploads or downloads, base64, vision/multimodal input, or |
 | [`navigator`](./navigator) | > |
 | [`netcdf-cf-time-audit`](./netcdf-cf-time-audit) | Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, a |
 | [`network-101`](./network-101) | Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable hands-on practice with service enumeration, |
@@ -476,7 +500,9 @@
 | [`osint-recon-opsec`](./osint-recon-opsec) | Audit personal or organizational digital exposure from a handle, domain, contact detail, or file and verify OPSEC fixes for profiles, breaches, PDFs, and metada |
 | [`ot-ics`](./ot-ics) | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline. |
 | [`otc-fund-holding-period-check`](./otc-fund-holding-period-check) | Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access). |
+| [`otif-analysis`](./otif-analysis) | Audit delivery performance from order-level data - compute the OTIF metric ladder (tolerant to strict), find where lateness concentrates, and quantify the gap b |
 | [`outreachgenie-list-audit`](./outreachgenie-list-audit) | Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapsh |
+| [`owasp-security`](./owasp-security) | Comprehensive OWASP-aligned security guidance across six standards - Top 10 (2021) for web apps, ASVS 5.0, MASVS v2.1.0 for mobile, API Security Top 10 (2023),  |
 | [`packer-unpacking`](./packer-unpacking) | Identify and unpack common binary packers — UPX, ASPack, Themida, VMProtect, MPRESS, PECompact, Enigma. |
 | [`paper-research`](./paper-research) | Zero-dependency academic literature review, novelty checking, BibTeX/RIS/CSV/PRISMA 2020 export, and mechanical draft citation auditing. |
 | [`paperclip-test-audit`](./paperclip-test-audit) | > |
@@ -488,6 +514,7 @@
 | [`pci-dss-compliance`](./pci-dss-compliance) | Prepare a PCI DSS assessment of a cardholder data environment. Scope payment flows and review segmentation, encryption, monitoring and supporting evidence with  |
 | [`pdf-redaction-audit`](./pdf-redaction-audit) | Audit PDFs offline for fake black-box redactions leaking live text, residual DocInfo/XMP metadata, hidden annotations, and incremental-save history before shari |
 | [`penetration-testing`](./penetration-testing) | Perform basic penetration testing and security assessments. |
+| [`penpot-security-and-hardening`](./penpot-security-and-hardening) | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that a |
 | [`performance-audit-static`](./performance-audit-static) | Only when a performance audit is asked for (ship-check asks by name; a release proposes, never runs it): static audit of N+1 queries, over-fetching, indexes, ca |
 | [`plugin-audit`](./plugin-audit) | ../../../commands/plugin-audit.md |
 | [`policy-library`](./policy-library) | Policy register: name, version, category, owner and approver, applies to, compliance framework, acknowledgement requirement, effective date and next review. Use |
@@ -511,17 +538,22 @@
 | [`reanimate`](./reanimate) | Clone a section, widget, page or animation from any reference (a live website URL, a screen recording, an mp4/mov/webm, a gif, a Lottie file, a prototype export |
 | [`recon-tool-integration`](./recon-tool-integration) | > |
 | [`red-green-proof`](./red-green-proof) | Turns a suspected bug into a proven one. Verify the cause against reality before claiming it, write a test that FAILS on the current code, apply the fix, watch  |
+| [`regulatory-threat-model`](./regulatory-threat-model) | > |
 | [`remote-work-tracker`](./remote-work-tracker) | Remote work register: employee, location, week start, HQ versus remote days, core-hours compliance and manager approval. Use for hybrid work tracking. |
+| [`research-grants`](./research-grants) | Write competitive research proposals for NSF, NIH, DOE, and DARPA. Agency-specific formatting, review criteria, budget preparation, broader impacts, significanc |
 | [`reverse-engineer`](./reverse-engineer) | Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern |
 | [`reverse-engineer-marketing`](./reverse-engineer-marketing) | When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic  |
 | [`reverse-engineering`](./reverse-engineering) | General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, Unicorn, and Qiling workflows across languag |
 | [`reverser`](./reverser) | Root pointer for the binary reversing lane. Covers triage, Radare2 fallback, string extraction, packer unpacking, virtualized protectors, symbol risk, ROP, Ghid |
 | [`rootkit-analysis`](./rootkit-analysis) | Rootkit detection and analysis — UEFI rootkits, kernel-level rootkits, bootkits, DKOM techniques, SSDT/IDT/IRP hooking, hypervisor rootkits, and firmware implan |
+| [`run-benchmark`](./run-benchmark) | Run the app-builder benchmark (benchmarks/app-builder) for one or more models — build the three apps through headless Dyad against neon-sim and the recording pr |
+| [`rust-binary-size`](./rust-binary-size) | Guides Rust binary size reduction for ccusage. Use when changing the rust/Cargo.toml release profile, dependency features, native packaging size, or investigati |
 | [`s3-multipart-checksum-audit`](./s3-multipart-checksum-audit) | Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests. |
 | [`s3-multipart-completion-manifest-audit`](./s3-multipart-completion-manifest-audit) | Compare one saved S3 multipart completion manifest against acknowledged part numbers, latest ETags and minimum nonfinal part sizes. |
 | [`saas-multi-tenant`](./saas-multi-tenant) | Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patter |
 | [`saas-security-posture`](./saas-security-posture) | Audit and harden your SaaS tool stack |
 | [`saascity-launch-audit`](./saascity-launch-audit) | Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlin |
+| [`safety-stock-review`](./safety-stock-review) | Size or audit safety stock with assumption checks - the z*sigma*sqrt(LT) formula plus an empirical stress test of what it actually delivers (cycle service vs fi |
 | [`saml`](./saml) | SAML 2.0 attacks — XSW (XML Signature Wrapping) variants 1-8, comment injection, signature stripping, assertion forgery, IdP metadata abuse. |
 | [`sast-configuration`](./sast-configuration) | Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming l |
 | [`sast-scanning`](./sast-scanning) | Perform static application security testing with tools like Semgrep, |
@@ -533,12 +565,15 @@
 | [`security-audit-static`](./security-audit-static) | Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented |
 | [`security-auditor`](./security-auditor) | Expert security auditor specializing in DevSecOps, comprehensive cybersecurity, and compliance frameworks. |
 | [`security-automation`](./security-automation) | Automate security workflows and remediation. Build security pipelines, |
+| [`security-best-practices`](./security-best-practices) | Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best pr |
 | [`security-bluebook-builder`](./security-bluebook-builder) | Build a minimal but real security policy for sensitive apps. The output is a single, coherent Blue Book document using MUST/SHOULD/CAN language, with explicit a |
 | [`security-guardian`](./security-guardian) | CLI security expert for RTK - command injection, shell escaping, hook security |
+| [`security-ownership-map`](./security-ownership-map) | Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code ownership, and export CSV/JSON for graph |
 | [`security-requirement-extraction`](./security-requirement-extraction) | Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, |
 | [`security-scanning-security-dependencies`](./security-scanning-security-dependencies) | You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain security. Scan project dependencies across multip |
 | [`security-scanning-security-hardening`](./security-scanning-security-hardening) | Coordinate multi-layer security scanning and hardening across application, infrastructure, and compliance controls. |
 | [`security-scanning-security-sast`](./security-scanning-security-sast) | Static Application Security Testing (SAST) for code vulnerability |
+| [`security-threat-model`](./security-threat-model) | Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown |
 | [`semgrep-rule-creator`](./semgrep-rule-creator) | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static a |
 | [`semgrep-rule-variant-creator`](./semgrep-rule-variant-creator) | Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule and target languages  |
 | [`senior-security`](./senior-security) | Check if a design or code is secure: STRIDE threat model, DREAD risk scores, leaked secret scan. Use whenever the user asks what could be attacked, how risky a  |
@@ -571,6 +606,7 @@
 | [`stellar-asset-clawback-compliance`](./stellar-asset-clawback-compliance) | Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, and regulatory audit trail. |
 | [`stride-analysis-patterns`](./stride-analysis-patterns) | Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security docum |
 | [`swiftui-performance-audit`](./swiftui-performance-audit) | Audit SwiftUI performance issues from code review and profiling evidence. |
+| [`technical-debt-auditor`](./technical-debt-auditor) | > |
 | [`terraform-provider-lock-platform-audit`](./terraform-provider-lock-platform-audit) | Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums an |
 | [`test-audit`](./test-audit) | Prunes low-value tests across a whole suite to a measured target while holding coverage. Use when asked to "remove useless tests", "prune the test suite", "we h |
 | [`threat-mitigation-mapping`](./threat-mitigation-mapping) | Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, creating remediation plans, or validating c |
@@ -580,6 +616,9 @@
 | [`top-web-vulnerabilities`](./top-web-vulnerabilities) | Provide a comprehensive, structured reference for the 100 most critical web application vulnerabilities organized by category. This skill enables systematic vul |
 | [`tradecraft-library`](./tradecraft-library) | > |
 | [`traffic-capture`](./traffic-capture) | > |
+| [`triage-dependabot-alerts`](./triage-dependabot-alerts) | Triage Dependabot dependency vulnerability alerts for the Activepieces repo — pull open alerts, dedupe to distinct (package, advisory), confirm the vulnerable p |
+| [`triage-security-advisories`](./triage-security-advisories) | Triage the GitHub privately-reported vulnerability backlog for Activepieces — pull repository security advisories from the Security tab, scope-check against SEC |
+| [`trigger-cost-savings`](./trigger-cost-savings) | Analyze Trigger.dev tasks, schedules, and runs for cost optimization opportunities. Use when asked to reduce spend, optimize costs, audit usage, right-size mach |
 | [`typography-audit`](./typography-audit) | Audits font loading, type scales, measure, spacing, OpenType, and rendered punctuation with 78 scoped rules. Use when asked to "audit typography", "fix the font |
 | [`unslop-ui-audit`](./unslop-ui-audit) | Use the Unslop UI design linter for static frontend diagnostics, contrast checks, and reviewing design presets. |
 | [`usage-engineer`](./usage-engineer) | Cut wasted tokens in coding-agent sessions: compact long logs, stop identical retries, check stale project maps, and audit local Codex/OpenCode usage. |
@@ -595,6 +634,7 @@
 | [`vulnerability-scanning`](./vulnerability-scanning) | Scan systems and dependencies for CVEs and security vulnerabilities. |
 | [`watch-igaming`](./watch-igaming) | Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, compariso |
 | [`wcag-audit-patterns`](./wcag-audit-patterns) | Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies. |
+| [`web-quality-audit`](./web-quality-audit) | Comprehensive web quality audit covering performance, accessibility, SEO, and best practices. Use when asked to "audit my site", "review web quality", "run ligh |
 | [`web-recon`](./web-recon) | Web application enumeration hub — directory/file fuzzing, vhost discovery, API enumeration, CMS scanning, WAF detection, auth surface mapping, cookie audit. |
 | [`web3-audit`](./web3-audit) | Smart contract security audit |
 | [`weekly-review`](./weekly-review) | Use when someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get their system back to trusted, restart a lapsed revi |

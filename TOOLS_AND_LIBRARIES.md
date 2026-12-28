@@ -92,3 +92,42 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 |---|---|
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate HD short videos from a topic or keyword with an automated AI workflow. |
 
+## AI Builders, MCPs & Design Systems
+
+| Repository | Description |
+|---|---|
+| [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Drop in a screenshot and convert it to clean HTML/Tailwind/React/Vue code. |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Collection of DESIGN.md files for popular brand design systems. |
+| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | Open-source AI-first visual design and code editor for React. |
+| [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) | Prompt, run, edit, and deploy full-stack web apps using any LLM. |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Official Playwright MCP server for browser automation. |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Curated collection of resources for Claude Code. |
+| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | All-in-one private AI desktop & RAG application. |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. |
+| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | Open-source implementation of NotebookLM. |
+| [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Powerful modular diffusion model GUI, API, and node-graph backend. |
+
+## Self-Hosted SaaS, Automation & Media Apps
+
+| Repository | Description |
+|---|---|
+| [nocodb/nocodb](https://github.com/nocodb/nocodb) | Open-source Airtable alternative. |
+| [penpot/penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform. |
+| [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Virtual whiteboard for hand-drawn style diagrams. |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Agentic social media scheduling tool. |
+| [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Website change detection, monitoring, and alerts. |
+| [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | Offline audio transcription and translation powered by Whisper. |
+| [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | Lossless video and audio editor. |
+| [upscayl/upscayl](https://github.com/upscayl/upscayl) | Free open-source AI image upscaler. |
+| [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | Open-source video transcoder. |
+| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | Free open-source software for live streaming and screen recording. |
+| [docusealco/docuseal](https://github.com/docusealco/docuseal) | Open-source DocuSign alternative for digital documents. |
+| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | Privacy-first AI meeting note taker. |
+| [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments) | Self-hosted appointment scheduler. |
+| [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | Open-source invoicing, quotes, and time-tracking app. |
+| [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | Open-source live-chat and omni-channel support desk. |
+| [knadh/listmonk](https://github.com/knadh/listmonk) | Self-hosted newsletter and mailing list manager. |
+| [heyform/heyform](https://github.com/heyform/heyform) | Open-source form builder. |
+| [umami-software/umami](https://github.com/umami-software/umami) | Privacy-first web and product analytics platform. |
+| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Open-source document management system. |
+

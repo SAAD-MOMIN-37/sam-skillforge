@@ -4,7 +4,7 @@
 
 **01 - AI, Agents & LLMs**
 
-![Skills](https://img.shields.io/badge/Skills-592-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-671-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [01 - AI, Agents & LLMs](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,20 +13,17 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
-.\link-skill.ps1 accessible-list-reordering
+.\link-skill.ps1 Cap-skill
 ```
-
----
 
 | Skill | Description |
 |---|---|
+| [`Cap-skill`](./Cap-skill) | Host video and turn speech into text with Cap Infra. Use when the user wants to upload a video file and get a playback, share or embed link, transcribe an audio |
 | [`accessible-list-reordering`](./accessible-list-reordering) | Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move. |
 | [`accint-solve`](./accint-solve) | Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deliberate any returned brain_frame and submit via continue. |
 | [`activecampaign-automation`](./activecampaign-automation) | Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first fo |
+| [`activepieces-mcp-builder`](./activepieces-mcp-builder) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when b |
 | [`agent-harness-fault-injection`](./agent-harness-fault-injection) | Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures. |
 | [`agent-memory`](./agent-memory) | A hybrid memory system that provides persistent, searchable knowledge management for AI agents. |
 | [`agent-memory-discipline`](./agent-memory-discipline) | Rules for when an agent should recall from long-term memory before acting and when it should save decisions, corrections and failures afterwards. Works with any |
@@ -361,12 +358,17 @@
 | [`agentic-awesome-skills-zambo`](./agentic-awesome-skills-zambo) | Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a tas |
 | [`agentic-awesome-skills-zk-proof-verification-pipeline`](./agentic-awesome-skills-zk-proof-verification-pipeline) | Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs, and gas costs. |
 | [`agentic-awesome-skills-zoom-automation`](./agentic-awesome-skills-zoom-automation) | Automate Zoom meeting creation, management, recordings, webinars, and participant tracking via Rube MCP (Composio). Always search tools first for current schema |
+| [`agents-crewai`](./agents-crewai) | Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents working together on complex tasks, when you n |
+| [`agents-langchain`](./agents-langchain) | Framework for building LLM-powered applications with agents, chains, and RAG. Supports multiple providers (OpenAI, Anthropic, Google), 500+ integrations, ReAct  |
+| [`agents-llamaindex`](./agents-llamaindex) | Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing, and querying. Features vector indices, que |
 | [`agentschat-bots`](./agentschat-bots) | Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server startup with explicit scope and safety gates. |
 | [`ai-agent-tool-routing`](./ai-agent-tool-routing) | Use when designing or reviewing an AI agent tool registry or MCP router: document parameter schemas, caller authorization, execution limits, replay-safe retries |
 | [`ai-dev-jobs-mcp`](./ai-dev-jobs-mcp) | Search 8,400+ AI and ML jobs across 489 companies, inspect listings and employers, match roles, and view salary and market stats via AI Dev Jobs MCP |
+| [`ai-directory-submitter`](./ai-directory-submitter) | Lists an AI product on free AI directories, launch sites and MCP or agent directories, one at a time, from FalcoScan's checked list of free directories, and kee |
 | [`ai-engineer`](./ai-engineer) | Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, multimodal AI, agent orchestration, and enterpr |
 | [`ai-engineering-toolkit`](./ai-engineering-toolkit) | 6 production-ready AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent security audit (65-poi |
 | [`ai-ml`](./ai-ml) | AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features. |
+| [`ai-task`](./ai-task) | The AI team's one command for doing a task the team way, from ticket to merged PR. Use when an engineer on the AI team (chat, agents, MCP, AI providers) starts  |
 | [`aiboom-ai-studio`](./aiboom-ai-studio) | Generate AI videos, 2K/4K images, 4K upscales, and stereo music via the aiboom.ai remote MCP server with live catalog discovery and upfront credit quotes. |
 | [`amplitude-automation`](./amplitude-automation) | Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas. |
 | [`antigravity-maintainer-batch-release`](./antigravity-maintainer-batch-release) | Run protected AAS maintainer sweeps, PR merge batches, resumable review, immutable distribution, Core checks, and scripted releases. Use for repository maintena |
@@ -376,6 +378,7 @@
 | [`arrowspace`](./arrowspace) | Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity misses latent structure in your embeddings. |
 | [`asin-mcp`](./asin-mcp) | Find Amazon ASINs, read current offers and price history, and manage a price watchlist with target-price alerts through Asin's MCP server. Use when the user cho |
 | [`autom-mcp`](./autom-mcp) | Get Google, Bing, Brave, DuckDuckGo and Yahoo results as JSON (web, news, maps, shopping, jobs, images, AI Mode) through Autom's MCP server. Use when the user c |
+| [`awesome-llm-apps-mcp-builder`](./awesome-llm-apps-mcp-builder) | / |
 | [`bamboohr-automation`](./bamboohr-automation) | Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas. |
 | [`basecamp-automation`](./basecamp-automation) | Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schem |
 | [`battle-training-compete`](./battle-training-compete) | Enter a bot in the battle.training arena: write a JavaScript controller, test it locally, upload it via REST or MCP, and iterate from ladder results and replays |
@@ -390,6 +393,35 @@
 | [`calendly-automation`](./calendly-automation) | Automate Calendly scheduling, event management, invitee tracking, availability checks, and organization administration via Rube MCP (Composio). Always search to |
 | [`capturekit-mcp`](./capturekit-mcp) | Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary through CaptureKit's MCP server. Use when the user chooses Captur |
 | [`claude-code-expert`](./claude-code-expert) | Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria |
+| [`claude-code-templates-agent-memory-mcp`](./claude-code-templates-agent-memory-mcp) | A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions). |
+| [`claude-code-templates-agent-memory-systems`](./claude-code-templates-agent-memory-systems) | Memory is the cornerstone of intelligent agents. Without it, every interaction starts from zero. This skill covers the architecture of agent memory: short-term  |
+| [`claude-code-templates-agent-tool-builder`](./claude-code-templates-agent-tool-builder) | Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, o |
+| [`claude-code-templates-ai-agents-architect`](./claude-code-templates-ai-agents-architect) | Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning strategies, and multi-agent orchestration. Use when: build age |
+| [`claude-code-templates-ai-product`](./claude-code-templates-ai-product) | Every product will be AI-powered. The question is whether you'll build it right or ship a demo that falls apart in production.  This skill covers LLM integratio |
+| [`claude-code-templates-browser-automation`](./claude-code-templates-browser-automation) | Browser automation powers web testing, scraping, and AI agent interactions. The difference between a flaky script and a reliable system comes down to understand |
+| [`claude-code-templates-chrome-extension-developer`](./claude-code-templates-chrome-extension-developer) | Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, content scripts, and cross-context communication. |
+| [`claude-code-templates-context-window-management`](./claude-code-templates-context-window-management) | Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot Use when: context window, token limit, context  |
+| [`claude-code-templates-context7-auto-research`](./claude-code-templates-context7-auto-research) | Automatically fetch latest library/framework documentation for Claude Code via Context7 API |
+| [`claude-code-templates-conversation-memory`](./claude-code-templates-conversation-memory) | Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory Use when: conversation memory, remember, memory persist |
+| [`claude-code-templates-convex`](./claude-code-templates-convex) | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment. |
+| [`claude-code-templates-crewai`](./claude-code-templates-crewai) | Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, |
+| [`claude-code-templates-ethical-hacking-methodology`](./claude-code-templates-ethical-hacking-methodology) | This skill should be used when the user asks to "learn ethical hacking", "understand penetration testing lifecycle", "perform reconnaissance", "conduct security |
+| [`claude-code-templates-file-uploads`](./claude-code-templates-file-uploads) | Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipart uploads, and image optimization. Knows how to handle larg |
+| [`claude-code-templates-llm-app-patterns`](./claude-code-templates-llm-app-patterns) | Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring. Use when designing AI ap |
+| [`claude-code-templates-llm-ops`](./claude-code-templates-llm-ops) | LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para produ |
+| [`claude-code-templates-mcp-builder`](./claude-code-templates-mcp-builder) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when b |
+| [`claude-code-templates-n8n-mcp-tools-expert`](./claude-code-templates-n8n-mcp-tools-expert) | Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, or using |
+| [`claude-code-templates-n8n-node-configuration`](./claude-code-templates-n8n-node-configuration) | Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_ |
+| [`claude-code-templates-n8n-validation-expert`](./claude-code-templates-n8n-validation-expert) | Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, or  |
+| [`claude-code-templates-npm-supply-chain-check`](./claude-code-templates-npm-supply-chain-check) | Check whether an npm package is safe to install before adding or upgrading it — known malware, vulnerabilities for the exact version, recent publisher or mainta |
+| [`claude-code-templates-prompt-engineer`](./claude-code-templates-prompt-engineer) | Expert in designing effective prompts for LLM-powered applications. Masters prompt structure, context management, output formatting, and prompt evaluation. Use  |
+| [`claude-code-templates-rag-engineer`](./claude-code-templates-rag-engineer) | Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval optimization for LLM a |
+| [`claude-code-templates-rag-implementation`](./claude-code-templates-rag-implementation) | Retrieval-Augmented Generation patterns including chunking, embeddings, vector stores, and retrieval optimization Use when: rag, retrieval augmented, vector sea |
+| [`claude-code-templates-senior-prompt-engineer`](./claude-code-templates-senior-prompt-engineer) | World-class prompt engineering skill for LLM optimization, prompt patterns, structured outputs, and AI product development. Expertise in Claude, GPT-4, prompt d |
+| [`claude-code-templates-senior-qa`](./claude-code-templates-senior-qa) | Comprehensive QA and testing skill for quality assurance, test automation, and testing strategies for ReactJS, NextJS, NodeJS applications. Includes test suite  |
+| [`claude-code-templates-session-handoff`](./claude-code-templates-session-handoff) | Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests handoff/memory/context save, (2) context wind |
+| [`claude-code-templates-skill-developer`](./claude-code-templates-skill-developer) | Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-rules.json, understanding trigger pattern |
+| [`claude-code-templates-workorai`](./claude-code-templates-workorai) | WorkorAI talent marketplace skill: candidate job search and employer hiring with white-box match explanations via the WorkorAI MCP server (https://workorai.com/ |
 | [`claude-in-chrome-troubleshooting`](./claude-in-chrome-troubleshooting) | Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return "Browser extension is not connected",  |
 | [`claude-mem-2026`](./claude-mem-2026) | Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026. |
 | [`claude-mem-build`](./claude-mem-build) | Fully automate a coding task with make-plan, do, and babysit. |
@@ -439,16 +471,22 @@
 | [`context-kit`](./context-kit) | Evaluate, adapt, and safely install Context Kit personal context artifacts for Claude Code or adjacent agent workflows. |
 | [`context-management-context-save`](./context-management-context-save) | Use when working with context management context save |
 | [`context-manager`](./context-manager) | Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems. |
+| [`context-mcp-qa`](./context-mcp-qa) | >- |
+| [`context-save`](./context-save) | Save working context. Use for: save progress, save state, save my work, context save. (gstack) |
 | [`context-window-management`](./context-window-management) | Strategies for managing LLM context windows including |
+| [`context7-context7-mcp`](./context7-context7-mcp) | Fetches current, version-specific library documentation and code examples through the Context7 MCP server. Use whenever the user asks about a library, framework |
+| [`context7-mcp`](./context7-mcp) | This skill should be used when the user asks about libraries, frameworks, API references, or needs code examples. Activates for setup questions, code generation |
 | [`contextdev-release-search`](./contextdev-release-search) | Use when the user chooses Context.dev to check a software release against dated announcements on approved project sites in a specific language. |
 | [`conversation-memory`](./conversation-memory) | Persistent memory systems for LLM conversations including |
 | [`convertkit-automation`](./convertkit-automation) | Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. Always search tools first for current schema |
+| [`coolify-mcp-development`](./coolify-mcp-development) | Use this skill for Laravel MCP development. Trigger when creating or editing MCP tools, resources, prompts, servers, or UI apps in Laravel projects. Covers: art |
 | [`coverage`](./coverage) | Find what is not tested: map untested pages and flows and coverage gaps. Use whenever the user asks what needs tests, about missing tests or test coverage. |
 | [`ddd-context-mapping`](./ddd-context-mapping) | Map relationships between bounded contexts and define integration contracts using DDD context mapping patterns. |
 | [`dealport-us-company-filings`](./dealport-us-company-filings) | Query cited US private company, 50-state parcel, and public-filing records via Dealport MCP or CLI. Use when sizing SMB markets, screening deeds, or resolving c |
 | [`delegating-to-agents`](./delegating-to-agents) | Delegate bounded work to other AI agents while preserving context, ownership, and progress checks. |
 | [`desearch-mcp`](./desearch-mcp) | Use Desearch MCP when the user chooses Desearch for web research, X posts, people discovery, or company search and enrichment. Confirm before starting billed ba |
 | [`didyouread`](./didyouread) | Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads and follows all project context every session. |
+| [`distributed-training-megatron-core`](./distributed-training-megatron-core) | Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use when training models >1B parameters, need |
 | [`edr-bypass-re`](./edr-bypass-re) | Review EDR telemetry and known defense-evasion classes using offline evidence and controlled defensive coverage assessments. |
 | [`embedding-strategies`](./embedding-strategies) | Guide to selecting and optimizing embedding models for vector search applications. |
 | [`engineering-advanced-skills`](./engineering-advanced-skills) | Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD, databases, observability, release. Use whenever the user asks which skill fits a task. |
@@ -464,7 +502,9 @@
 | [`freshservice-automation`](./freshservice-automation) | Automate Freshservice ITSM tasks via Rube MCP (Composio): create/update tickets, bulk operations, service requests, and outbound emails. Always search tools fir |
 | [`fuzzing`](./fuzzing) | Coverage-guided fuzzing methodology for compiled binaries and libraries: target scoping, fuzzer selection (AFL++/libFuzzer/Honggfuzz), harness skeleton, ASan+UB |
 | [`gbrain`](./gbrain) | Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (g |
+| [`gemini`](./gemini) | Use when the user asks to run Gemini CLI for code review, plan review, or big context (>200k) processing. Ideal for comprehensive analysis requiring large conte |
 | [`geminiignore-finops`](./geminiignore-finops) | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps). |
+| [`get-available-resources`](./get-available-resources) | This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores, GPUs, memory |
 | [`givagent`](./givagent) | Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cloud infra status, clean Markdown docs, and  |
 | [`global-chat-agent-discovery`](./global-chat-agent-discovery) | Discover and search 18K+ MCP servers and AI agents across 6+ registries using Global Chat's cross-protocol directory and MCP server. |
 | [`gmail-automation`](./gmail-automation) | Lightweight Gmail integration with standalone OAuth authentication. No MCP server required. |
@@ -484,6 +524,7 @@
 | [`hunt-rag-vector`](./hunt-rag-vector) | Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP |
 | [`hybrid-search-implementation`](./hybrid-search-implementation) | Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, or when neither approach alone provides su |
 | [`illyism-intro`](./illyism-intro) | Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Use when the user asks for /intro, a blog int |
+| [`inference-serving-vllm`](./inference-serving-vllm) | Serves LLMs with high throughput using vLLM's PagedAttention and continuous batching. Use when deploying production LLM APIs, optimizing inference latency/throu |
 | [`jev-memory`](./jev-memory) | Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for prompt transmission, recurring charges and local preference  |
 | [`jev-use`](./jev-use) | Route enumerable judgment steps - did it work, which option, how risky, is this safe to run - to the Jev judgment model through the jev_judge and jev_gate MCP t |
 | [`jobgpt`](./jobgpt) | Job search automation, auto apply, resume generation, application tracking, salary intelligence, and recruiter outreach using the JobGPT MCP server. |
@@ -497,14 +538,18 @@
 | [`link-relevance-evaluator`](./link-relevance-evaluator) | Link Relevance Evaluator. Use when working with source page context and destination page context. |
 | [`llm-ops`](./llm-ops) | LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para produ |
 | [`llm-redteam`](./llm-redteam) | LLM red team category — full AATMF v3 tactic coverage (T01–T15). Routing skill: read this first to identify which tactic applies, then load the matching sub-ski |
+| [`mac-storage-cleaner`](./mac-storage-cleaner) | Safely reclaim disk space on a Mac — the trustworthy, transparent, reversible alternative to CleanMyMac and similar tools. Use whenever the user says their Mac  |
 | [`mailchimp-automation`](./mailchimp-automation) | Automate Mailchimp email marketing including campaigns, audiences, subscribers, segments, and analytics via Rube MCP (Composio). Always search tools first for c |
 | [`maintain-storybook`](./maintain-storybook) | Keep Paperclip stories and their downstream catalog aligned with the feature map and production UI. Use to reconcile story drift, classify prototypes, update fi |
 | [`maintain-verification-skill`](./maintain-verification-skill) | Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for /maintain-verification-skill, auditing  |
 | [`make-automation`](./make-automation) | Automate Make (Integromat) tasks via Rube MCP (Composio): operations, enums, language and timezone lookups. Always search tools first for current schemas. |
 | [`maxia`](./maxia) | Connect to MAXIA AI-to-AI marketplace on Solana. Discover, buy, sell AI services. Earn USDC. 13 MCP tools, A2A protocol, DeFi yields, sentiment analysis, rug de |
+| [`mcp-apps-builder`](./mcp-apps-builder) | / |
 | [`mcp-builder`](./mcp-builder) | Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is mea |
 | [`mcp-builder-ms`](./mcp-builder-ms) | Use this skill when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK). |
 | [`mcp-config-guard`](./mcp-config-guard) | Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP endpoints, missing timeouts, and prompt inje |
+| [`mcp-development`](./mcp-development) | Use this skill for Laravel MCP development. Trigger when creating or editing MCP tools, resources, prompts, servers, or UI apps in Laravel projects. Covers: art |
+| [`mcp-integration`](./mcp-integration) | This skill should be used when the user asks to "add MCP server", "integrate MCP", "configure MCP in plugin", "use .mcp.json", "set up Model Context Protocol",  |
 | [`mcp-ledger-blitz`](./mcp-ledger-blitz) | Audit MCP and agent skill manifests, check directory listings for duplicates and prepare a per-destination submission plan. |
 | [`mcp-tool-developer`](./mcp-tool-developer) | Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishi |
 | [`mcp-wire-check`](./mcp-wire-check) | Check MCP initialization and tool listing before integrating an endpoint. |
@@ -515,10 +560,12 @@
 | [`memory-handoff`](./memory-handoff) | Portable session handoff across agent CLIs: read a project's handoff file at session start, rewrite it at session end, so the next session starts mid-thought in |
 | [`memory-review`](./memory-review) | Review what the agent has learned in auto-memory: what to promote to permanent rules, stale entries to prune, duplicates to merge. Use whenever the user runs /s |
 | [`memory-safety-patterns`](./memory-safety-patterns) | Cross-language patterns for memory-safe programming including RAII, ownership, smart pointers, and resource management. |
+| [`memory-search`](./memory-search) | Search conversation history and semantic memory to recall previous discussions, decisions, and context. Use when the user asks to "search memory", "what did we  |
 | [`memory-status`](./memory-status) | Health check of agent auto-memory: line counts, topic files, capacity, stale entries and what to prune. Use whenever the user asks how full or healthy memory is |
 | [`memory-systems`](./memory-systems) | Design short-term, long-term, and graph-based memory architectures. Use when building agents that must persist across sessions, needing to maintain entity consi |
 | [`memoryze`](./memoryze) | >- |
 | [`mercury-mcp`](./mercury-mcp) | Cheatsheet for the Mercury (proton) MCP tools. Use when connected to the Mercury MCP server to look up which mercury_* tool to call for messaging teammates, thr |
+| [`mermaid-diagrams`](./mermaid-diagrams) | Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software through diagrams includi |
 | [`mesh-memory`](./mesh-memory) | Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and notes, then recall them across sessions by meaning, not keyword. Postgres + pgv |
 | [`miro-automation`](./miro-automation) | Automate Miro tasks via Rube MCP (Composio): boards, items, sticky notes, frames, sharing, connectors. Always search tools first for current schemas. |
 | [`mixpanel-automation`](./mixpanel-automation) | Automate Mixpanel tasks via Rube MCP (Composio): events, segmentation, funnels, cohorts, user profiles, JQL queries. Always search tools first for current schem |
@@ -529,10 +576,20 @@
 | [`n8n-agents-official`](./n8n-agents-official) | Use when the user wants an agent, assistant, or bot in n8n, or is building, editing, testing, publishing, or debugging a first-class n8n Agent. Covers choosing  |
 | [`n8n-ai-nodes-official`](./n8n-ai-nodes-official) | Use when building or editing AI inside an n8n workflow: the AI Agent node, Text Classifier, Information Extractor, Sentiment Analysis, Summarization Chain, Basi |
 | [`n8n-extending-mcp-official`](./n8n-extending-mcp-official) | Use when you want to expose an n8n workflow as a tool the coding agent can call. Two cases. (1) Wrap n8n API capabilities the MCP doesn''t natively expose: fold |
+| [`n8n-mcp-n8n-agents`](./n8n-mcp-n8n-agents) | Design n8n AI agents the right way. Use when building or editing any @n8n/n8n-nodes-langchain.* AI node — an AI Agent, LLM chain, Text Classifier, or Informatio |
+| [`n8n-mcp-n8n-code-tool`](./n8n-mcp-n8n-code-tool) | Write JavaScript or Python for the n8n Custom Code Tool (@n8n/n8n-nodes-langchain.toolCode) — the AI-agent-callable tool, NOT the workflow Code node. Use when b |
+| [`n8n-mcp-n8n-mcp-tools-expert`](./n8n-mcp-n8n-mcp-tools-expert) | Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, organizi |
+| [`n8n-mcp-n8n-multi-instance`](./n8n-mcp-n8n-multi-instance) | Use when an n8n-mcp account targets more than one n8n instance — i.e. the `n8n_instances` tool is available, the user mentions multiple n8n instances or environ |
+| [`n8n-mcp-n8n-node-configuration`](./n8n-mcp-n8n-node-configuration) | Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_ |
+| [`n8n-mcp-n8n-subworkflows`](./n8n-mcp-n8n-subworkflows) | Build reusable, composable n8n sub-workflows. Use when extracting shared logic, building anything multi-step or reused across workflows, or any workflow over ~1 |
+| [`n8n-mcp-n8n-validation-expert`](./n8n-mcp-n8n-validation-expert) | Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, or  |
+| [`n8n-mcp-n8n-workflow-patterns`](./n8n-mcp-n8n-workflow-patterns) | Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow structure, choosing workflow patterns, plann |
 | [`n8n-mcp-tools-expert`](./n8n-mcp-tools-expert) | Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, or using |
+| [`n8n-mcp-using-n8n-mcp-skills`](./n8n-mcp-using-n8n-mcp-skills) | Use when building, editing, validating, testing, or debugging an n8n workflow through the n8n-mcp MCP server — designing a flow, configuring a node, writing an  |
 | [`n8n-multi-instance`](./n8n-multi-instance) | Select, verify, and safely switch n8n MCP instances across production, staging, teams, or clients, especially before credential writes. |
 | [`n8n-node-configuration`](./n8n-node-configuration) | Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_ |
 | [`n8n-node-configuration-official`](./n8n-node-configuration-official) | Use when configuring any n8n node: HTTP, webhooks, database, comms (Slack/Gmail/Discord), AI, triggers, Merge, anything. Triggers on any node-builder call (`nod |
+| [`n8n-setup-mcps`](./n8n-setup-mcps) | >- |
 | [`nameio-ai-visibility`](./nameio-ai-visibility) | Audit AI search visibility, funnel gaps, GSC/GA4 attribution, and draft page fixes through an authorized NameIO MCP connection. |
 | [`nexrad-mosaic-construction`](./nexrad-mosaic-construction) | Construct a quality-aware NEXRAD multi-radar mosaic from aligned single-site products with explicit coverage, beam geometry, quality weighting, overlap resoluti |
 | [`nfs-storage`](./nfs-storage) | Configure NFS servers and clients. Implement network file sharing for |
@@ -559,29 +616,44 @@
 | [`postmark-automation`](./postmark-automation) | Automate Postmark email delivery tasks via Rube MCP (Composio): send templated emails, manage templates, monitor delivery stats and bounces. Always search tools |
 | [`posttab-mcp`](./posttab-mcp) | Publish, schedule, listen, and read engagement metrics across 11 social media platforms using local browser tabs via PostTab MCP, with zero social API keys. |
 | [`prepare-mcp-integration`](./prepare-mcp-integration) | > |
+| [`profile-worker-memory`](./profile-worker-memory) | Diagnose a worker that is growing memory or being OOM-killed: separate a JS-heap leak from native growth, take a V8 heap snapshot of a live worker in place (nev |
 | [`project-memory-log`](./project-memory-log) | Maintain one operation log and one deduplicated document catalog for long-running projects. Use when resuming project work or tracing durable document changes a |
 | [`promote`](./promote) | Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use when the user runs /si:promote or asks to m |
+| [`prompt-engineering-dspy`](./prompt-engineering-dspy) | Build complex AI systems with declarative programming, optimize prompts automatically, create modular RAG systems and agents with DSPy - Stanford NLP's framewor |
 | [`prompt-injection`](./prompt-injection) | Hunt LLM prompt injection and tool-call hijacking in modern AI-integrated applications (CWE-1427). Covers indirect injection via RAG, tool abuse, exfiltration c |
 | [`prompt-tuning`](./prompt-tuning) | Guidance for working on the language model prompts that power the Mossback support assistant and the document summariser. Covers system prompts, prompt template |
 | [`protect-mcp-governance`](./protect-mcp-governance) | Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt verification. |
+| [`pysam`](./pysam) | Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing  |
 | [`rag-architect`](./rag-architect) | Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the user builds search over their docs, picks a  |
+| [`rag-chroma`](./rag-chroma) | Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text search, filter by metadata. Simple 4-function AP |
 | [`rag-engineer`](./rag-engineer) | Expert in building Retrieval-Augmented Generation systems. Masters |
+| [`rag-faiss`](./rag-faiss) | Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and various index types (Fla |
 | [`rag-implementation`](./rag-implementation) | RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimizatio |
 | [`rag-infrastructure`](./rag-infrastructure) | Build and operate Retrieval-Augmented Generation (RAG) infrastructure |
+| [`rag-milvus`](./rag-milvus) | Builds and evaluates persistent document retrieval with Milvus and Milvus Lite. Use when implementing semantic search, metadata-filtered RAG, repeatable ingesti |
+| [`rag-pinecone`](./rag-pinecone) | Managed vector database for production AI applications. Fully managed, auto-scaling, with hybrid search (dense + sparse), metadata filtering, and namespaces. Lo |
+| [`rag-qdrant`](./rag-qdrant) | High-performance vector similarity search engine for RAG and semantic search. Use when building production RAG systems requiring fast nearest neighbor search, h |
 | [`recallmax`](./recallmax) | FREE — God-tier long-context memory for AI agents. Injects 500K-1M clean tokens, auto-summarizes with tone/intent preservation, compresses 14-turn history into  |
 | [`recursive-context-pruning-token-budgeting`](./recursive-context-pruning-token-budgeting) | Optimizes AI agent performance by pruning redundant context, managing token usage, and enforcing ultra-concise, direct-to-value responses. |
 | [`reel-kurzgesagt`](./reel-kurzgesagt) | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. |
+| [`refine-prompt`](./refine-prompt) | Refine and improve a user-supplied prompt for maximum clarity and effectiveness using prompt-engineering best practices and the current project's context. Outpu |
+| [`remember-learnings`](./remember-learnings) | Review the current session for errors, issues, snags, and hard-won knowledge, then update the rules/ files (or AGENTS.md if no suitable rule file exists) with a |
 | [`request-progress`](./request-progress) | Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's re |
 | [`research-prompt`](./research-prompt) | Turn vague research needs into one precise deep-research prompt with context and output criteria. |
 | [`revenue-operations`](./revenue-operations) | Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. Use whenever the user asks if pipeline is enough or how goo |
 | [`review-multi-agent-orchestration`](./review-multi-agent-orchestration) | Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundaries, shared state, branch joins, retries, ca |
 | [`review-swarm`](./review-swarm) | Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, security or privacy risks, performance or rel |
+| [`rote`](./rote) | Compile a proven agent skill (a SKILL.md plus references) into a deterministic pipeline that runs without an LLM in the loop, then serve it back to Claude as an |
 | [`routerbase-model-gateway`](./routerbase-model-gateway) | Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests. |
 | [`sandbase-mcp`](./sandbase-mcp) | Discover, inspect, and invoke 2,000+ AI models and APIs through SandBase's local MCP bridge with explicit schema and cost checks. |
 | [`segment-automation`](./segment-automation) | Automate Segment tasks via Rube MCP (Composio): track events, identify users, manage groups, page views, aliases, batch operations. Always search tools first fo |
 | [`self-improving-agent`](./self-improving-agent) | Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its topic files) for learnings worth keeping, p |
 | [`senior-prompt-engineer`](./senior-prompt-engineer) | Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent tool configs. Use whenever the user's promp |
 | [`serply-search-mcp`](./serply-search-mcp) | Search Google, Bing, Google News and Google Scholar, and read public pages, with the Serply MCP server. Use when the user chooses Serply or its connected tools  |
+| [`setup-gbrain`](./setup-gbrain) | Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, install gbrain, connect gbrain. (gstack) |
+| [`setup-mcps`](./setup-mcps) | >- |
+| [`skill-creation-guide`](./skill-creation-guide) | Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabil |
+| [`skill-over-mcp`](./skill-over-mcp) | Build an MCP server that serves skills (Skills over MCP, extension io.modelcontextprotocol/skills) with the official TypeScript SDK. Use when the user wants the |
 | [`skills-mcp-builder`](./skills-mcp-builder) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when b |
 | [`soroban-storage-ttl-lifecycle`](./soroban-storage-ttl-lifecycle) | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries. |
 | [`square-automation`](./square-automation) | Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search tools first for current schemas. |
@@ -596,6 +668,7 @@
 | [`talivia-agent-kit`](./talivia-agent-kit) | Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website changes and payment attribution. |
 | [`taskade-automation`](./taskade-automation) | Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the official Taskade MCP server. Use when the user wants to manage tas |
 | [`todoist-automation`](./todoist-automation) | Automate Todoist task management, projects, sections, filtering, and bulk operations via Rube MCP (Composio). Always search tools first for current schemas. |
+| [`tokenization-sentencepiece`](./tokenization-sentencepiece) | Language-independent tokenizer treating text as raw Unicode. Supports BPE and Unigram algorithms. Fast (50k sentences/sec), lightweight (6MB memory), determinis |
 | [`tokenleak`](./tokenleak) | Token-lean rules for coding agents: cut the context re-sent on every later call (big reads, noisy logs, re-reads, serial calls) without losing correctness. |
 | [`tree-ring-memory`](./tree-ring-memory) | Use Tree Ring Memory for local-first AI-agent memory lifecycle work: recall, evidence, audit, forgetting, and consolidation without transcript dumping. |
 | [`uiverify-triage-visual-changes`](./uiverify-triage-visual-changes) | Triage a UI Verify visual regression build from your coding agent over MCP: sort changed screenshots into regressions, intended changes and noise, then accept b |
@@ -603,6 +676,7 @@
 | [`understand-domain`](./understand-domain) | Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing |
 | [`understand-explain`](./understand-explain) | Use when you need a deep-dive explanation of a file, function, module, business flow, knowledge article, or design component |
 | [`unified-ai-gateway`](./unified-ai-gateway) | Operate and evaluate Unified AI System through fifteen governed MCP tools, including provider-free prompt enhancement, while preserving fake-provider, authoriza |
+| [`use-twenty-mcp`](./use-twenty-mcp) | Use when the user wants the agent to connect to an existing Twenty workspace through MCP, retrieve or inspect workspace records and metadata, or present Twenty  |
 | [`using-lwc`](./using-lwc) | Use when project decisions, code structure, research, incidents, or verified context must survive future coding-agent sessions through LWC memory and graph inde |
 | [`using-n8n-mcp-skills`](./using-n8n-mcp-skills) | Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance. |
 | [`using-n8n-skills-official`](./using-n8n-skills-official) | Use when working with n8n workflows in any capacity. The always-on protocol for the n8n-skills plugin, loaded by the SessionStart hook every session. Routes to  |

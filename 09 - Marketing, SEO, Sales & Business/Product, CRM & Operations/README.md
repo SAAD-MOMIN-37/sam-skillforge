@@ -4,7 +4,7 @@
 
 **09 - Marketing, SEO, Sales & Business**
 
-![Skills](https://img.shields.io/badge/Skills-242-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-271-247BFF?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-Zero_Duplicate_Junctions-10B981?style=flat-square)
 
 [Vault Root](../../README.md) · [09 - Marketing, SEO, Sales & Business](../README.md) · [Tools & Libraries](../../TOOLS_AND_LIBRARIES.md)
@@ -13,14 +13,9 @@
 
 ---
 
-### Quick Link (PowerShell)
-
 ```powershell
-# Link any skill from this subcategory into Claude, Gemini, Codex & Hermes
 .\link-skill.ps1 Claude-BugHunter-hunt-business-logic
 ```
-
----
 
 | Skill | Description |
 |---|---|
@@ -143,9 +138,23 @@
 | [`business-logic`](./business-logic) | Business logic / authentication bypass / privilege escalation — POST body field tampering (role/is_admin/user_type), 2FA bypass via response manipulation, predi |
 | [`business-name-fit`](./business-name-fit) | Use when naming a company, brand or product, or checking whether a name works abroad, before committing to one. Tests a culturally rooted name for pronunciation |
 | [`business-operations-skills`](./business-operations-skills) | Route internal operations requests to the right BizOps skill: process, vendors, capacity, internal comms, SOPs, procurement. Use whenever the user asks where th |
+| [`capture-pr-offer`](./capture-pr-offer) | >- |
 | [`career-ops`](./career-ops) | Open-source AI job search agent for AI coding CLIs: evaluate offers, |
 | [`cdo-review`](./cdo-review) | Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data monetization. |
 | [`cfo-advisor`](./cfo-advisor) | Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Load whenever the user asks how long the cash lasts, if burn is  |
+| [`claude-code-templates-brand-guidelines`](./claude-code-templates-brand-guidelines) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color |
+| [`claude-code-templates-brand-guidelines-anthropic`](./claude-code-templates-brand-guidelines-anthropic) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color |
+| [`claude-code-templates-discord-bot-architect`](./claude-code-templates-discord-bot-architect) | Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive c |
+| [`claude-code-templates-hubspot-integration`](./claude-code-templates-hubspot-integration) | Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations, webhooks, and custom objects. Covers No |
+| [`claude-code-templates-jira-automation`](./claude-code-templates-jira-automation) | Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas. |
+| [`claude-code-templates-linear-automation`](./claude-code-templates-linear-automation) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. |
+| [`claude-code-templates-marketing-psychology`](./claude-code-templates-marketing-psychology) | When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental  |
+| [`claude-code-templates-product-manager-toolkit`](./claude-code-templates-product-manager-toolkit) | Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, and go-to-market str |
+| [`claude-code-templates-salesforce-development`](./claude-code-templates-salesforce-development) | Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex triggers and classes, REST/Bulk APIs, Connected Apps, and Sal |
+| [`claude-code-templates-slack-automation`](./claude-code-templates-slack-automation) | Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit. |
+| [`claude-code-templates-slack-gif-creator`](./claude-code-templates-slack-gif-creator) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request a |
+| [`claude-code-templates-telegram-bot-builder`](./claude-code-templates-telegram-bot-builder) | This skill should be used when the user asks to "create a Telegram bot", "build a Telegram chatbot", "set up a Telegram webhook", "add inline keyboards to a bot |
+| [`claude-code-templates-telegram-mini-app`](./claude-code-templates-telegram-mini-app) | Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like experience. Covers the TON ecosystem, Telegram Web App API, pay |
 | [`claude-skills-brand-guidelines`](./claude-skills-brand-guidelines) | Use when writing or enforcing brand guidelines (colors, typography, logo rules, imagery, tone of voice), or checking an asset against them. Builds the color sys |
 | [`claude-skills-competitor-alternatives`](./claude-skills-competitor-alternatives) | Use when creating an 'X vs Y', '[product] alternative' or comparison page, before drafting. Builds the comparison matrix with comparison_matrix_builder.py and p |
 | [`claude-skills-marketing-psychology`](./claude-skills-marketing-psychology) | Apply persuasion and behavioral science ethically to a page, offer or campaign, from 70+ mental models. Use whenever the user asks why people buy or how to nudg |
@@ -160,6 +169,7 @@
 | [`competitor-profiling`](./competitor-profiling) | When the user wants to research, profile, or analyze competitors from their URLs. Also use when the user mentions 'competitor profile,' 'competitor research,' ' |
 | [`competitor-summary-report-creator`](./competitor-summary-report-creator) | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. |
 | [`competitors`](./competitors) | When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say a |
+| [`create-issue`](./create-issue) | Create Linear tickets or GitHub issues following n8n conventions. Use when the user asks to create a ticket, file a bug, open an issue, or says /create-issue. |
 | [`cs-demand-gen-specialist`](./cs-demand-gen-specialist) | ../../../agents/marketing/cs-demand-gen-specialist.md |
 | [`cs-product-manager`](./cs-product-manager) | ../../../agents/product/cs-product-manager.md |
 | [`cs-webinar-marketer`](./cs-webinar-marketer) | ../../../agents/marketing/cs-webinar-marketer.md |
@@ -168,6 +178,7 @@
 | [`discord-automation`](./discord-automation) | Automate Discord tasks via Rube MCP (Composio): messages, channels, roles, webhooks, reactions. Always search tools first for current schemas. |
 | [`discord-bot-architect`](./discord-bot-architect) | Specialized skill for building production-ready Discord bots. |
 | [`docs-as-marketing`](./docs-as-marketing) | Transform documentation into a powerful marketing channel that attracts, converts, and retains developers. This skill covers creating documentation that ranks i |
+| [`doordash-group-orders`](./doordash-group-orders) | Group food ordering through the DoorDash CLI (dd-cli) from a persistent team roster. One request (\"lunch for the team\") fans out into a single merged cart wit |
 | [`dynamo-jira-ticket`](./dynamo-jira-ticket) | Create structured Jira tickets for Dynamo from bug reports, failing tests, or feature requests. Use this skill whenever writing a Jira ticket, triaging a bug, t |
 | [`eli5`](./eli5) | Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on ASD-STE100, a diagram, an interactive HTM |
 | [`etsy-review-research`](./etsy-review-research) | Collect customer review text for Etsy listings or shops, with star rating, date and seller replies. Use for product feedback or competitor review analysis. |
@@ -184,13 +195,17 @@
 | [`infinity`](./infinity) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. |
 | [`intercom-automation`](./intercom-automation) | Automate Intercom tasks via Rube MCP (Composio): conversations, contacts, companies, segments, admins. Always search tools first for current schemas. |
 | [`internal-narrative`](./internal-narrative) | Use when preparing an all-hands, investor update, recruiting pitch or crisis message, or when stories told to different audiences drift apart. Keeps one company |
+| [`issue-walkthrough`](./issue-walkthrough) | Walk through findings or open questions one decision at a time. Record clear resolutions without asking. Return decisions to the calling review or offer to prep |
+| [`jira`](./jira) | Use when the user mentions Jira issues (e.g., "PROJ-123"), asks about tickets, wants to create/view/update issues, check sprint status, or manage their Jira wor |
 | [`jira-automation`](./jira-automation) | Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Always search tools first for current schemas. |
 | [`jira-expert`](./jira-expert) | Jira setup and queries: JQL, workflows, custom fields, automation, dashboards. Use whenever the user needs a Jira search, filter, dashboard or rule set up, or a |
 | [`keyword-difficulty-estimator`](./keyword-difficulty-estimator) | Keyword Difficulty Estimator. Use when working with keyword plus supplied SERP or competitor evidence. |
 | [`keyword-gap-finder`](./keyword-gap-finder) | Keyword Gap Finder. Use when working with your keyword set and competitor keyword sets. |
 | [`keyword-share-estimator`](./keyword-share-estimator) | Keyword Share Estimator. Use when working with comparable visibility values for your domain and selected competitors. |
+| [`linear`](./linear) | Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear. |
 | [`linear-automation`](./linear-automation) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. |
 | [`linear-claude-skill`](./linear-claude-skill) | Manage Linear issues, projects, and teams |
+| [`linear-issue`](./linear-issue) | Fetch and analyze Linear issue with all related context. Use when starting work on a Linear ticket, analyzing issues, or gathering context about a Linear issue. |
 | [`local-business-demo-pitch`](./local-business-demo-pitch) | Run demo-first local business outreach: verify a shop's facts, build a demo site, draft a pitch for human approval, and track follow-ups. Use to find first webs |
 | [`market-sizing-analysis`](./market-sizing-analysis) | Comprehensive market sizing methodologies for calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market  |
 | [`marketing-context`](./marketing-context) | Use at the start of any marketing project, or when ICP, positioning or brand voice are missing, before other marketing skills. Writes the shared context file th |
@@ -199,16 +214,22 @@
 | [`marketing-psychology`](./marketing-psychology) | Apply behavioral science and mental models to marketing decisions, prioritized using a psychological leverage and feasibility scoring system. |
 | [`marketing-skills`](./marketing-skills) | Use when looking for which of the 44 marketing skills fits a task. Lists them by pod and routes to one; does no marketing work itself. |
 | [`marketingskills-product-marketing`](./marketingskills-product-marketing) | When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or I |
+| [`marp-slide`](./marp-slide) | Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide  |
 | [`matematico-tao`](./matematico-tao) | Matemático ultra-avançado inspirado em Terence Tao. Análise rigorosa de código e arquitetura com teoria matemática profunda: teoria da informação, teoria dos gr |
 | [`mode-creator`](./mode-creator) | Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags, optional Telegram alerts |
 | [`monday-automation`](./monday-automation) | Automate Monday.com work management including boards, items, columns, groups, subitems, and updates via Rube MCP (Composio). Always search tools first for curre |
 | [`nap-consistency-checker`](./nap-consistency-checker) | NAP Consistency Checker. Use when working with canonical business name, address and phone plus listing records. |
+| [`nathan`](./nathan) | Deploy a temporary n8n test instance (or generate a local docker run command) via the internal "Nathan" bot, from the repo instead of Slack. Use after opening a |
 | [`notion-automation`](./notion-automation) | Automate Notion tasks via Rube MCP (Composio): pages, databases, blocks, comments, users. Always search tools first for current schemas. |
+| [`notion-knowledge-capture`](./notion-knowledge-capture) | Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linkin |
 | [`notion-manual-import`](./notion-manual-import) | Notion Manual Import: the Notion step for any module - CSV, property mapping, import steps and verification for the field list the active module confirmed. Use  |
+| [`notion-meeting-intelligence`](./notion-meeting-intelligence) | Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees. |
+| [`notion-spec-to-implementation`](./notion-spec-to-implementation) | Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them. |
 | [`notion-template-business`](./notion-template-business) | Expert in building and selling Notion templates as a business - not |
 | [`odoo-sales-crm-expert`](./odoo-sales-crm-expert) | Expert guide for Odoo Sales and CRM: pipeline stages, quotation templates, pricelists, sales teams, lead scoring, and forecasting. |
 | [`offensive-business-logic`](./offensive-business-logic) | Business logic vulnerability testing for web/mobile/API engagements. Covers workflow bypass, state machine violations, multi-step process abuse, price/quantity/ |
 | [`offer-appointment`](./offer-appointment) | Offer register: candidate, position, department, employment type, offered salary and currency, offer date and expiry, joining date, probation, approver and sign |
+| [`offer-comparison-analyzer`](./offer-comparison-analyzer) | Compare multiple job offers side-by-side with total compensation analysis. Use when the user has multiple offers and wants to compare salary, equity, benefits,  |
 | [`offers`](./offers) | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarci |
 | [`outdated-advice-check`](./outdated-advice-check) | Check a marketing, design, product or engineering plan for advice that has gone out of date, using dated specialist sources. Use before acting on a plan or publ |
 | [`paperclip-capsules`](./paperclip-capsules) | Generate, implement, or review Paperclip capsule visuals. Use for capsule art, agent capsules, heartbeat status capsules, identicons, capsule banks, or brand-us |
@@ -231,11 +252,14 @@
 | [`review-response-generator`](./review-response-generator) | Review Response Generator. Use when working with review text and verified business context. |
 | [`revops`](./revops) | Design and improve revenue operations, lead lifecycle rules, scoring, routing, handoffs, and CRM process automation. Use when marketing, sales, and customer suc |
 | [`roast`](./roast) | Roast an idea: a 5-angle panel (Critic, Champion, Analyst, Investigator, Customer) attacks it, then a Judge returns one GO / RESHAPE / KILL verdict with the che |
+| [`salary-negotiation-prep`](./salary-negotiation-prep) | Research market rates, build negotiation strategy, and create counter-offer scripts. Use when the user mentions salary negotiation, counter offer, compensation  |
 | [`salesforce-automation`](./salesforce-automation) | Automate Salesforce tasks via Rube MCP (Composio): leads, contacts, accounts, opportunities, SOQL queries. Always search tools first for current schemas. |
 | [`salesforce-development`](./salesforce-development) | Expert patterns for Salesforce platform development including |
 | [`scarcity-urgency-psychologist`](./scarcity-urgency-psychologist) | One sentence - what this skill does and when to invoke it |
+| [`screenshot-feature-extractor`](./screenshot-feature-extractor) | Analyze product screenshots to extract feature lists and generate development task checklists. Use when: (1) Analyzing competitor product screenshots for featur |
 | [`sdk-dx`](./sdk-dx) | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs  |
 | [`sequence-psychologist`](./sequence-psychologist) | One sentence - what this skill does and when to invoke it |
+| [`shap`](./shap) | Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining machine learning model predictions, computi |
 | [`shark`](./shark) | Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent answer, and each go IN or OUT with a practice |
 | [`skills-brand-guidelines`](./skills-brand-guidelines) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand color |
 | [`skills-slack-gif-creator`](./skills-slack-gif-creator) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request a |
