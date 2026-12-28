@@ -80,3 +80,9 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 | [mapeditor/tiled](https://github.com/mapeditor/tiled) | Flexible 2D tile map editor exporting to Godot, Unity, and custom engines. |
 | [inkle/ink](https://github.com/inkle/ink) | Branching narrative scripting language with Unity and Godot plugins. |
 
+## Audio, Voice Cloning & TTS
+
+| Repository | Description |
+|---|---|
+| [debpalash/voicestudio](https://github.com/debpalash/voicestudio) | Open-source, fully-local ElevenLabs alternative for voice cloning, design, dubbing, and transcription. |
+
