@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # sam-skillforge
 
@@ -8,9 +8,9 @@
 [![Total Skills](https://img.shields.io/badge/Skills-11,365-0EA5E9?style=for-the-badge)](./catalog.json)
 [![Domains](https://img.shields.io/badge/Domains-12-10B981?style=for-the-badge)](#end-to-end-categorization)
 [![Subcategories](https://img.shields.io/badge/Subcategories-32-8B5CF6?style=for-the-badge)](#end-to-end-categorization)
-[![Tools Vault](https://img.shields.io/badge/Companion-sam--tools--vault-F59E0B?style=for-the-badge)](https://github.com/SAAD-MOMIN-37/sam-tools-vault)
+[![Tools Vault](https://img.shields.io/badge/Companion-sam--tools--vault-F59E0B?style=for-the-badge)](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
-[Watch 1080p MP4](./assets/sam-skillforge-launch.mp4) · [Film Script](./FILM_SCRIPT.md) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [sam-tools-vault](https://github.com/SAAD-MOMIN-37/sam-tools-vault)
+[Watch 1080p MP4](./assets/sam-skillforge-launch.mp4) · [Film Script](./FILM_SCRIPT.md) · [Agent Setup Guides](#agent-specific-setup) · [Domain Matrix](#end-to-end-categorization) · [Quick Start](#quick-start-link-skillps1) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
 
 <br/>
 
@@ -108,4 +108,5 @@ All **11,365 skills** live at `<Domain>/<Subcategory>/<skill-name>/SKILL.md` and
 
 All **74** non-skill open-source repositories (3D/physics engines, video automation like `MoneyPrinterTurbo`, AEC/BIM platforms, UI frameworks, MCP servers, and self-hosted AI apps) now live in their own dedicated repository:
 
-👉 [**SAAD-MOMIN-37/sam-tools-vault**](https://github.com/SAAD-MOMIN-37/sam-tools-vault) *(also mirrored locally in [`TOOLS_AND_LIBRARIES.md`](./TOOLS_AND_LIBRARIES.md))*
+👉 [**SAAD-MOMIN-37/sam-toolforge**](https://github.com/SAAD-MOMIN-37/sam-toolforge) *(also mirrored locally in [`TOOLS_AND_LIBRARIES.md`](./TOOLS_AND_LIBRARIES.md))*
+
