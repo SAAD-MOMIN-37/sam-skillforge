@@ -1,6 +1,6 @@
 # sam-skillforge
 
-Total unique skills sorted: **9916**
+Total unique skills sorted: **10040**
 
 > Single source of truth for all AI agent skills, linked to `.agents`, `.claude`, `.hermes`, and `.gemini` via Directory Junctions (`link-skill.ps1`).
 > See [TOOLS_AND_LIBRARIES.md](TOOLS_AND_LIBRARIES.md) for standalone 3D, video, UI, and CLI tool repositories.
@@ -10,18 +10,18 @@ Total unique skills sorted: **9916**
 | Category | Count |
 |---|---:|
 | [.git](#.git) | 5 |
-| [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2471 |
-| [02 - Frontend, UI & Design](#02--frontend-ui-design) | 843 |
-| [03 - Mobile & Native Apps](#03--mobile-native-apps) | 250 |
-| [04 - Backend, APIs & Databases](#04--backend-apis-databases) | 1023 |
-| [05 - Cloud, DevOps & Infrastructure](#05--cloud-devops-infrastructure) | 653 |
-| [06 - Security & Auditing](#06--security-auditing) | 903 |
-| [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 692 |
+| [01 - AI, Agents & LLMs](#01--ai-agents-llms) | 2475 |
+| [02 - Frontend, UI & Design](#02--frontend-ui-design) | 846 |
+| [03 - Mobile & Native Apps](#03--mobile-native-apps) | 255 |
+| [04 - Backend, APIs & Databases](#04--backend-apis-databases) | 1031 |
+| [05 - Cloud, DevOps & Infrastructure](#05--cloud-devops-infrastructure) | 657 |
+| [06 - Security & Auditing](#06--security-auditing) | 904 |
+| [07 - Testing, Debugging & Code Quality](#07--testing-debugging-code-quality) | 695 |
 | [08 - Data Science, ML & Research](#08--data-science-ml-research) | 453 |
-| [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 1205 |
-| [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 653 |
-| [11 - Game Dev & 3D](#11--game-dev-3d) | 413 |
-| [12 - General & Utilities](#12--general-utilities) | 352 |
+| [09 - Marketing, SEO, Sales & Business](#09--marketing-seo-sales-business) | 1210 |
+| [10 - Docs, Content & Productivity](#10--docs-content-productivity) | 657 |
+| [11 - Game Dev & 3D](#11--game-dev-3d) | 496 |
+| [12 - General & Utilities](#12--general-utilities) | 356 |
 
 ## .git
 
@@ -1750,6 +1750,7 @@ Total unique skills sorted: **9916**
 | `beautiful-mermaid` | Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram. |
 | `before-you-build` | Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals. |
 | `billing-automation` | Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and tax calculation. |
+| `bimcraft-modeling` | Find and use BIMCraft's non-obvious modeling capabilities through the command catalog: wall profiles, glazed gables, non-rectangular opening |
 | `bitbucket-automation` | Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). Always search tools firs |
 | `block-storage` | Manage block storage volumes and LVM. Configure cloud block storage and |
 | `blockchain-developer` | Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and en |
@@ -1957,6 +1958,7 @@ Total unique skills sorted: **9916**
 | `domain-modeling` | Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an archi |
 | `domain-name-finder` | Find a name whose domain can still be registered, checked live at the registries with first-year and renewal prices. Use when naming a proje |
 | `dos-verify-done-claims` | Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ancestry + the commit's own diff) using the  |
+| `dynamo-skill-writer` | Author and maintain Dynamo agent skills. Use this skill whenever creating a new skill in .claude/skills/, updating an existing skill, fixing |
 | `earllm-build` | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pipeli |
 | `edr-bypass-re` | Review EDR telemetry and known defense-evasion classes using offline evidence and controlled defensive coverage assessments. |
 | `effect-smol-ci-maintenance` | Review or update Effect GitHub Actions with a job-by-job trigger, revision, permission and artifact trust inventory. |
@@ -2178,6 +2180,7 @@ Total unique skills sorted: **9916**
 | `mixpanel-automation` | Automate Mixpanel tasks via Rube MCP (Composio): events, segmentation, funnels, cohorts, user profiles, JQL queries. Always search tools fir |
 | `model-handoff` | Pack a bounded (<1,500 est. tokens) HANDOFF.md snapshot before switching models or sessions without re-reading raw chat logs. |
 | `model-registry-governance` | Establish model registry standards, governance controls, metadata schemas, |
+| `modeling` | Use when building or changing model geometry, levels, walls, floors, ceilings, roofs, doors, windows, columns and rooms, e.g. "model this ho |
 | `modellix` | Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download). |
 | `moltnode-chain-reader` | Read 31 blockchains over keyless JSON-RPC with MoltNode (balances, blocks, contract calls) and get Chord swap quotes with an unsigned transa |
 | `monte-carlo-context-detection` | Route data-related requests to the right Monte Carlo skill or workflow. |
@@ -2344,6 +2347,7 @@ Total unique skills sorted: **9916**
 | `review-multi-agent-orchestration` | Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundaries, shared state, branc |
 | `review-my-team` | Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs attent |
 | `review-swarm` | Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, security or privacy risks |
+| `revitlookup-descriptor-model` | > |
 | `robot-framework-skill` | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use wh |
 | `rop-chain` | ROP/JOP gadget hunting and exploit-chain construction — for NX/DEP bypass on x86/x64/ARM binaries. |
 | `routerbase-model-gateway` | Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests. |
@@ -2841,6 +2845,7 @@ Total unique skills sorted: **9916**
 | `apple-hig-expert` | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass, contr |
 | `apt29-cozy-bear` | Adversary-emulation profile for APT29 (Cozy Bear / Midnight Blizzard / NOBELIUM / The Dukes), Russia's SVR-attributed cyber-espionage group, |
 | `apt33-elfin` | Adversary-emulation profile for APT33 (Elfin, Peach Sandstorm, HOLMIUM), a suspected Iranian state-sponsored espionage group, mapped to MITR |
+| `architect` | Use Architect, Pascal's AI building designer, to generate buildings, floor plans, and spatial designs from a brief. Use this skill when a us |
 | `aria` | Designs the data model, API contracts, and structural foundation of the system. |
 | `ascii-animation` | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”. |
 | `ask-sonner` | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and placement. |
@@ -2963,6 +2968,7 @@ Total unique skills sorted: **9916**
 | `domain-driven-design` | Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns. |
 | `draw` | Vector graphics and diagram creation, format conversion (ODG/SVG/PDF) with LibreOffice Draw. |
 | `duotone-design` | Web and App implementation guide for Duotone Design. Trigger when user wants two-color schemes, striking imagery, and Spotify-like playlist  |
+| `dynamo-content-designer` | Technical writing specialist for Dynamo product documentation, blog posts, tutorials, and educational content. Use when the user mentions wr |
 | `editorial-design` | Web and App implementation guide for Editorial Design. Trigger when user wants a magazine-inspired layout, large headlines, and elegant typo |
 | `emil-design-eng` | Use when designing or reviewing polished product UI with Emil Kowalski-inspired animation, interaction, and component craft guidance. |
 | `emil-ui-prototype` | Build distinct UI variants behind a development-only picker and integrate the variant the user selects. |
@@ -3229,6 +3235,7 @@ Total unique skills sorted: **9916**
 | `remove-animations` | Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior. |
 | `retro-design` | Web and App implementation guide for Retro Design (60s-80s). Trigger when user wants vintage aesthetics, warm muted colors, and nostalgic la |
 | `review-animations` | Use when reviewing animation and motion code against a strict craft, performance, accessibility, and interaction-quality bar. |
+| `revitlookup-ui-development` | > |
 | `roguelike` | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order an |
 | `rpg` | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slot |
 | `saas-billing-ui-edge-cases` | Audit and implement production SaaS checkout, dunning, proration, payment confirmation, and cancel-retention UI edge cases in React TSX or T |
@@ -3459,6 +3466,8 @@ Total unique skills sorted: **9916**
 | `app-store-changelog` | Generate user-facing App Store release notes from git history since the last tag. |
 | `app-store-optimization` | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google |
 | `appium-skill` | Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Supports real device and emu |
+| `awesome-gamedev-agent-skills-godot-export` | > |
+| `awesome-gamedev-agent-skills-roblox-simulator-economy` | > |
 | `azure-monitor-opentelemetry-exporter-java` | Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azure Monitor/Application Insights. |
 | `azure-monitor-opentelemetry-exporter-py` | Azure Monitor OpenTelemetry Exporter for Python. Use for low-level OpenTelemetry export to Application Insights. |
 | `blender-export-pipeline` | Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision |
@@ -3485,6 +3494,7 @@ Total unique skills sorted: **9916**
 | `diagnose-android-overheating` | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery drain with read-only ADB |
 | `dns-rebinding` | DNS rebinding attack to bypass browser same-origin policy and reach IMDS/localhost/internal services: TTL=0 rebind mechanics, rbndr.us/singu |
 | `domain-authority-simulator` | Domain Authority Simulator. Use when working with domain signals and an explicit scoring rubric. |
+| `drawings` | Use when producing drawings, sheets with title blocks, views and schedules on sheets, tags, dimensions, text and PDF export, e.g. "set up sh |
 | `drawio-diagrams` | Use when creating, validating, or re-exporting editable .drawio C4, DFD, UML sequence, ER/SQL DDL, and slide diagrams with non-crossing rout |
 | `dynamic` | iOS dynamic instrumentation on jailbroken device — Frida/Objection setup, SSL Kill Switch pinning bypass, jailbreak-detection bypass, keycha |
 | `e2e` | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions, replaying cached agen |
@@ -3570,11 +3580,13 @@ Total unique skills sorted: **9916**
 | `react-native-architecture` | Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first  |
 | `react-native-skills` | Use when working with react-native-skills tasks or workflows |
 | `redock-mobile-workflow` | Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect  |
+| `revit-files` | Use when working with Revit files, .rvt, .rte, .rfa, .rft, templates and libraries, opening documents, save, print and export limits in guar |
 | `rexphone` | Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes inside Superlogical Rex on m |
 | `roblox-simulator-economy` | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and  |
 | `safari-extension-expert` | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle no |
 | `save-md` | Saves a named source to Markdown with provenance and faithful extraction through direct export endpoints. Use when asked to "save this artic |
 | `scenario-war-room` | Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. Models cascading scenarios with sc |
+| `scheduling` | Use when creating or reading schedules and quantities, fields, filters, sorting, grouping, placing on sheets and export, e.g. "make a door s |
 | `screen-adverse-media` | Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated, returns "review" never |
 | `screenstudio-alt` | Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthe |
 | `sculta` | Create, modify, inspect, render, and export watertight 3D polyhedral models in milliseconds using Sculta (a ~1.7 MB native / ~0.8 MB WASM pu |
@@ -4192,6 +4204,8 @@ Total unique skills sorted: **9916**
 | `drizzle-orm-expert` | Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless database integration. Use when building |
 | `dsl-vm-reverse` | Reverse JavaScript-based custom DSL/VM interpreters and risk-control engines: identify IIFE/switch-based opcode dispatch, extract opcode tab |
 | `duckdb-timestamptz-day-bounds` | Fix DuckDB TIMESTAMPTZ filters whose results change with the session time zone. Define calendar-day bounds explicitly and verify DST and bou |
+| `dynamo-dotnet-expert` | Write and review C#/.NET code in Dynamo following Dynamo coding standards, modern C# patterns, and repo conventions. Use this skill whenever |
+| `dynamo-dotnet-janitor` | Perform janitorial tasks on C#/.NET code including cleanup, modernization, and tech debt remediation. |
 | `edgrapi` | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lo |
 | `effect-smol-bundle-analysis` | Compare Effect bundle fixtures across revisions and identify verified changes in bytes and composition. |
 | `effect-smol-effect-development` | Implement or review Effect integrations using targeted repository API guidance and version-matched runtime or type checks. |
@@ -4207,11 +4221,14 @@ Total unique skills sorted: **9916**
 | `eve-chat-template-eve` | Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth, useEveAgen |
 | `event-sourcing-architect` | Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, |
 | `evolution-concept` | Expert knowledge of Vladlen V.K.'s concept of development: content/form, self-development principle, vector of development, criterion of tru |
+| `extension-authoring` | Use when turning a script into a pyRevit button or extension, bundle layout, bundle.yaml, search paths, reload and load check, e.g. "make th |
 | `faber-language` | Write, check and run Faber programs, an experimental statically typed language for coding agents and human authors. Uses version-matched fab |
 | `face-search` | Find every photo a person appears in from one selfie with the SightRadar face search API. Use to index an event or gallery into a collection |
 | `facial-anthropometry-norms` | Compute deterministic craniofacial ratios, classify 6 face shapes, describe canthal tilt and sample CIE Lab color for personal styling. |
 | `faf-expert` | Advanced .faf (Foundational AI-context Format) specialist. IANA-registered format, MCP server config, championship scoring, bi-directional s |
 | `fal-platform` | Platform APIs for model management, pricing, and usage tracking |
+| `family-editing` | Use when editing Revit families, opening from the project, parameters, types, formulas and loading back, e.g. "add a parameter to these fami |
+| `family-geometry` | Use when building geometry inside families, reference planes, labelled dimensions, locked extrusions, formulas, shared parameters, nesting,  |
 | `fastapi-pro` | Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async p |
 | `fastapi-router-py` | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status codes. |
 | `fastapi-templates` | Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. Use when building new  |
@@ -4397,6 +4414,7 @@ Total unique skills sorted: **9916**
 | `openmontage-bfl-api` | BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints w |
 | `openmontage-music` | Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-ge |
 | `openmontage-setup-api-key` | Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key,  |
+| `openspec-propose` | Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build  |
 | `opentofu-migration` | Migrate from Terraform to OpenTofu with state compatibility, provider |
 | `opentype-avar-segment-map-validation` | Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order. |
 | `overleaf-collaboration` | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or th |
@@ -4435,6 +4453,7 @@ Total unique skills sorted: **9916**
 | `provider-refresh-oct23` | API contracts and production routing for the October 23, 2026 provider refresh. |
 | `punchtape` | Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict. |
 | `purchase-accounting` | Purchase register: supplier, invoice, gross amount, VAT and TDS, net payable, ledger account and payment balance. Use for purchase accountin |
+| `pyrevit-library` | Use before writing raw Revit API code, map of the pyrevitlib (pyrevit.revit) and rpw helpers for lookups, element and view creation, paramet |
 | `python` | Language-specific super-code guidelines for python. |
 | `python-argparse-forwarded-options` | Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vec |
 | `python-csv-newline-preservation` | Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handling with raw bytes and parsed records. |
@@ -4463,6 +4482,7 @@ Total unique skills sorted: **9916**
 | `research-finance` | Use for R&D program money: multi-period budgets with indirect cost split, burn and runway against milestones, or capitalize vs expense routi |
 | `restosignals` | Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permit and business-filing records, via the R |
 | `returns-reverse-logistics` | Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud detection, and warrant |
+| `revit-scripting` | Core Revit API scripting rules for the pyRevit agent runtime. Read before every query, dry run, or model change. |
 | `rmm-tool-abuse` | Legitimate RMM tool abuse — deploy or hijack Atera, ScreenConnect, AnyDesk, TeamViewer for persistence, lateral movement, and C2. Leverages  |
 | `ros2-dds-attack` | ROS2/DDS network attack: unauthenticated topic enumeration, message injection, and telemetry interception against robotic platforms and auto |
 | `rtk-code-simplifier` | Review RTK Rust code for idiomatic simplification. Detects over-engineering, unnecessary allocations, verbose patterns. Applies Rust idioms  |
@@ -5041,12 +5061,14 @@ Total unique skills sorted: **9916**
 | `digital-forensics` | Authorized digital forensics: memory dumps, disk timelines, PCAP investigation, artifact triage, and incident-response evidence preservation |
 | `distributed-tracing` | Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices. |
 | `dns-management` | Configure DNS zones and records. Manage Route53, Cloud DNS, and self-hosted |
+| `docker` | >- |
 | `docker-development` | Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching, size and security wit |
 | `docker-expert` | You are an advanced Docker containerization expert with comprehensive, practical knowledge of container optimization, security hardening, mu |
 | `docker-management` | Build, optimize, and troubleshoot Docker containers and images. |
 | `docker-socket-mount` | Docker / containerd socket mounted into a container → host RCE. Common in CI runners, GitOps controllers (ArgoCD, Flux), and 'Docker-in-Dock |
 | `dora-metrics` | Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and explain each change fai |
 | `dropthehassle-publish` | Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, hand over the claim link, verify it is l |
+| `dynamo-pr-description` | Generate PR descriptions for Dynamo that align with the team template section names and order. Use this skill whenever writing a pull reques |
 | `ebpf-observability` | Use eBPF for deep kernel-level observability — trace syscalls, network |
 | `elk-stack` | Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for |
 | `emergency-card` | 生成紧急情况下快速访问的医疗信息摘要卡片。当用户需要旅行、就诊准备、紧急情况或询问"紧急信息"、"医疗卡片"、"急救信息"时使用此技能。提取关键信息（过敏、用药、急症、植入物），支持多格式输出（JSON、文本、二维码），用于急救或快速就医。 |
@@ -5096,6 +5118,7 @@ Total unique skills sorted: **9916**
 | `github-issue-creator` | Turn error logs, screenshots, voice notes, and rough bug reports into crisp, developer-ready GitHub issues with repro steps, impact, and evi |
 | `github-pr-workflow` | Prepare a GitHub pull request from a feature branch — branch hygiene, commit shape, title/body, verification notes, screenshots for UI work, |
 | `github-presence` | When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include "GitHub README," "README o |
+| `github-profile-alive` | Turn a plain GitHub profile README into a living, dark-themed page - animated panels, a 3D city of the last 12 months of contributions with  |
 | `github-workflow-automation` | Patterns for automating GitHub workflows with AI assistance, inspired by [Gemini CLI](https://github.com/google-gemini/gemini-cli) and moder |
 | `gitlab-automation` | Automate GitLab project management, issues, merge requests, pipelines, branches, and user operations via Rube MCP (Composio). Always search  |
 | `gitlab-ci` | Configure GitLab CI/CD pipelines and runners for automated building, |
@@ -5201,6 +5224,7 @@ Total unique skills sorted: **9916**
 | `offensive-windows-privesc` | Comprehensive Windows privilege escalation methodology for offensive security engagements. Covers the full attack surface from a standard us |
 | `offensive-zigbee-thread-matter` | Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, Kille |
 | `ontoly-software-graph` | Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and depen |
+| `open-pr` | Open or update a pull request on pascalorg/editor from the current branch, describing only what the branch actually did. Use when the user a |
 | `openclaw-github-repo-commander` | 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis |
 | `openmontage-azure-speech-to-text` | Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text, generating subtitles, |
 | `openmontage-azure-text-to-speech` | Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narration in OpenMontage. O |
@@ -5754,6 +5778,7 @@ Total unique skills sorted: **9916**
 | `dotnet-malware` | .NET malware analysis — dnSpy/ILSpy decompilation, de-obfuscation (ConfuserEx, .NET Reactor, Babel, Crypto Obfuscator), behavioral analysis  |
 | `doubt-driven-development` | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when correctness matters more than speed, wh |
 | `dx-audit` | Audits libraries, CLIs, and SDKs using 38 rules for public contracts, package exports, piped output, errors, and configuration. Use when ask |
+| `dynamo-public-disclosure` | Keep sensitive detail out of public text in Dynamo repos. Use before writing or reviewing any PR title or description, commit message, branc |
 | `ecl-harness-engineer` | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff  |
 | `effect-smol-changesets` | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. |
 | `email-security` | Authorized email security review: phishing analysis, SPF/DKIM/DMARC header authentication, BEC pattern investigation, and mailbox token abus |
@@ -6611,6 +6636,8 @@ Total unique skills sorted: **9916**
 | `dossier` | Use for diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due diligence on Y'). Test |
 | `droidxray-debug` | Debug running Android apps live via DroidXRay's in-process MCP server: OkHttp live mocking, Room/SQLite/SQLCipher, SP/DataStore/MMKV, View/C |
 | `dwarf-expert` | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DW |
+| `dynamo-unit-testing` | Write comprehensive NUnit tests for the Dynamo codebase following Dynamo testing patterns, conventions, and architectural constraints. Use t |
+| `dynamo-webview-component-scaffold` | Scaffolds a new Dynamo package repo that hosts a view extension with a WebView2-embedded React frontend. Use when setting up a new repo foll |
 | `e2e-testing` | End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser testing, and CI/CD integration. |
 | `e2e-testing-patterns` | Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code quickly and catch regressions before user |
 | `effect-smol-performance-analysis` | Compare Effect runtime performance or TypeScript checker cost with matched fixtures and repeatable measurements. |
@@ -6775,6 +6802,7 @@ Total unique skills sorted: **9916**
 | `puppeteer-skill` | Generates Puppeteer scripts for browser automation, scraping, and PDF generation. Triggers on: "Puppeteer", "headless Chrome", "page.goto",  |
 | `pw` | Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cypress or Selenium, CI setup, T |
 | `pw-init` | Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init playwright'). |
+| `pyRevit-code-review` | Review pull-request changes in pyRevit for correctness, regressions, compatibility, and repository conventions. |
 | `pytest-skill` | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mention |
 | `python-performance-optimization` | Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, opti |
 | `python-testing-patterns` | Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setti |
@@ -7790,6 +7818,7 @@ Total unique skills sorted: **9916**
 | `better-interface` | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked rep |
 | `bfla` | Broken Function Level Authorization (BFLA) — exploit action-level access control failures where lower-privileged principals invoke admin/sta |
 | `billing` | Comprehensive guidance for billing, invoicing, and payments in the Mossback platform. Covers plans, pricing, subscriptions, usage metering,  |
+| `bimcraft-pyaddins` | Write, test and publish BIMCraft PyAddins - Python scripts that automate a BIMCraft model, shown in its Script Automation palette (Player) a |
 | `blitz-copy` | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant payoff. |
 | `blitz-seo` | Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change |
 | `blog-drafts` | Drafts a Heron Press blog post from an outline or a set of notes, in the house voice. Use when asked to "draft the blog post", "turn these n |
@@ -8011,6 +8040,10 @@ Total unique skills sorted: **9916**
 | `draft-my-comments` | Write a LinkedIn comment that adds something the post did not have, not agreement. Use when someone asks what to comment, wants to engage wi |
 | `dropbox-automation` | Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rube MCP (Composio). Always search tools fi |
 | `dx-optimizer` | Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects, after team feedback,  |
+| `dynamo-ecosystem-reviewer` | Reviews code changes for compatibility with the broader Dynamo ecosystem. Applies known platform constraints — cross-platform portability, s |
+| `dynamo-jira-ticket` | Create structured Jira tickets for Dynamo from bug reports, failing tests, or feature requests. Use this skill whenever writing a Jira ticke |
+| `dynamo-onboarding` | Navigate the Dynamo codebase and produce architecture briefings. Use this skill when learning Dynamo for the first time, when you get a Jira |
+| `dynamo-ux-designer` | Plans UX flows, maps product needs to Weave Design System components, and generates structured Figma mockups using Autodesk Weave libraries. |
 | `eli5` | Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on ASD-STE100, a diagram |
 | `email-crm-contact-scorer` | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for contro |
 | `email-deliverability-gate` | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments |
@@ -8891,6 +8924,8 @@ Total unique skills sorted: **9916**
 | `domain-comparison-report-tool` | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. |
 | `dopamine-talk` | Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates from coding agent replies. Use for direct  |
 | `dsh-deepread` | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks. |
+| `dynamo-codebase-patterns` | Discovers and documents non-obvious structural and architectural patterns unique to this codebase. Reviews incoming changes for consistency  |
+| `dynamo-release-notes` | Curate, sweep, draft, cross-check, and publish the "### {version}" section of the Dynamo GitHub wiki Release-Notes page, starting from the r |
 | `ecommerce-listing-image-set` | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service. |
 | `editorial-academic-slides` | Design editorial-style academic decks: gradient-scrim photo covers, serif/sans hierarchy, and 10 reusable layouts for papers, lab meetings,  |
 | `effect-smol-ai-docs` | Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage. |
@@ -9106,6 +9141,7 @@ Total unique skills sorted: **9916**
 | `read-all-adrs` | Read every ADR in a project before summarizing architectural context or decisions. |
 | `readanydoc-document-parsing` | Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value cam |
 | `readme` | You are an expert technical writer creating comprehensive project documentation. Your goal is to write a README.md that is absurdly thorough |
+| `record-tutorial-media` | Record captioned screen clips and numbered, annotated screenshots of pyRevit tools in live Revit for docs pages. Covers the 1920x1080 stage, |
 | `redteam-report-template` | Client-facing red-team deliverable format |
 | `release-changelog` | > |
 | `release-notes` | Writes Heron Press release notes for the product changelog from the merged changes since the last release. Use when asked to "write the rele |
@@ -9117,6 +9153,7 @@ Total unique skills sorted: **9916**
 | `resumable-implementation-contracts` | Create repository-based execution contracts for multi-session implementation work, with stable task IDs, evidence, checkpoints, and exact re |
 | `reverse-any-video` | Reconstruct authorized video as an editable HyperFrames project, with measured timing, rights and likeness boundaries. |
 | `reverse-image-search` | Reverse Image Search. Use when working with image or public image URL. |
+| `review-architecture` | Use when reviewing a Pascal PR, auditing a branch, or checking architectural compliance. Check package boundaries, node composition, state a |
 | `rex` | Translates user intent into a precise, unambiguous specification and requirements. |
 | `roadmap-communicator` | Write roadmap narratives, release notes, changelogs, stakeholder updates. Use whenever the user explains plans to execs, engineers or custom |
 | `robius-app-architecture` | / |
@@ -9425,6 +9462,83 @@ Total unique skills sorted: **9916**
 | `anatomy` | Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dia |
 | `asha-arena` | Write a poker or Age of Empires II bot, rate it on this computer against bots written by GPT, Claude, Gemini and Grok, and improve it by mea |
 | `atelier-ui` | Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual Q |
+| `awesome-gamedev-agent-skills-ai-behavior-trees-utility-ai` | > |
+| `awesome-gamedev-agent-skills-audio-design` | > |
+| `awesome-gamedev-agent-skills-bevy-ecs` | > |
+| `awesome-gamedev-agent-skills-camera-systems` | > |
+| `awesome-gamedev-agent-skills-card-game` | > |
+| `awesome-gamedev-agent-skills-create-game-assets` | > |
+| `awesome-gamedev-agent-skills-defold-core` | > |
+| `awesome-gamedev-agent-skills-dialogue-systems` | > |
+| `awesome-gamedev-agent-skills-ebitengine-game` | > |
+| `awesome-gamedev-agent-skills-fps-shooter` | > |
+| `awesome-gamedev-agent-skills-game-ai` | > |
+| `awesome-gamedev-agent-skills-game-docs` | > |
+| `awesome-gamedev-agent-skills-game-feel` | > |
+| `awesome-gamedev-agent-skills-game-jam` | > |
+| `awesome-gamedev-agent-skills-game-ui-ux` | > |
+| `awesome-gamedev-agent-skills-godot-2d-movement` | > |
+| `awesome-gamedev-agent-skills-godot-3d-essentials` | > |
+| `awesome-gamedev-agent-skills-godot-animation` | > |
+| `awesome-gamedev-agent-skills-godot-audio` | > |
+| `awesome-gamedev-agent-skills-godot-csharp` | > |
+| `awesome-gamedev-agent-skills-godot-gdscript` | > |
+| `awesome-gamedev-agent-skills-godot-gdscript-headless-testing` | > |
+| `awesome-gamedev-agent-skills-godot-multiplayer` | > |
+| `awesome-gamedev-agent-skills-godot-nodes-scenes` | > |
+| `awesome-gamedev-agent-skills-godot-physics` | > |
+| `awesome-gamedev-agent-skills-godot-resources` | > |
+| `awesome-gamedev-agent-skills-godot-shaders` | > |
+| `awesome-gamedev-agent-skills-godot-signals-groups` | > |
+| `awesome-gamedev-agent-skills-godot-tilemap` | > |
+| `awesome-gamedev-agent-skills-godot-ui-control` | > |
+| `awesome-gamedev-agent-skills-input-systems` | > |
+| `awesome-gamedev-agent-skills-itch-publish` | > |
+| `awesome-gamedev-agent-skills-level-design` | > |
+| `awesome-gamedev-agent-skills-love2d-core` | > |
+| `awesome-gamedev-agent-skills-performance-optimization` | > |
+| `awesome-gamedev-agent-skills-phaser-arcade-physics` | > |
+| `awesome-gamedev-agent-skills-phaser-core` | > |
+| `awesome-gamedev-agent-skills-physics-tuning` | > |
+| `awesome-gamedev-agent-skills-pixijs-rendering` | > |
+| `awesome-gamedev-agent-skills-platformer` | > |
+| `awesome-gamedev-agent-skills-procedural-gen` | > |
+| `awesome-gamedev-agent-skills-prototype-fast` | > |
+| `awesome-gamedev-agent-skills-puzzle` | > |
+| `awesome-gamedev-agent-skills-pygame-core` | > |
+| `awesome-gamedev-agent-skills-roblox-characters` | > |
+| `awesome-gamedev-agent-skills-roblox-datastores` | > |
+| `awesome-gamedev-agent-skills-roblox-luau` | > |
+| `awesome-gamedev-agent-skills-roblox-networking` | > |
+| `awesome-gamedev-agent-skills-roblox-physics` | > |
+| `awesome-gamedev-agent-skills-roblox-studio-workflow` | > |
+| `awesome-gamedev-agent-skills-roblox-ui` | > |
+| `awesome-gamedev-agent-skills-roguelike` | > |
+| `awesome-gamedev-agent-skills-rpg` | > |
+| `awesome-gamedev-agent-skills-save-systems` | > |
+| `awesome-gamedev-agent-skills-shader-programming` | > |
+| `awesome-gamedev-agent-skills-steam-publish` | > |
+| `awesome-gamedev-agent-skills-survival-crafting` | > |
+| `awesome-gamedev-agent-skills-threejs-gltf-loading` | > |
+| `awesome-gamedev-agent-skills-threejs-materials-lighting` | > |
+| `awesome-gamedev-agent-skills-threejs-scene-setup` | > |
+| `awesome-gamedev-agent-skills-tower-defense` | > |
+| `awesome-gamedev-agent-skills-unity-animation` | > |
+| `awesome-gamedev-agent-skills-unity-build-pipeline` | > |
+| `awesome-gamedev-agent-skills-unity-build-size` | > |
+| `awesome-gamedev-agent-skills-unity-csharp-scripting` | > |
+| `awesome-gamedev-agent-skills-unity-input-system` | > |
+| `awesome-gamedev-agent-skills-unity-navmesh` | > |
+| `awesome-gamedev-agent-skills-unity-physics` | > |
+| `awesome-gamedev-agent-skills-unity-scriptableobjects` | > |
+| `awesome-gamedev-agent-skills-unity-tilemap-2d` | > |
+| `awesome-gamedev-agent-skills-unreal-behavior-trees` | > |
+| `awesome-gamedev-agent-skills-unreal-blueprints` | > |
+| `awesome-gamedev-agent-skills-unreal-cpp-gameplay` | > |
+| `awesome-gamedev-agent-skills-unreal-enhanced-input` | > |
+| `awesome-gamedev-agent-skills-unreal-niagara` | > |
+| `awesome-gamedev-agent-skills-unreal-packaging` | > |
+| `awesome-gamedev-agent-skills-visual-novel` | > |
 | `bevy-ecs` | Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. |
 | `bevy-ecs-expert` | Master Bevy's Entity Component System (ECS) in Rust, covering Systems, Queries, Resources, and parallel scheduling. |
 | `blender-analog-found-footage-horror` | Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing. |
@@ -9548,8 +9662,10 @@ Total unique skills sorted: **9916**
 | `game-docs` | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and  |
 | `game-feel` | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. |
 | `game-jam` | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build b |
+| `game-loop` | > |
 | `game-ui-ux` | Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events inste |
 | `game-universe-studio` | Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its character turnaround sheet, sprite set, proced |
+| `game-visuals` | > |
 | `gamedev-performance-optimization` | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw cal |
 | `gamedev-router` | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.j |
 | `godogen-asset-gen` | Generate assets for a game, a video or any other project: images, transparent sprites and animated GIF sprites (GPT-Image-2.6, batched at ha |
@@ -9594,6 +9710,7 @@ Total unique skills sorted: **9916**
 | `orbit-card` | A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables. |
 | `packshot` | Turn a 3D model file (.glb, .stl, .3mf, .obj, .ply) into a studio product photo or turntable video with one local command. |
 | `parasite-and-pr` | Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with source and privacy checks. |
+| `pascal-3d` | Connect to Pascal and use its MCP tools to create, inspect, edit, validate, save, or hand off editable 3D building scenes. Use this skill wh |
 | `pc-games` | PC and console game development principles. Engine selection, platform features, optimization strategies. |
 | `phaser-core` | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 mi |
 | `physics-tuning` | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and co |
@@ -9609,6 +9726,7 @@ Total unique skills sorted: **9916**
 | `reel-map-route` | Makes a 3D map animation for a reel. |
 | `reel-minecraft` | Makes a Minecraft-style blocky voxel animation for a reel. |
 | `reel-zach-3d-films` | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions. |
+| `router` | > |
 | `runware-media` | Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the price, get approval, s |
 | `save-systems` | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. |
 | `scroll-3d-world` | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and |
@@ -9643,7 +9761,9 @@ Total unique skills sorted: **9916**
 | `unreal-niagara` | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim. |
 | `unreal-packaging` | Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log re |
 | `vibe-game-publishing` | Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order and review feedback against current platf |
+| `views` | Use when creating, framing or navigating views, 3D views, sections, elevations, section boxes, crops, view templates, opening, zooming and p |
 | `vizcom` | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. |
+| `web-game-playtest` | > |
 | `web-games` | >- |
 | `yir-media` | Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, |
 
@@ -9877,6 +9997,9 @@ Total unique skills sorted: **9916**
 | `openmontage-manimgl-best-practices` | / |
 | `openmontage-text-to-speech` | / |
 | `openmontage-visual-style` | / |
+| `openspec-apply-change` | Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also |
+| `openspec-archive-change` | Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementat |
+| `openspec-explore` | Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that  |
 | `opentype-fvar-axis-instance-validation` | Check variable font axis ranges and named-instance coordinates before shipping an editable font. |
 | `oss-hunter` | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. |
 | `paperclip` | > |
@@ -9922,6 +10045,7 @@ Total unique skills sorted: **9916**
 | `repo-recap` | Generate a comprehensive repo recap (PRs, issues, releases) for sharing with team. Pass "en" or "fr" as argument for language (default fr). |
 | `research` | Use for any research request that doesn't clearly match a research specialist ('research X', 'look into Y'). Routes with classifier.py to pu |
 | `retro` | ../../../commands/retro.md |
+| `revitlookup-winget-publishing` | > |
 | `rice` | ../../../commands/rice.md |
 | `risk-manager` | Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and implements stop-losses. |
 | `robius-event-action` | / |

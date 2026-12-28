@@ -48,3 +48,13 @@ These repositories are standalone frameworks, libraries, or CLIs (without `SKILL
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | Complete AI agency agent persona collection. |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Autonomous AI Agents system for penetration testing. |
 
+## AEC, BIM & 3D World Models
+
+| Repository | Description |
+|---|---|
+| [nv-tlabs/lyra](https://github.com/nv-tlabs/lyra) | NVIDIA Research Lyra 3D/4D generative world model. |
+| [opensourceBIM/BIMserver](https://github.com/opensourceBIM/BIMserver) | Open-source Building Information Modeling (BIM) server platform. |
+| [ingelibre/ingetrazo](https://github.com/ingelibre/ingetrazo) | Cross-platform open-source 3D modeler for architecture, engineering, and design. |
+| [datadrivenconstruction/OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Open-source construction ERP for BOQ, PDF/CAD/BIM takeoff, and AI cost matching. |
+| [OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio) | Free, open-source PDF editor for architectural/engineering drawings, markup, and CAD import. |
+
