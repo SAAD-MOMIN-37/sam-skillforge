@@ -17,5 +17,5 @@ ML/DL, data pipelines, scraping, bioinformatics, cheminformatics, and scientific
 
 | Subcategory | Skills | Browse |
 |---|---:|---|
-| **Bio, Chem & Scientific Research** | **227** | [Open Catalog](./Bio%2C%20Chem%20%26%20Scientific%20Research/README.md) |
 | **ML, Analytics & Scraping** | **306** | [Open Catalog](./ML%2C%20Analytics%20%26%20Scraping/README.md) |
+| **Bio, Chem & Scientific Research** | **227** | [Open Catalog](./Bio%2C%20Chem%20%26%20Scientific%20Research/README.md) |

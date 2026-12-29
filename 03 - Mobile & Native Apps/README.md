@@ -4,7 +4,7 @@
 
 iOS, Android, Expo, React Native, Flutter, Swift, Kotlin, and mobile testing.
 
-![Skills](https://img.shields.io/badge/Skills-267-247BFF?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-273-247BFF?style=flat-square)
 ![Subcategories](https://img.shields.io/badge/Subcategories-2-0EA5E9?style=flat-square)
 
 [Vault Root](../README.md) · [sam-toolforge](https://github.com/SAAD-MOMIN-37/sam-toolforge)
@@ -17,5 +17,5 @@ iOS, Android, Expo, React Native, Flutter, Swift, Kotlin, and mobile testing.
 
 | Subcategory | Skills | Browse |
 |---|---:|---|
-| **Android, Kotlin & Cross-Platform** | **147** | [Open Catalog](./Android%2C%20Kotlin%20%26%20Cross-Platform/README.md) |
+| **Android, Kotlin & Cross-Platform** | **153** | [Open Catalog](./Android%2C%20Kotlin%20%26%20Cross-Platform/README.md) |
 | **iOS, macOS & Swift** | **120** | [Open Catalog](./iOS%2C%20macOS%20%26%20Swift/README.md) |
