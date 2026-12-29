@@ -18,9 +18,11 @@
 
 ## Launch Film
 
-https://github.com/user-attachments/assets/62e22672-bd29-4bc5-9583-2588a6269ead
-
-
+<div align="center">
+  <a href="./assets/SkillForge-film.mp4"><img src="./assets/film.webp" width="100%" alt="SAM SkillForge explainer: 9,429 skills counted across 12 domains, every domain as a bar, the stored-once junction architecture linking one vault to .claude, .gemini, .codex and more, and the sam-toolforge companion"/></a>
+  <br/>
+  <sub><a href="./assets/SkillForge-film.mp4"><b>▶ Watch the full film</b></a> — <code>1920×1080</code> · 60 fps · with score · <sub>(the preview above loops silently)</sub></sub>
+</div>
 
 ---
 
